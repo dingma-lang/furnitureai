@@ -1,0 +1,58 @@
+id	status	flags	assistant_observation
+560483	C	fragment	Narrow strip behind the screen. No separate support or reliable second unit.
+560484	B	truncated,occluded	Foreground slab behind notebook. Adjoining strip 560483 and side boundaries unresolved.
+106449	C	repeated_view,occluded,clipped	Probable same dark twin-pedestal desk as 156540 and 60644. Matching knob layout, power strip and peripherals. Keep the wider angled view only.
+10595	B	truncated	Glass corner with two wings. Right end and support cropped. One workstation versus joined tables unclear.
+946390	B	truncated,occluded	Narrow shelf-like keyboard surface. The surrounding stands and the worktop cannot be separated confidently.
+737080	C	fragment,occluded	Mask stops at wooden ledge below dog and monitor. Misses adjoining hutch and casework.
+263048	C	fragment	Only the lip and surface around the keyboard remain in frame.
+310169	B	dual_use	Adjustable folding frame supports computers. Form also fits a multipurpose table.
+764252	A	truncated,occluded	Continuous concave workstation in a cubicle with cable routing and visible central support. Mask follows the curved edge around equipment. Ends clipped.
+849663	B	restricted,truncated	Glass top and rails intersect protected seating and historical ignore geometry. Lower support lost.
+963315	C	fragment,occluded	Only surface around cat and keyboard. No reliable unit boundary.
+690786	B	truncated,integrated	Wooden radio console fills frame. Top, right and bottom clipped. Storage versus appliance housing and unit limits unresolved.
+814271	A	truncated,occluded	Shaped front, integrated pull-out keyboard shelf and left storage define one computer desk. Visible extent cut at sides and bottom.
+827446	B	truncated	Curved office surface extends across all lower borders. Support and boundaries with neighboring surfaces unclear.
+1082933	C	fragment,occluded	Cat covers most of the visible surface. Polygon pieces around equipment cannot identify a whole desk.
+146564	B	alias,truncated	Under-desk drawer unit intersects file cabinet 146590 and desk. Lower unit clipped. Preserve both source records.
+146565	B	alias,occluded	Rear drawer block overlaps file cabinet 146592. Foreground surface hides lower extent.
+146574	B	alias,occluded	Long worktop with multiple filing units and seats. Adjoining surface and under-counter storage boundaries unresolved.
+146589	C	fragment	Tiny rear dome with support obscured. Insufficient evidence of standalone lamp.
+118003	B	dual_use,truncated	Rectangular top holds three computers under a separate wall shelf. Dedicated construction unclear.
+118013	B	mount	Gooseneck appears attached to shelf above workstation. No reliable standalone base.
+112397	C	fragment,restricted	Left edge of hotel surface cut by frame and chair. Historical ignore intersects.
+60644	C	repeated_view,truncated	Probable frontal view of pedestal desk 156540 with matching drawers, power strip and peripherals. Avoid counting the same furniture again.
+408861	B	truncated,occluded	Several heads on one vertical pole. Upper head clipped and base hidden behind table. Stand versus fixed strip unclear.
+408863	B	dual_use,truncated	Wooden slab with solid side beside bed. Desk versus general table unclear despite laptop use.
+156540	A	truncated,occluded	Angled view resolves twin drawer pedestals, center drawer and knee space. Keep this view for the shared desk group. Lower right clipped.
+952119	C	front,occluded	Single overhead cabinet door partly behind person. No enclosed unit extent.
+952120	C	front	Left door over refrigerator. Neighboring door shares surround.
+952121	C	front	Right door over refrigerator. Adjacent door and frame excluded.
+952122	C	front,occluded	Single door panel beside head. Shared cabinet boundary missing.
+999899	A	occluded	Tall rectangular shade, thin stem and distinct base beside headphones. Shade annotation is a part. Minor obstruction at foot.
+999900	B	truncated,occluded	Bright clipped shade and partial stem behind laptop. Lower stand and base unobservable.
+999901	A	clear	Smaller left rectangular shade has its own pull, stem and separate foot to left of 999899. Do not count its shade twice.
+999906	B	dual_use,truncated	Plain tabletop below laptop spans lower frame. No visible desk-specific structure.
+993526	C	fragment	Top strip around notebook and monitor only. Support outside frame.
+707843	B	truncated	Contour visible under two freestanding risers. Support and whole furniture identity unclear.
+756185	C	fragment,occluded	Thin surface behind cat and monitor. No coherent unit visible.
+984520	B	dual_use,truncated	Cluttered wooden edge above dark opening. Workbench versus desk unresolved.
+351748	A	occluded,truncated	Single shaped return at corner, dedicated knee recess with legs and side storage. Chair cuts across front. Protect separate seat and exclude its pixels.
+954696	C	fragment,occluded	Visible patches under computers and boxes do not establish worktop limits.
+839532	B	restricted,dual_use	Hotel mirror table with drawer. Vanity versus writing desk unclear. Intersects historical exclusions.
+839535	C	fixture,restricted	Left sconce on wall bracket. Exclude shade and bracket as standalone lamp.
+839536	C	fixture,restricted	Right sconce fixed to wall above bed. No freestanding support.
+854743	A	truncated,occluded	One office unit with paired drawer pedestals and recessed knee space. Mask follows both sides around towers. Outer edges clipped.
+854744	C	fragment	Small blurred green column at upper edge. Neither attachment nor base clear.
+449078	B	dual_use,truncated	Overhead orange surface behind monitor arm. Same source group as 351748. No additional distinct desk established.
+69805	B	dual_use,truncated	Simple straight slab on legs. Computers alone cannot distinguish desk from general table.
+1017158	B	dual_use,truncated	Small dark table supporting laptop. Front and side cut away. No desk-specific structure.
+37748	A	truncated,occluded	Single wooden writing desk with two visible drawer banks and central knee opening. Mask follows top and visible pedestals to lower edge.
+335056	C	fragment,occluded	Scattered surface around devices. Enclosure or legs not visible.
+425605	B	occluded,truncated	Thin pole with small reading head behind chair. Ends obscured or outside frame.
+425606	B	occluded,truncated,crowd_area_mismatch	L-shaped workstation with lowered keyboard tray and writing return. Mask follows return and recess behind chair. Right edge clipped. Overlapping COCO book crowd reports area 37765 but its RLE sums to 34175 foreground pixels. Preserve ignore.
+1176904	B	dual_use,truncated	Plain pale surface with computer stand. No clear dedicated furniture form.
+952952	A	truncated,occluded	Articulated task lamp with dark shade and jointed support reaching desk. Upper shade clipped and mounting foot partly obscured by supplies.
+1065251	B	occluded,truncated	Pale computer surface in row of workstations. Legs and chair obscure unit boundaries.
+1065252	C	fragment	Small rear corner behind chair. No distinct desk supported by this sliver.
+1118636	B	occluded,truncated	Shaped workstation shelf over printer. Cat and laptop obscure most of the unit. Adjoining shelf extent unclear.

@@ -1,0 +1,1392 @@
+{
+  "schema": "e20-inactive-delta-v1",
+  "active": false,
+  "inputs": {
+    "e18": {
+      "summary.json": "d4c653ea4c40874f1c588a9b48c936f7610a1c42bc71e3cad8dc0369d00710ed",
+      "native-import.json": "2f15bd9577a6fdf53afa1f5508a41c70be527437f180a9e5293ed017fc228cda",
+      "conditional-acquisition.json": "1cce1b629c911f62d5c93beb7548ffa3fd7e649ae77b0c9312da2d50e6fae0b7",
+      "machine-proposals.json": "e12de795ef9ae8b17d403531b20d207e5be03b1a181b1ba8d5a2d8119de420f0"
+    },
+    "screening": {
+      "data/coco/image-pilots/phase6d-v1/screening-v2.json": "cb9b56f7d580674742121d9d7a59b14324cbbdd1f6e3720896d3db897e85abab",
+      "data/open-images/image-pilots/phase6a-v1/screening-v3.json": "d7b7c021e37e1bd1df221374e53ee806295adb203faf2e9f49286f9e8adfeb8f",
+      "data/lvis/image-pilots/phase7-v1/screening-v2.json": "79bc9b65c7915e795167bbb0234967837332af8f6ecdd6591e1c664db9204079",
+      "data/lvis/image-pilots/phase8b-v1/screening-v2.json": "7cdb9e550da7a46a2487e0f82ac3aedea3a4b1335b3d5e35a946dbd1360ed76f",
+      "reports/phase10e15-v1/seven-category-annotation-spec.md": "1349e5886b52ac672c2829f3b70f2085346ccc4a1c49102f780d4dd209d5d1a0"
+    },
+    "archive_sha256": "334a4caa374030a7817cf050364525e910f7960f9b6968cef47cffbf3893f8ba",
+    "inspection_sha256": "ab3cea14b12563393cd59c81e13c7e4817ee9db828ba679dc66d65092609f0a3"
+  },
+  "summary": {
+    "optimization": {
+      "sofa": {
+        "boxes": 40,
+        "photos": 34,
+        "groups": 32,
+        "masks": 38,
+        "size_bins": {
+          "10pct_plus": 20,
+          "1_to_under_10pct": 20
+        },
+        "cached": 40,
+        "matched": 40,
+        "median_score": 0.903338,
+        "score_ge_half": 39,
+        "complete_photos": 0
+      },
+      "chair": {
+        "boxes": 114,
+        "photos": 42,
+        "groups": 40,
+        "masks": 88,
+        "size_bins": {
+          "10pct_plus": 9,
+          "1_to_under_10pct": 73,
+          "under_1pct": 32
+        },
+        "cached": 114,
+        "matched": 111,
+        "median_score": 0.897875,
+        "score_ge_half": 109,
+        "complete_photos": 0
+      },
+      "table": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "bed": {
+        "boxes": 28,
+        "photos": 25,
+        "groups": 22,
+        "masks": 15,
+        "size_bins": {
+          "10pct_plus": 25,
+          "1_to_under_10pct": 3
+        },
+        "cached": 28,
+        "matched": 28,
+        "median_score": 0.91185,
+        "score_ge_half": 28,
+        "complete_photos": 0
+      },
+      "desk": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "cabinet": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "lamp": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "total": {
+        "boxes": 182,
+        "photos": 59,
+        "groups": 56,
+        "masks": 141,
+        "size_bins": {
+          "10pct_plus": 54,
+          "1_to_under_10pct": 96,
+          "under_1pct": 32
+        },
+        "cached": 182,
+        "matched": 179,
+        "median_score": 0.90261,
+        "score_ge_half": 176,
+        "complete_photos": 0
+      }
+    },
+    "e18": {
+      "sofa": {
+        "boxes": 40,
+        "photos": 34,
+        "groups": 32,
+        "masks": 38,
+        "size_bins": {
+          "10pct_plus": 20,
+          "1_to_under_10pct": 20
+        },
+        "cached": 40,
+        "matched": 40,
+        "median_score": 0.903338,
+        "score_ge_half": 39,
+        "complete_photos": 0
+      },
+      "chair": {
+        "boxes": 115,
+        "photos": 43,
+        "groups": 41,
+        "masks": 89,
+        "size_bins": {
+          "10pct_plus": 10,
+          "1_to_under_10pct": 73,
+          "under_1pct": 32
+        },
+        "cached": 114,
+        "matched": 111,
+        "median_score": 0.897875,
+        "score_ge_half": 109,
+        "complete_photos": 0
+      },
+      "table": {
+        "boxes": 1,
+        "photos": 1,
+        "groups": 1,
+        "masks": 1,
+        "size_bins": {
+          "1_to_under_10pct": 1
+        },
+        "cached": 1,
+        "matched": 1,
+        "median_score": 0.665411,
+        "score_ge_half": 1,
+        "complete_photos": 0
+      },
+      "bed": {
+        "boxes": 28,
+        "photos": 25,
+        "groups": 22,
+        "masks": 15,
+        "size_bins": {
+          "10pct_plus": 25,
+          "1_to_under_10pct": 3
+        },
+        "cached": 28,
+        "matched": 28,
+        "median_score": 0.91185,
+        "score_ge_half": 28,
+        "complete_photos": 0
+      },
+      "desk": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "cabinet": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "lamp": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "total": {
+        "boxes": 184,
+        "photos": 60,
+        "groups": 57,
+        "masks": 143,
+        "size_bins": {
+          "10pct_plus": 55,
+          "1_to_under_10pct": 97,
+          "under_1pct": 32
+        },
+        "cached": 183,
+        "matched": 180,
+        "median_score": 0.902524,
+        "score_ge_half": 177,
+        "complete_photos": 0
+      }
+    },
+    "added": {
+      "sofa": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "chair": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "table": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "bed": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "desk": {
+        "boxes": 6,
+        "photos": 6,
+        "groups": 6,
+        "masks": 6,
+        "size_bins": {
+          "10pct_plus": 6
+        },
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "cabinet": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "lamp": {
+        "boxes": 3,
+        "photos": 2,
+        "groups": 2,
+        "masks": 3,
+        "size_bins": {
+          "1_to_under_10pct": 2,
+          "10pct_plus": 1
+        },
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "total": {
+        "boxes": 9,
+        "photos": 8,
+        "groups": 8,
+        "masks": 9,
+        "size_bins": {
+          "10pct_plus": 7,
+          "1_to_under_10pct": 2
+        },
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      }
+    },
+    "prepared": {
+      "sofa": {
+        "boxes": 40,
+        "photos": 34,
+        "groups": 32,
+        "masks": 38,
+        "size_bins": {
+          "10pct_plus": 20,
+          "1_to_under_10pct": 20
+        },
+        "cached": 40,
+        "matched": 40,
+        "median_score": 0.903338,
+        "score_ge_half": 39,
+        "complete_photos": 0
+      },
+      "chair": {
+        "boxes": 115,
+        "photos": 43,
+        "groups": 41,
+        "masks": 89,
+        "size_bins": {
+          "10pct_plus": 10,
+          "1_to_under_10pct": 73,
+          "under_1pct": 32
+        },
+        "cached": 114,
+        "matched": 111,
+        "median_score": 0.897875,
+        "score_ge_half": 109,
+        "complete_photos": 0
+      },
+      "table": {
+        "boxes": 1,
+        "photos": 1,
+        "groups": 1,
+        "masks": 1,
+        "size_bins": {
+          "1_to_under_10pct": 1
+        },
+        "cached": 1,
+        "matched": 1,
+        "median_score": 0.665411,
+        "score_ge_half": 1,
+        "complete_photos": 0
+      },
+      "bed": {
+        "boxes": 28,
+        "photos": 25,
+        "groups": 22,
+        "masks": 15,
+        "size_bins": {
+          "10pct_plus": 25,
+          "1_to_under_10pct": 3
+        },
+        "cached": 28,
+        "matched": 28,
+        "median_score": 0.91185,
+        "score_ge_half": 28,
+        "complete_photos": 0
+      },
+      "desk": {
+        "boxes": 6,
+        "photos": 6,
+        "groups": 6,
+        "masks": 6,
+        "size_bins": {
+          "10pct_plus": 6
+        },
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "cabinet": {
+        "boxes": 0,
+        "photos": 0,
+        "groups": 0,
+        "masks": 0,
+        "size_bins": {},
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "lamp": {
+        "boxes": 3,
+        "photos": 2,
+        "groups": 2,
+        "masks": 3,
+        "size_bins": {
+          "1_to_under_10pct": 2,
+          "10pct_plus": 1
+        },
+        "cached": 0,
+        "matched": 0,
+        "median_score": null,
+        "score_ge_half": 0,
+        "complete_photos": 0
+      },
+      "total": {
+        "boxes": 193,
+        "photos": 68,
+        "groups": 65,
+        "masks": 152,
+        "size_bins": {
+          "10pct_plus": 62,
+          "1_to_under_10pct": 99,
+          "under_1pct": 32
+        },
+        "cached": 183,
+        "matched": 180,
+        "median_score": 0.902524,
+        "score_ge_half": 177,
+        "complete_photos": 0
+      }
+    },
+    "candidate_photos": 44,
+    "candidate_groups": 41,
+    "candidate_cohorts": {
+      "inactive_expansion": 37,
+      "inner_development": 4,
+      "optimization": 3
+    },
+    "duplicate_comparison": {
+      "registry": 324,
+      "both_signatures": 324
+    },
+    "signature_matches": 0,
+    "negative_screen": {
+      "chair_proposals": 931,
+      "new_mask_pairs": 12,
+      "contained_leads": [],
+      "new_trusted_negatives": 0,
+      "existing_scoped_entries": 41
+    },
+    "restricted_entries": 186,
+    "dispositions": {
+      "desk": {
+        "B": 20,
+        "C": 15,
+        "A": 6
+      },
+      "lamp": {
+        "B": 4,
+        "C": 8,
+        "A": 3
+      },
+      "cabinet": {
+        "B": 3,
+        "C": 4
+      }
+    }
+  },
+  "additions": [
+    "LVIS:764252",
+    "LVIS:814271",
+    "LVIS:156540",
+    "LVIS:999899",
+    "LVIS:999901",
+    "LVIS:351748",
+    "LVIS:854743",
+    "LVIS:37748",
+    "LVIS:952952"
+  ],
+  "decisions": [
+    {
+      "id": "LVIS:827446",
+      "image_id": "coco2017:000000150276",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "truncated"
+      ],
+      "reason": "Curved office surface extends across all lower borders. Support and boundaries with neighboring surfaces unclear.",
+      "original_sha256": "465db59f19fa94d3dd8056586c523dd170ac0df7a107bffbe57d39fff5fba28b",
+      "mask_sha256": "91530fe84afe5173650f08421420e00a44c4ff3b337b670cfeb907d319ddc31b"
+    },
+    {
+      "id": "LVIS:1082933",
+      "image_id": "coco2017:000000159127",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment",
+        "occluded"
+      ],
+      "reason": "Cat covers most of the visible surface. Polygon pieces around equipment cannot identify a whole desk.",
+      "original_sha256": "894946bbfbacee8d6ad7004073ead49b40c41217d6ddf5d593e94557aebc9ea5",
+      "mask_sha256": "eaa5db67ce96c8d8bb190eb68c09eb709f797cd2cfb9354414259dd3675fd5ca"
+    },
+    {
+      "id": "LVIS:118003",
+      "image_id": "coco2017:000000188631",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "dual_use",
+        "truncated"
+      ],
+      "reason": "Rectangular top holds three computers under a separate wall shelf. Dedicated construction unclear.",
+      "original_sha256": "2ec808dbae10a8f62ba6bd0f316eba24066b5630cc932c38027d5ed626eb4028",
+      "mask_sha256": "b71875a90ee6de41b189c3d062964433b3dd3d700135e1d8013d573e24d841f8"
+    },
+    {
+      "id": "LVIS:118013",
+      "image_id": "coco2017:000000188631",
+      "category": "lamp",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "mount"
+      ],
+      "reason": "Gooseneck appears attached to shelf above workstation. No reliable standalone base.",
+      "original_sha256": "20630ecbb4dbdc9d0973de14ec221f1cbf51142ba9828df3787527329cb5decc",
+      "mask_sha256": "27d8ae1092cc11e129375187a381033b9c2b4260491b3f9260d2e59906ff3260"
+    },
+    {
+      "id": "LVIS:425605",
+      "image_id": "coco2017:000000514504",
+      "category": "lamp",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "occluded",
+        "truncated"
+      ],
+      "reason": "Thin pole with small reading head behind chair. Ends obscured or outside frame.",
+      "original_sha256": "9270d7c3ed153bcb9d99eca93c9d6ad1223d028e9898f79a587632d5c4295b6b",
+      "mask_sha256": "0349415736a356a63ab0816be9eebb0af699cb05f52e90fb723e31042f424fee"
+    },
+    {
+      "id": "LVIS:425606",
+      "image_id": "coco2017:000000514504",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "occluded",
+        "truncated",
+        "crowd_area_mismatch"
+      ],
+      "reason": "L-shaped workstation with lowered keyboard tray and writing return. Mask follows return and recess behind chair. Right edge clipped. Overlapping COCO book crowd reports area 37765 but its RLE sums to 34175 foreground pixels. Preserve ignore.",
+      "original_sha256": "ac0bf3d1dd29718c4b7a734efd1bef6f53bff2636beb7b87bf015e0948b0ce50",
+      "mask_sha256": "77dc198bf1b05243156e55c679816e5d718d3eeefceefd2b4a5d88126d8f3ad5"
+    },
+    {
+      "id": "LVIS:106449",
+      "image_id": "coco2017:000000019544",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "repeated_view",
+        "occluded",
+        "clipped"
+      ],
+      "reason": "Probable same dark twin-pedestal desk as 156540 and 60644. Matching knob layout, power strip and peripherals. Keep the wider angled view only.",
+      "original_sha256": "53a6c898a3070a5fa394bbf0f493be4fcd81dfcb96074cccdeec0d7589286e3c",
+      "mask_sha256": "7b5ee39499914be18943cc125c38cf39a39a43e76580a4130df1ac82d8c2ab72"
+    },
+    {
+      "id": "LVIS:156540",
+      "image_id": "coco2017:000000254745",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "A",
+      "flags": [
+        "truncated",
+        "occluded"
+      ],
+      "reason": "Angled view resolves twin drawer pedestals, center drawer and knee space. Keep this view for the shared desk group. Lower right clipped.",
+      "original_sha256": "2eb23d399f42e4cf6ff78344f5fa8a81fd0e6425d9051ba63cd8d709e540b270",
+      "mask_sha256": "466a52a13bbf28fe5e79ff047816fa65c875b33b11c320205efbfa44b9b6e57e"
+    },
+    {
+      "id": "LVIS:69805",
+      "image_id": "coco2017:000000472080",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "dual_use",
+        "truncated"
+      ],
+      "reason": "Simple straight slab on legs. Computers alone cannot distinguish desk from general table.",
+      "original_sha256": "cf6ce6ffb5227aac9a0b9168905959251ab8d7a1ce1755e54d0e51667e4b0cdd",
+      "mask_sha256": "9ac904690d9e235ecd76247a2979462d389f25cc147bf29f0471bbb91572eeb5"
+    },
+    {
+      "id": "LVIS:560483",
+      "image_id": "coco2017:000000015524",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment"
+      ],
+      "reason": "Narrow strip behind the screen. No separate support or reliable second unit.",
+      "original_sha256": "0504c459c773f8077d7dfecb11e94775b9d3ddde8f85f459f4a49b9c9994be5b",
+      "mask_sha256": "8b74e2ae26e76024e4b2707fa23c086c37b04ccf5340e3fbb0bec467d9109fcf"
+    },
+    {
+      "id": "LVIS:560484",
+      "image_id": "coco2017:000000015524",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "truncated",
+        "occluded"
+      ],
+      "reason": "Foreground slab behind notebook. Adjoining strip 560483 and side boundaries unresolved.",
+      "original_sha256": "e632ed1ec43d124a759c4486167e0cc76ec69f785af87a50241953183ffd855d",
+      "mask_sha256": "d37fedab37108ee2785a7437d131439bad41202d14ce91d1bb442ffb13985639"
+    },
+    {
+      "id": "LVIS:335056",
+      "image_id": "coco2017:000000493504",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment",
+        "occluded"
+      ],
+      "reason": "Scattered surface around devices. Enclosure or legs not visible.",
+      "original_sha256": "ff1a1db706fdcffb390f94020068f5b6c07ec1a538a3e3e68ad863560c33c626",
+      "mask_sha256": "e1958b15ae7de8824ffed0fb3fb63a9683a5f6b8dbb6924e813b54b078e39688"
+    },
+    {
+      "id": "LVIS:351748",
+      "image_id": "coco2017:000000351549",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "A",
+      "flags": [
+        "occluded",
+        "truncated"
+      ],
+      "reason": "Single shaped return at corner, dedicated knee recess with legs and side storage. Chair cuts across front. Protect separate seat and exclude its pixels.",
+      "original_sha256": "2d6e6ecd4e357afa994b3510d2d3a16e97c88c8247576b094b17f51d976b261b",
+      "mask_sha256": "19e4a858ac021cd534ba314e0dac86b5f09fdc93c728cd95c5f084d1ae9117ac"
+    },
+    {
+      "id": "LVIS:310169",
+      "image_id": "coco2017:000000097844",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "dual_use"
+      ],
+      "reason": "Adjustable folding frame supports computers. Form also fits a multipurpose table.",
+      "original_sha256": "b6ffa70affe1201693f65c9852301b99d4efee58c27d91a3361e2fe85b7b7120",
+      "mask_sha256": "0d4329efc5f57635d4ad32ac5997e4ea695ce263908d263cfb52ed5b4f9ee56e"
+    },
+    {
+      "id": "LVIS:946390",
+      "image_id": "coco2017:000000037789",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "truncated",
+        "occluded"
+      ],
+      "reason": "Narrow shelf-like keyboard surface. The surrounding stands and the worktop cannot be separated confidently.",
+      "original_sha256": "a5f82be4a4b2d8f980406af3fecf997ed59427c0b36d1265dd423babea50e173",
+      "mask_sha256": "13a23688e7f17783c4f2bc33700ad24c1b3549ee992a301be0ddf6d5a1c74a33"
+    },
+    {
+      "id": "LVIS:609929",
+      "image_id": "coco2017:000000127256",
+      "category": "desk",
+      "cohort": "inner_development",
+      "status": "C",
+      "flags": [
+        "partition_excluded"
+      ],
+      "reason": "Exposed internal development. Integrity checks only.",
+      "original_sha256": "44ad2676903b8810fa460540587beee59b5cd229264c30fe3fde9b8b1e5fc589",
+      "mask_sha256": "af2473b27685b65429964414da1664b9cddb487f5c14710d952bc7e1259dc8b2"
+    },
+    {
+      "id": "LVIS:756185",
+      "image_id": "coco2017:000000339684",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment",
+        "occluded"
+      ],
+      "reason": "Thin surface behind cat and monitor. No coherent unit visible.",
+      "original_sha256": "7e9e7f924c72a458a8944bc5669f8bb4416ac4ede2be31b37dc8971fffe5be4c",
+      "mask_sha256": "d7af1decea6a8eef31a1188a8adacdf32ce219cd2953c536d6f15e7cedaa6432"
+    },
+    {
+      "id": "LVIS:854743",
+      "image_id": "coco2017:000000422792",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "A",
+      "flags": [
+        "truncated",
+        "occluded"
+      ],
+      "reason": "One office unit with paired drawer pedestals and recessed knee space. Mask follows both sides around towers. Outer edges clipped.",
+      "original_sha256": "29f33b1b5db0ed26fb3b6e5fac9bbd246046cf4b9dc700e2cb3f79caa33a49ad",
+      "mask_sha256": "bc23db2283f781e728736b97cca916062f736ed9d90ccbb843e84ab27d5f3f99"
+    },
+    {
+      "id": "LVIS:854744",
+      "image_id": "coco2017:000000422792",
+      "category": "lamp",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment"
+      ],
+      "reason": "Small blurred green column at upper edge. Neither attachment nor base clear.",
+      "original_sha256": "180b3f625c0ba375f050106c7312dd2b28a471c0d43d5ea8b8f2e16d2a982c7f",
+      "mask_sha256": "ec581b62edb634b31d4fae0898d54a1caae8b0200647e28a8e86fc44168c0110"
+    },
+    {
+      "id": "LVIS:449078",
+      "image_id": "coco2017:000000454915",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "dual_use",
+        "truncated"
+      ],
+      "reason": "Overhead orange surface behind monitor arm. Same source group as 351748. No additional distinct desk established.",
+      "original_sha256": "217b947dd6ea9a8f860c396d8e59d5ce6b0ed1caabb608a680c5a54027e6794b",
+      "mask_sha256": "62fc472c8e88a251956c8db9fc87b8891c70d8f30cc254efa7c37b542fd7dd76"
+    },
+    {
+      "id": "LVIS:839532",
+      "image_id": "coco2017:000000375590",
+      "category": "desk",
+      "cohort": "optimization",
+      "status": "B",
+      "flags": [
+        "restricted",
+        "dual_use"
+      ],
+      "reason": "Hotel mirror table with drawer. Vanity versus writing desk unclear. Intersects historical exclusions.",
+      "original_sha256": "139850c280cab5eb5cdbd82844e4855c073df22c80dee85356494a7c975e68e6",
+      "mask_sha256": "ce17db8062e0b343e6ada4cd861639dcbee7783448e77cc9cd839e1d7f7b5412"
+    },
+    {
+      "id": "LVIS:839535",
+      "image_id": "coco2017:000000375590",
+      "category": "lamp",
+      "cohort": "optimization",
+      "status": "C",
+      "flags": [
+        "fixture",
+        "restricted"
+      ],
+      "reason": "Left sconce on wall bracket. Exclude shade and bracket as standalone lamp.",
+      "original_sha256": "a967005bc696ca4790f87d1edaf25f913b8fb0074b9e823ee27a07e1779a418b",
+      "mask_sha256": "17915b1ee12fe1de4c0e71857ce05632d3591d391c6032485a76939017205b84"
+    },
+    {
+      "id": "LVIS:839536",
+      "image_id": "coco2017:000000375590",
+      "category": "lamp",
+      "cohort": "optimization",
+      "status": "C",
+      "flags": [
+        "fixture",
+        "restricted"
+      ],
+      "reason": "Right sconce fixed to wall above bed. No freestanding support.",
+      "original_sha256": "4a631d0c2762a2c16804bb96f322292f264b8138b6c2283f7b55075cb69a0c5d",
+      "mask_sha256": "828d246537884bc9c1a8ac14e64a45d152fcc33fc0e6a08ebd53a262005cb449"
+    },
+    {
+      "id": "LVIS:999899",
+      "image_id": "coco2017:000000306822",
+      "category": "lamp",
+      "cohort": "inactive_expansion",
+      "status": "A",
+      "flags": [
+        "occluded"
+      ],
+      "reason": "Tall rectangular shade, thin stem and distinct base beside headphones. Shade annotation is a part. Minor obstruction at foot.",
+      "original_sha256": "77b578803ab6298f8bef460f6088ff2f6af0774813c901a409ac46f1b2279278",
+      "mask_sha256": "c539b964bdd1181946107ea0259b957cc73c5a88a95d92e5faf741d333bd3ec1"
+    },
+    {
+      "id": "LVIS:999900",
+      "image_id": "coco2017:000000306822",
+      "category": "lamp",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "truncated",
+        "occluded"
+      ],
+      "reason": "Bright clipped shade and partial stem behind laptop. Lower stand and base unobservable.",
+      "original_sha256": "dccbbea63122cade17999d1d64583207d24efea2db1daf9e0246cb646e2e7fcd",
+      "mask_sha256": "419c3c135bb9814bc6c0fd36316a2753d146e5afa38ae3526d2ad53810a3f592"
+    },
+    {
+      "id": "LVIS:999901",
+      "image_id": "coco2017:000000306822",
+      "category": "lamp",
+      "cohort": "inactive_expansion",
+      "status": "A",
+      "flags": [
+        "clear"
+      ],
+      "reason": "Smaller left rectangular shade has its own pull, stem and separate foot to left of 999899. Do not count its shade twice.",
+      "original_sha256": "7f51bcc579c294f5010ea3d1f76e806fd202003caf8a5d2fcc73d55d3f866f80",
+      "mask_sha256": "7867495612f1c7e3271c2254e4e404e6b4e0fd8b2503a05dfae258cb025c1a02"
+    },
+    {
+      "id": "LVIS:999906",
+      "image_id": "coco2017:000000306822",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "dual_use",
+        "truncated"
+      ],
+      "reason": "Plain tabletop below laptop spans lower frame. No visible desk-specific structure.",
+      "original_sha256": "039ef7a3f2134947a7c3af588812f3f59e08f4bbb52b0b849d37faefb305fc5f",
+      "mask_sha256": "1c0d8bfa60d33538f18d99f44410b4903d73f428810b9c7d62e1e3c7fbdd8b3e"
+    },
+    {
+      "id": "LVIS:764252",
+      "image_id": "coco2017:000000110593",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "A",
+      "flags": [
+        "truncated",
+        "occluded"
+      ],
+      "reason": "Continuous concave workstation in a cubicle with cable routing and visible central support. Mask follows the curved edge around equipment. Ends clipped.",
+      "original_sha256": "1eb2be81512e6bf0808cc64f070931c1adb852e3bd75d3ce1666d4faa8000818",
+      "mask_sha256": "86edbac46e6bfefb400595ba6009c0393477c04b5322a347558bd49d4bc4d271"
+    },
+    {
+      "id": "LVIS:10595",
+      "image_id": "coco2017:000000034196",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "truncated"
+      ],
+      "reason": "Glass corner with two wings. Right end and support cropped. One workstation versus joined tables unclear.",
+      "original_sha256": "096735f674f4841b5d770ea5dc8d6ff293a7440fc03bcfce0fe16474462acd40",
+      "mask_sha256": "6b82a25c928af3641d2ddb40c8d3f6f7337c90b88905e110f223960b13ce40ce"
+    },
+    {
+      "id": "LVIS:112397",
+      "image_id": "coco2017:000000192834",
+      "category": "desk",
+      "cohort": "optimization",
+      "status": "C",
+      "flags": [
+        "fragment",
+        "restricted"
+      ],
+      "reason": "Left edge of hotel surface cut by frame and chair. Historical ignore intersects.",
+      "original_sha256": "ea9305f273aa6c0b1386baf40f65940ea247f643a04f1071122634ab3c6d680e",
+      "mask_sha256": "e888b684055d8803c51d05473a51ec36426ef4453bf5c19bb59bbab51c9b653e"
+    },
+    {
+      "id": "LVIS:408861",
+      "image_id": "coco2017:000000208995",
+      "category": "lamp",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "truncated",
+        "occluded"
+      ],
+      "reason": "Several heads on one vertical pole. Upper head clipped and base hidden behind table. Stand versus fixed strip unclear.",
+      "original_sha256": "1af2c5d4b5b3eec5a057ebbeb7c19ecf1cefb51a5769c858d3a8a667c17f9585",
+      "mask_sha256": "11408d91b0beb0971989fa13094fbd45a8fa1728a0084ce57a1ee0b4f783488d"
+    },
+    {
+      "id": "LVIS:408863",
+      "image_id": "coco2017:000000208995",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "dual_use",
+        "truncated"
+      ],
+      "reason": "Wooden slab with solid side beside bed. Desk versus general table unclear despite laptop use.",
+      "original_sha256": "df7fb1042888644dbe489a59338cbd34b700a3f142948e8adb84a0ecc5605f74",
+      "mask_sha256": "c6ef1b9ba17515d572b489118b9c5d6c929b71c46cfdf5d1c7b3b63d60a34e0b"
+    },
+    {
+      "id": "LVIS:263048",
+      "image_id": "coco2017:000000089359",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment"
+      ],
+      "reason": "Only the lip and surface around the keyboard remain in frame.",
+      "original_sha256": "ff7987ae191a5169cabe34e2cccfdc2d66cfa965b4115821bb31db06f6dc133e",
+      "mask_sha256": "ce237c6e9e8c4cbc7a33d17050ed8892a896eab4d3827d3b62fc546ca1e19a56"
+    },
+    {
+      "id": "LVIS:984520",
+      "image_id": "coco2017:000000343225",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "dual_use",
+        "truncated"
+      ],
+      "reason": "Cluttered wooden edge above dark opening. Workbench versus desk unresolved.",
+      "original_sha256": "a1d6e1657ef080c78752510b0339709db24acbdb3051ab2962de999d4693969e",
+      "mask_sha256": "b598be4d446ea57c97bc0ab93c7a5318eeb93d912a22a1e54ca52261b3930500"
+    },
+    {
+      "id": "LVIS:1118636",
+      "image_id": "coco2017:000000576072",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "occluded",
+        "truncated"
+      ],
+      "reason": "Shaped workstation shelf over printer. Cat and laptop obscure most of the unit. Adjoining shelf extent unclear.",
+      "original_sha256": "ff3b88aafa5501c1c2927b2c1ba54801d1a5e1d9f1dedc179032aaab7525c221",
+      "mask_sha256": "07d1eebffd886ceeb7b361e0e16ba56ca948b9393303f443a883272b952f73be"
+    },
+    {
+      "id": "LVIS:849663",
+      "image_id": "coco2017:000000114729",
+      "category": "desk",
+      "cohort": "optimization",
+      "status": "B",
+      "flags": [
+        "restricted",
+        "truncated"
+      ],
+      "reason": "Glass top and rails intersect protected seating and historical ignore geometry. Lower support lost.",
+      "original_sha256": "75ccd0bc3cc98e5615f5688d03db3d8e6ef69192e1268b063729b7c6e5cfbb05",
+      "mask_sha256": "f2c9063f5b08bc21a84042bdfb982d69fbbffcf983b9f0f6c6689fa4d21f2ee7"
+    },
+    {
+      "id": "LVIS:737080",
+      "image_id": "coco2017:000000080853",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment",
+        "occluded"
+      ],
+      "reason": "Mask stops at wooden ledge below dog and monitor. Misses adjoining hutch and casework.",
+      "original_sha256": "b0db672d786dfabb306b2a8fed6fcc6a120735f96aabfa5a3842f2030e4d2b97",
+      "mask_sha256": "fc6c4a4454e67539e1443b3ac5486f4ca6bba80a0445aae39a11dfc02318018f"
+    },
+    {
+      "id": "LVIS:37748",
+      "image_id": "coco2017:000000489645",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "A",
+      "flags": [
+        "truncated",
+        "occluded"
+      ],
+      "reason": "Single wooden writing desk with two visible drawer banks and central knee opening. Mask follows top and visible pedestals to lower edge.",
+      "original_sha256": "ff2869e8fe17fbaea8f6a7c1e34b5aca18756f418b794819b92e1bae601215d6",
+      "mask_sha256": "41ca132b3190b961350857ab59e8b96689a35557a9b1580b4931f4d8b91c383d"
+    },
+    {
+      "id": "LVIS:707843",
+      "image_id": "coco2017:000000333842",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "truncated"
+      ],
+      "reason": "Contour visible under two freestanding risers. Support and whole furniture identity unclear.",
+      "original_sha256": "25b762bab92aaeb9d0200680dde5b8631bfba4c4590f0a9134f23519078d9286",
+      "mask_sha256": "a1e70450dced80bde5cbeaeea013f4e74525719bb3f388148449644cf8a926ca"
+    },
+    {
+      "id": "LVIS:993526",
+      "image_id": "coco2017:000000318906",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment"
+      ],
+      "reason": "Top strip around notebook and monitor only. Support outside frame.",
+      "original_sha256": "a1346994b6ced0940c4c6013367c72d0598c6722426d5b7695b64ea79d97e467",
+      "mask_sha256": "e4039186196ec1a1427a546f95eeceb1f40bf43e0d6701981729f44cf7972817"
+    },
+    {
+      "id": "LVIS:814271",
+      "image_id": "coco2017:000000139503",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "A",
+      "flags": [
+        "truncated",
+        "occluded"
+      ],
+      "reason": "Shaped front, integrated pull-out keyboard shelf and left storage define one computer desk. Visible extent cut at sides and bottom.",
+      "original_sha256": "6c1b375c3779ffeb0f7f2ef4c06e308bf34f3d81f329343f311baa65b586cb2e",
+      "mask_sha256": "140bf5be0f82f7c09c60690c501807a2ae1bbbae4aeaf01af3a24f82fd88c788"
+    },
+    {
+      "id": "LVIS:1017158",
+      "image_id": "coco2017:000000481810",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "dual_use",
+        "truncated"
+      ],
+      "reason": "Small dark table supporting laptop. Front and side cut away. No desk-specific structure.",
+      "original_sha256": "67f0a63891083b534fe2e83938e5389f475ee7edc7049d637a28fd45e189bf07",
+      "mask_sha256": "7338d02ed4db939577b776a31ff79908d4178d27e34fc78f2093f5f252e1634e"
+    },
+    {
+      "id": "LVIS:146564",
+      "image_id": "coco2017:000000166565",
+      "category": "cabinet",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "alias",
+        "truncated"
+      ],
+      "reason": "Under-desk drawer unit intersects file cabinet 146590 and desk. Lower unit clipped. Preserve both source records.",
+      "original_sha256": "cd43a5efa481a98c5b5f18d0e3c6870636086fdc70ea86d9ddca909bb06eeb77",
+      "mask_sha256": "fb064c4e29d66d65386f4026b7cf2dc957981f6c8325e5d4236b1ea5a277617c"
+    },
+    {
+      "id": "LVIS:146565",
+      "image_id": "coco2017:000000166565",
+      "category": "cabinet",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "alias",
+        "occluded"
+      ],
+      "reason": "Rear drawer block overlaps file cabinet 146592. Foreground surface hides lower extent.",
+      "original_sha256": "8caf8b3999698895476f191418c46350d0c83bec8598763f98d3eca74dee0a07",
+      "mask_sha256": "086de512d0c3ce62648436adf6a0d9d8277a01a79c30e54baf5c354cccd5a2fa"
+    },
+    {
+      "id": "LVIS:146574",
+      "image_id": "coco2017:000000166565",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "alias",
+        "occluded"
+      ],
+      "reason": "Long worktop with multiple filing units and seats. Adjoining surface and under-counter storage boundaries unresolved.",
+      "original_sha256": "a84014f91b71812b07c4710aab0811c6044fd9f06d4a58d22d9d7a449b0fdde2",
+      "mask_sha256": "44782415ab9e94c1fe0300972c6e74e0fcdee5571bf56425afab46d7f5b35acb"
+    },
+    {
+      "id": "LVIS:146589",
+      "image_id": "coco2017:000000166565",
+      "category": "lamp",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment"
+      ],
+      "reason": "Tiny rear dome with support obscured. Insufficient evidence of standalone lamp.",
+      "original_sha256": "b9af5a617f420e6b81e1e66a8b1b2c3f8816e1a9e30923116eac5b0e49713701",
+      "mask_sha256": "3a85e24a2d5f9b21d03c0498aaa92db8d193d4fe6b497073262083748a5c1832"
+    },
+    {
+      "id": "LVIS:963315",
+      "image_id": "coco2017:000000136917",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment",
+        "occluded"
+      ],
+      "reason": "Only surface around cat and keyboard. No reliable unit boundary.",
+      "original_sha256": "8640edb3e7c4c8909f6fbb3ea3f88fac660f1e967122c29dbf7507c027d5bad7",
+      "mask_sha256": "6aa2f8c3451697c8b48fb4efea62ebc3b2ee39f160a5b6b317a5b95218431d91"
+    },
+    {
+      "id": "LVIS:1065251",
+      "image_id": "coco2017:000000527283",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "occluded",
+        "truncated"
+      ],
+      "reason": "Pale computer surface in row of workstations. Legs and chair obscure unit boundaries.",
+      "original_sha256": "553c4c72d318cf9eb9f3ab61bff3e790b4f25b4bbaaddc44f65811d56bc8e757",
+      "mask_sha256": "03299054986c9be2a3ef2dd6416ebadfd5bfa40c55fa988682a7414092d5e975"
+    },
+    {
+      "id": "LVIS:1065252",
+      "image_id": "coco2017:000000527283",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment"
+      ],
+      "reason": "Small rear corner behind chair. No distinct desk supported by this sliver.",
+      "original_sha256": "2f369985dc3db7ddde467fda54db2303bbbb9bc658da16e3086db894be4c3cba",
+      "mask_sha256": "5b8c0e9b4b3a758e2f96d6e785e3b7b7e0da575dc12f1adb4c10165f4c45b4bf"
+    },
+    {
+      "id": "LVIS:60644",
+      "image_id": "coco2017:000000195538",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "repeated_view",
+        "truncated"
+      ],
+      "reason": "Probable frontal view of pedestal desk 156540 with matching drawers, power strip and peripherals. Avoid counting the same furniture again.",
+      "original_sha256": "19fd3dba62fb03a916fb8f25dca74560cd6c653a0c492f6744b989906bbbdbbd",
+      "mask_sha256": "b6fa889836319bc99085857159b8ccfab62edd701d25d24f03bc417c31e53f35"
+    },
+    {
+      "id": "LVIS:954696",
+      "image_id": "coco2017:000000359931",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "fragment",
+        "occluded"
+      ],
+      "reason": "Visible patches under computers and boxes do not establish worktop limits.",
+      "original_sha256": "01e204bc3e8f18adc6341ba3091488f424fdab50dd22bf45a1859dbc1584745b",
+      "mask_sha256": "8ca846ce84851306cc86963addc0d40567a5c3194841c5a9d0380cd0347e380c"
+    },
+    {
+      "id": "LVIS:1176904",
+      "image_id": "coco2017:000000516008",
+      "category": "desk",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "dual_use",
+        "truncated"
+      ],
+      "reason": "Plain pale surface with computer stand. No clear dedicated furniture form.",
+      "original_sha256": "6fc98c853ed505f1ef414180c713b4bf1e0f2c150d0b4c714ceb8d4703ccc2bd",
+      "mask_sha256": "d58c3da59b04551e84c947bf6385a4a14811dcda24a7fdad7eae6640ab50d585"
+    },
+    {
+      "id": "LVIS:952119",
+      "image_id": "coco2017:000000302240",
+      "category": "cabinet",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "front",
+        "occluded"
+      ],
+      "reason": "Single overhead cabinet door partly behind person. No enclosed unit extent.",
+      "original_sha256": "9e882c6b701622f36f61dd4526e0568fbaf5a04bf72b5d5502f650f52341b017",
+      "mask_sha256": "eab2382a88f532b72239d2ce3fd9c71666082426421c2e2c3fe5718f4df27ccd"
+    },
+    {
+      "id": "LVIS:952120",
+      "image_id": "coco2017:000000302240",
+      "category": "cabinet",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "front"
+      ],
+      "reason": "Left door over refrigerator. Neighboring door shares surround.",
+      "original_sha256": "35448e442441ece200cd5d3bed2de7384d9286d635f28b9e629b949721cfeb14",
+      "mask_sha256": "6229fe1607fbcb9785fe65845909f30d996f3391f15be6fe00b3af5d69cd4044"
+    },
+    {
+      "id": "LVIS:952121",
+      "image_id": "coco2017:000000302240",
+      "category": "cabinet",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "front"
+      ],
+      "reason": "Right door over refrigerator. Adjacent door and frame excluded.",
+      "original_sha256": "b6acc5fa196419d5a705e7fcd072081d55556982dcb54923bccc2aa48acd9a94",
+      "mask_sha256": "9558efb35fd021209b701ed7d927f716273d45c4a96880b18e7bea2bea9b11e8"
+    },
+    {
+      "id": "LVIS:952122",
+      "image_id": "coco2017:000000302240",
+      "category": "cabinet",
+      "cohort": "inactive_expansion",
+      "status": "C",
+      "flags": [
+        "front",
+        "occluded"
+      ],
+      "reason": "Single door panel beside head. Shared cabinet boundary missing.",
+      "original_sha256": "4ea47726f3663a6ae4334731e84c05b4e0b2d9f5842a54a9cf77fb2ad22a1bda",
+      "mask_sha256": "391f73ffe8be0c6c24ebf250d2121225f8c8dc26f0a90fa24790b9467a2e30cd"
+    },
+    {
+      "id": "LVIS:690786",
+      "image_id": "coco2017:000000139326",
+      "category": "cabinet",
+      "cohort": "inactive_expansion",
+      "status": "B",
+      "flags": [
+        "truncated",
+        "integrated"
+      ],
+      "reason": "Wooden radio console fills frame. Top, right and bottom clipped. Storage versus appliance housing and unit limits unresolved.",
+      "original_sha256": "6fcdb6453eb990efbd0a3c5c60d001f5feca5bf43718b5575ac19f9eb4290ec5",
+      "mask_sha256": "bb10cfd7febbf0beb2176a464324f1e7d9fd5aa049325f0a947b91f6be59f6ed"
+    },
+    {
+      "id": "LVIS:708231",
+      "image_id": "coco2017:000000452459",
+      "category": "desk",
+      "cohort": "inner_development",
+      "status": "C",
+      "flags": [
+        "partition_excluded"
+      ],
+      "reason": "Exposed internal development. Integrity checks only.",
+      "original_sha256": "449a60cb54f428b3979dcfd18a0229457c8a869ec0c31bfd6134b83d62c25846",
+      "mask_sha256": "908bfd679205f33e5863b7ecb1190aab720e238c82a54f116ea748c2484bd79e"
+    },
+    {
+      "id": "LVIS:1033799",
+      "image_id": "coco2017:000000305093",
+      "category": "lamp",
+      "cohort": "inner_development",
+      "status": "C",
+      "flags": [
+        "partition_excluded"
+      ],
+      "reason": "Exposed internal development. Integrity checks only.",
+      "original_sha256": "de56b3da5522fcbdbe97b12430ec38ecc265bb78220ca9a8283389172354d5d3",
+      "mask_sha256": "085df9a11a1af246edffa256e372f33b0ea68a0f5baaa567f8048ae605217514"
+    },
+    {
+      "id": "LVIS:1033800",
+      "image_id": "coco2017:000000305093",
+      "category": "lamp",
+      "cohort": "inner_development",
+      "status": "C",
+      "flags": [
+        "partition_excluded"
+      ],
+      "reason": "Exposed internal development. Integrity checks only.",
+      "original_sha256": "bae6a24f1b6ad6bbec961d1f7c07e8a6bb149d2561a26d8675694ea2fa3fcd8b",
+      "mask_sha256": "05095da05d93efba92abf7c15846ad303d0e530dfc175be317c878201f45f306"
+    },
+    {
+      "id": "LVIS:954106",
+      "image_id": "coco2017:000000484123",
+      "category": "lamp",
+      "cohort": "inner_development",
+      "status": "C",
+      "flags": [
+        "partition_excluded"
+      ],
+      "reason": "Exposed internal development. Integrity checks only.",
+      "original_sha256": "6b6415f6c7136cf2ca1f24ab4911308886fd12e78e7b06c7b92b875894af6d87",
+      "mask_sha256": "47c7c0be9aeaded1d5b9cb6fe96d7d34df209167e94196387abdf98778e504c5"
+    },
+    {
+      "id": "LVIS:954107",
+      "image_id": "coco2017:000000484123",
+      "category": "lamp",
+      "cohort": "inner_development",
+      "status": "C",
+      "flags": [
+        "partition_excluded"
+      ],
+      "reason": "Exposed internal development. Integrity checks only.",
+      "original_sha256": "fe1594dbec89b3773b5275d5ad27c1ea1f7bf7c32a0f7da07e87cf492bf19f19",
+      "mask_sha256": "924ff054904b2e4286bc49c15822f6171dacbaf2976a5c4d52f9999ed89d57a2"
+    },
+    {
+      "id": "LVIS:952952",
+      "image_id": "coco2017:000000516834",
+      "category": "lamp",
+      "cohort": "inactive_expansion",
+      "status": "A",
+      "flags": [
+        "truncated",
+        "occluded"
+      ],
+      "reason": "Articulated task lamp with dark shade and jointed support reaching desk. Upper shade clipped and mounting foot partly obscured by supplies.",
+      "original_sha256": "f91567eaa2bf33f65f733ad389774e4544a48eb3816038c64c291d39bf35efe6",
+      "mask_sha256": "9594dedbdf1fa00d88fab0ed98b2d070b6143bf6ddaaf05b7e8011ef003781ea"
+    }
+  ],
+  "private_sha256": {
+    "native-import.json": "5102ad41849c360a399370c97865d7e7fa3ae90e4adf62843634170b61406744",
+    "evidence.json": "dc3d3c357e351418916e123f41430691f2b00065638730541e30584f5d546208",
+    "scores.json": "546ef05930b701277e1d8f504e85c446d7ee1d89762544e72c7b629e6b6f7238",
+    "summary.json": "528e709cd4f78117acbef04b010e5c3d2522bb25a92eef8bca24d6cc5bb1b083"
+  }
+}

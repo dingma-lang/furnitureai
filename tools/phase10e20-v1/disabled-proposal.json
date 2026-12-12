@@ -1,0 +1,48 @@
+{
+  "schema": "design-only-e20-v1",
+  "enabled": false,
+  "training_authorized": false,
+  "dataset_active": false,
+  "dataset_sha256": "5102ad41849c360a399370c97865d7e7fa3ae90e4adf62843634170b61406744",
+  "initialization": "Original local OWLv2, require original_base_sha256 from pinned E18 binding",
+  "immutable": ["encoder", "text", "class projection", "shift and scale", "box head", "objectness"],
+  "first_gate": {
+    "purpose": "Training-side query and geometry coverage only",
+    "eligible_photo_selector": "distinct photographs of qualified_source_positive_e20 only",
+    "max_photos": 8,
+    "max_forwards": 8,
+    "max_backwards": 0,
+    "updates": 0,
+    "max_seconds": 180,
+    "max_allocated_gib": 6.5,
+    "precision": "fp32",
+    "checks": [
+      "Recheck hashes, cohorts, rights, restrictions, no evaluation inputs and exact 6 Desk plus 3 Lamp targets",
+      "Check finite boxes, logits and scores, prompt order, invert padding, mask extent and native instance ownership",
+      "Report original query coverage and maximum target score at IoU 0.5 and 0.75 per instance without threshold selection",
+      "Record parameter/buffer hashes before and after. Stop on mismatch, nonfinite values, budget overrun or failed frame check"
+    ]
+  },
+  "later_training_concept": {
+    "requires_separate_design_tests_and_approval": true,
+    "preconditions": [
+      "Resolve the sparse category and source-isolated supervision gaps documented in RESULTS.md",
+      "Require matched trusted confusions and positive evidence per tuned class and a disjoint source-group development panel",
+      "CPU synthetic tests for gradient masking, clipping, exact pass-through, finite loss and zero gradients on ignored regions",
+      "Pass first gate before reconsidering this proposal"
+    ],
+    "purpose": "Precision at comparable recall with a frozen detector and tiny class-specific proposal veto",
+    "method": "One independent linear veto per supported class using frozen query features. Subtract only a bounded nonnegative penalty from the original logit. All unsupported classes bypass. Positive matches including Desk and Lamp penalize suppression, only trusted class-specific negative hits can reward it. Never use unlabelled queries as background.",
+    "positive_inventory": ["sofa", "chair", "table", "bed", "desk", "lamp"],
+    "no_positive": ["cabinet"],
+    "class_balance": "Average within source group then across groups and eligible classes. No replication of sparse groups. No cross-class negatives.",
+    "update_ceiling_if_separately_approved": 17,
+    "epoch_ceiling": 1,
+    "max_photos": 68,
+    "max_training_forwards": 68,
+    "max_seconds": 300,
+    "max_allocated_gib": 6.5,
+    "stop": "Abort on any upward logit drift, changed original box, unsupported-class change, nonfinite gradient or loss, excess budget or leakage.",
+    "production_default": "unchanged original OWLv2"
+  }
+}
