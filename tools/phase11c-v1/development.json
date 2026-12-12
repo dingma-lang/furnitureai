@@ -1,0 +1,1105 @@
+{
+  "checkpoint": "aed0112cf7fbacc61dbf45c629a6985e114ed1d1bfb18626ca22f2dcc2aa6897",
+  "original": {
+    "tp": 42,
+    "fp": 25,
+    "fn": 19,
+    "precision": 0.6268656716417911,
+    "recall": 0.6885245901639344,
+    "ap50": 0.7498814303618803,
+    "ap75": 0.5527764298889658,
+    "chair": {
+      "tp": 24,
+      "fp": 19,
+      "fn": 15,
+      "precision": 0.5581395348837209,
+      "recall": 0.6153846153846154,
+      "ap50": 0.554594786135146,
+      "ap75": 0.3174523448295566,
+      "duplicate_fp": 1,
+      "mean_matched_iou": 0.81292981134276,
+      "unknown_unmatched": 634
+    },
+    "post": 284,
+    "chairs": 57,
+    "exact_precision": 0.6885245901639344
+  },
+  "adapter": {
+    "tp": 45,
+    "fp": 25,
+    "fn": 16,
+    "precision": 0.6428571428571429,
+    "recall": 0.7377049180327869,
+    "ap50": 0.7931012032030762,
+    "ap75": 0.6066952977844067,
+    "chair": {
+      "tp": 27,
+      "fp": 19,
+      "fn": 12,
+      "precision": 0.5869565217391305,
+      "recall": 0.6923076923076923,
+      "ap50": 0.6842541046587338,
+      "ap75": 0.40990201782281,
+      "duplicate_fp": 1,
+      "mean_matched_iou": 0.8290884808273719,
+      "unknown_unmatched": 570
+    },
+    "post": 294,
+    "chairs": 70,
+    "exact_precision": 0.8076923076923077
+  },
+  "photos": [
+    {
+      "photo": "3bbe66ac1c67d151",
+      "group": "2f4596b27f92c557",
+      "source": "legacy_openimages",
+      "objects": 2,
+      "original": [
+        2,
+        4
+      ],
+      "adapter": [
+        2,
+        4
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        3,
+        3
+      ],
+      "new_unknown": 0,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "10684f436e1b45a3",
+      "group": "07663cf3179f7d5a",
+      "source": "phase6a_openimages",
+      "objects": 2,
+      "original": [
+        2,
+        1
+      ],
+      "adapter": [
+        2,
+        1
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        0,
+        0
+      ],
+      "new_unknown": 0,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "4453f90a93ea65a6",
+      "group": "097c9ddd8f716d7a",
+      "source": "legacy_openimages",
+      "objects": 2,
+      "original": [
+        2,
+        0
+      ],
+      "adapter": [
+        2,
+        0
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        0,
+        0
+      ],
+      "new_unknown": 0,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "6b8ea9e11a8e775c",
+      "group": "9ae71f6054bef1bb",
+      "source": "phase6a_openimages",
+      "objects": 4,
+      "original": [
+        4,
+        12
+      ],
+      "adapter": [
+        4,
+        10
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 1,
+      "removed_fp": 3,
+      "unknown_chair": [
+        0,
+        0
+      ],
+      "new_unknown": 0,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "benefit"
+    },
+    {
+      "photo": "211a1d25f8d18c81",
+      "group": "4cb9e1c7e5fbffc7",
+      "source": "legacy_openimages",
+      "objects": 1,
+      "original": [
+        1,
+        1
+      ],
+      "adapter": [
+        1,
+        1
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        1,
+        2
+      ],
+      "new_unknown": 1,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "9f140b6c6ef8e309",
+      "group": "42ebd53ef04f93c8",
+      "source": "phase6d_coco",
+      "objects": 8,
+      "original": [
+        6,
+        0
+      ],
+      "adapter": [
+        6,
+        0
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        3,
+        3
+      ],
+      "new_unknown": 1,
+      "removed_unknown": 1,
+      "iou75_up": 1,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "2d758532e23535b6",
+      "group": "901072ac2bdc5e23",
+      "source": "phase7_LVIS",
+      "objects": 2,
+      "original": [
+        0,
+        0
+      ],
+      "adapter": [
+        0,
+        0
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        0,
+        1
+      ],
+      "new_unknown": 1,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "028ed019c4628aab",
+      "group": "0dc376ea8fd5513b",
+      "source": "phase6d_coco",
+      "objects": 3,
+      "original": [
+        3,
+        0
+      ],
+      "adapter": [
+        3,
+        0
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        1,
+        3
+      ],
+      "new_unknown": 2,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "34ad02aac676ca5c",
+      "group": "8b5de79cf115a47f",
+      "source": "phase6d_coco",
+      "objects": 2,
+      "original": [
+        2,
+        0
+      ],
+      "adapter": [
+        2,
+        0
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        0,
+        1
+      ],
+      "new_unknown": 1,
+      "removed_unknown": 0,
+      "iou75_up": 1,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "a33e98d426a09045",
+      "group": "499fa7bc18624b50",
+      "source": "phase6d_coco",
+      "objects": 3,
+      "original": [
+        3,
+        0
+      ],
+      "adapter": [
+        3,
+        0
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        0,
+        0
+      ],
+      "new_unknown": 0,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "835e6d9ad9640ddf",
+      "group": "a357aa55410ccb0c",
+      "source": "phase6d_coco",
+      "objects": 3,
+      "original": [
+        3,
+        0
+      ],
+      "adapter": [
+        3,
+        0
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        0,
+        1
+      ],
+      "new_unknown": 1,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "99b32b847cabaf16",
+      "group": "bfbd6a8975ee4926",
+      "source": "phase8c_LVIS",
+      "objects": 1,
+      "original": [
+        1,
+        1
+      ],
+      "adapter": [
+        1,
+        1
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        2,
+        4
+      ],
+      "new_unknown": 2,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "group": "d766292f9555d035",
+      "source": "phase6d_coco",
+      "objects": 13,
+      "original": [
+        0,
+        0
+      ],
+      "adapter": [
+        3,
+        0
+      ],
+      "gained": 3,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        0,
+        0
+      ],
+      "new_unknown": 0,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "benefit"
+    },
+    {
+      "photo": "39765d302281a4b5",
+      "group": "70884e4203204b7f",
+      "source": "phase6d_coco",
+      "objects": 3,
+      "original": [
+        2,
+        0
+      ],
+      "adapter": [
+        2,
+        0
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        0,
+        2
+      ],
+      "new_unknown": 2,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "08ed526045badd53",
+      "group": "dfeb0b13d31cd90f",
+      "source": "phase6d_coco",
+      "objects": 5,
+      "original": [
+        4,
+        0
+      ],
+      "adapter": [
+        4,
+        0
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        3,
+        3
+      ],
+      "new_unknown": 0,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "19d1729908d577f6",
+      "group": "67eb3bb1d92306a7",
+      "source": "phase8c_LVIS",
+      "objects": 1,
+      "original": [
+        1,
+        0
+      ],
+      "adapter": [
+        1,
+        2
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 2,
+      "removed_fp": 0,
+      "unknown_chair": [
+        0,
+        0
+      ],
+      "new_unknown": 0,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "regression"
+    },
+    {
+      "photo": "138b1d5b0705fc19",
+      "group": "eed6f21757fa9711",
+      "source": "phase8c_LVIS",
+      "objects": 1,
+      "original": [
+        1,
+        0
+      ],
+      "adapter": [
+        1,
+        0
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        1,
+        1
+      ],
+      "new_unknown": 0,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "8539efff7560109b",
+      "group": "2e1e310860a6ca47",
+      "source": "phase6d_coco",
+      "objects": 1,
+      "original": [
+        1,
+        0
+      ],
+      "adapter": [
+        1,
+        0
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 0,
+      "removed_fp": 0,
+      "unknown_chair": [
+        0,
+        0
+      ],
+      "new_unknown": 0,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    },
+    {
+      "photo": "0d4668a71b41c8f1",
+      "group": "9665892a4ac77e97",
+      "source": "phase6a_openimages",
+      "objects": 4,
+      "original": [
+        4,
+        6
+      ],
+      "adapter": [
+        4,
+        6
+      ],
+      "gained": 0,
+      "lost": 0,
+      "added_fp": 1,
+      "removed_fp": 1,
+      "unknown_chair": [
+        0,
+        0
+      ],
+      "new_unknown": 0,
+      "removed_unknown": 0,
+      "iou75_up": 0,
+      "direction": "unchanged"
+    }
+  ],
+  "direction": {
+    "unchanged": 16,
+    "benefit": 2,
+    "regression": 1
+  },
+  "without_gain_group": [
+    {
+      "tp": 42,
+      "fp": 25,
+      "fn": 6,
+      "precision": 0.6268656716417911,
+      "recall": 0.875,
+      "ap50": 0.846577237592342,
+      "ap75": 0.6303573187950517,
+      "chair": {
+        "tp": 24,
+        "fp": 19,
+        "fn": 4,
+        "precision": 0.5581395348837209,
+        "recall": 0.8571428571428571,
+        "ap50": 0.7456723068364323,
+        "ap75": 0.4313831303596956,
+        "duplicate_fp": 1,
+        "mean_matched_iou": 0.81292981134276,
+        "unknown_unmatched": 516
+      },
+      "post": 269,
+      "chairs": 57
+    },
+    {
+      "tp": 42,
+      "fp": 25,
+      "fn": 6,
+      "precision": 0.6268656716417911,
+      "recall": 0.875,
+      "ap50": 0.8689872837424275,
+      "ap75": 0.6767946635933435,
+      "chair": {
+        "tp": 24,
+        "fp": 19,
+        "fn": 4,
+        "precision": 0.5581395348837209,
+        "recall": 0.8571428571428571,
+        "ap50": 0.8129024452866884,
+        "ap75": 0.4815862538634816,
+        "duplicate_fp": 1,
+        "mean_matched_iou": 0.8300051576966999,
+        "unknown_unmatched": 463
+      },
+      "post": 278,
+      "chairs": 67
+    }
+  ],
+  "misses": [
+    {
+      "photo": "9f140b6c6ef8e309",
+      "category": "chair",
+      "gt": 5,
+      "geometric_queries": 77,
+      "max_iou": 0.9758374328484871,
+      "query": 1883,
+      "peak": 0.2139988321481296,
+      "peak_winner": "sofa",
+      "original_winner": "sofa",
+      "peak_iou": 0.9615602991172619,
+      "bound": "possible_before_nms",
+      "reason": "chair_sofa"
+    },
+    {
+      "photo": "9f140b6c6ef8e309",
+      "category": "chair",
+      "gt": 6,
+      "geometric_queries": 1,
+      "max_iou": 0.5456007572493582,
+      "query": 1162,
+      "peak": 0.09754106658793696,
+      "peak_winner": "chair",
+      "original_winner": "chair",
+      "peak_iou": 0.5456007572493582,
+      "bound": "possible_before_nms",
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "2d758532e23535b6",
+      "category": "bed",
+      "gt": 0,
+      "geometric_queries": 58,
+      "max_iou": 0.890867712827315,
+      "query": 2108,
+      "peak": 0.06800260392678588,
+      "peak_winner": "chair",
+      "original_winner": "desk",
+      "peak_iou": 0.500600912067192,
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "2d758532e23535b6",
+      "category": "bed",
+      "gt": 1,
+      "geometric_queries": 52,
+      "max_iou": 0.9667987672166513,
+      "query": 1508,
+      "peak": 0.038435137261052355,
+      "peak_winner": "lamp",
+      "original_winner": "lamp",
+      "peak_iou": 0.8659267489066378,
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "category": "sofa",
+      "gt": 0,
+      "geometric_queries": 17,
+      "max_iou": 0.6002946211784836,
+      "query": 1709,
+      "peak": 0.043831885325516615,
+      "peak_winner": "sofa",
+      "original_winner": "sofa",
+      "peak_iou": 0.6002946211784836,
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "category": "sofa",
+      "gt": 1,
+      "geometric_queries": 4,
+      "max_iou": 0.6947765548737941,
+      "query": 1691,
+      "peak": 0.0408781494773196,
+      "peak_winner": "sofa",
+      "original_winner": "sofa",
+      "peak_iou": 0.55631887348772,
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "category": "chair",
+      "gt": 1,
+      "geometric_queries": 5,
+      "max_iou": 0.6643178159502992,
+      "query": 1691,
+      "peak": 0.02908081929081273,
+      "peak_winner": "sofa",
+      "original_winner": "sofa",
+      "peak_iou": 0.5816853803855446,
+      "bound": "score_ceiling",
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "category": "chair",
+      "gt": 2,
+      "geometric_queries": 19,
+      "max_iou": 0.8634211593290891,
+      "query": 1833,
+      "peak": 0.13713191067505848,
+      "peak_winner": "sofa",
+      "original_winner": "sofa",
+      "peak_iou": 0.7975752675351828,
+      "bound": "possible_before_nms",
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "category": "chair",
+      "gt": 3,
+      "geometric_queries": 11,
+      "max_iou": 0.9402072565027321,
+      "query": 1491,
+      "peak": 0.13137933696472465,
+      "peak_winner": "sofa",
+      "original_winner": "sofa",
+      "peak_iou": 0.9250675185284545,
+      "bound": "possible_before_nms",
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "category": "chair",
+      "gt": 4,
+      "geometric_queries": 2,
+      "max_iou": 0.71901464441262,
+      "query": 1351,
+      "peak": 0.008383901535655847,
+      "peak_winner": "chair",
+      "original_winner": "sofa",
+      "peak_iou": 0.71901464441262,
+      "bound": "score_ceiling",
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "category": "chair",
+      "gt": 5,
+      "geometric_queries": 1,
+      "max_iou": 0.6363898890294974,
+      "query": 1121,
+      "peak": 0.0231442511885408,
+      "peak_winner": "sofa",
+      "original_winner": "sofa",
+      "peak_iou": 0.6363898890294974,
+      "bound": "score_ceiling",
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "category": "chair",
+      "gt": 6,
+      "geometric_queries": 4,
+      "max_iou": 0.5412494642862256,
+      "query": 963,
+      "peak": 0.0029556409488828953,
+      "peak_winner": "chair",
+      "original_winner": "chair",
+      "peak_iou": 0.5030842143874262,
+      "bound": "score_ceiling",
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "category": "chair",
+      "gt": 7,
+      "geometric_queries": 83,
+      "max_iou": 0.9144322206849201,
+      "query": 2287,
+      "peak": 0.2238527402745549,
+      "peak_winner": "sofa",
+      "original_winner": "sofa",
+      "peak_iou": 0.8032691887176059,
+      "bound": "competition_ceiling",
+      "reason": "chair_sofa"
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "category": "chair",
+      "gt": 10,
+      "geometric_queries": 9,
+      "max_iou": 0.7917863423481006,
+      "query": 1367,
+      "peak": 0.22295711769951024,
+      "peak_winner": "sofa",
+      "original_winner": "sofa",
+      "peak_iou": 0.6765462449876609,
+      "bound": "competition_ceiling",
+      "reason": "chair_sofa"
+    },
+    {
+      "photo": "39765d302281a4b5",
+      "category": "chair",
+      "gt": 0,
+      "geometric_queries": 14,
+      "max_iou": 0.8478340313515838,
+      "query": 1487,
+      "peak": 0.06132483415013367,
+      "peak_winner": "sofa",
+      "original_winner": "sofa",
+      "peak_iou": 0.8478340313515838,
+      "bound": "competition_ceiling",
+      "reason": "below_threshold"
+    },
+    {
+      "photo": "08ed526045badd53",
+      "category": "chair",
+      "gt": 3,
+      "geometric_queries": 4,
+      "max_iou": 0.7364976675534054,
+      "query": 1780,
+      "peak": 0.05440819805146577,
+      "peak_winner": "chair",
+      "original_winner": "chair",
+      "peak_iou": 0.5213038904749618,
+      "bound": "score_ceiling",
+      "reason": "below_threshold"
+    }
+  ],
+  "scored_mismatches": [
+    {
+      "photo": "3bbe66ac1c67d151",
+      "added": false,
+      "category": "bed",
+      "query": 552,
+      "score": 0.22111749649047852,
+      "same_iou": 0.199993484468392,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "3bbe66ac1c67d151",
+      "added": false,
+      "category": "bed",
+      "query": 906,
+      "score": 0.19528831541538239,
+      "same_iou": 0.4146479763429117,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "3bbe66ac1c67d151",
+      "added": false,
+      "category": "bed",
+      "query": 1072,
+      "score": 0.16891537606716156,
+      "same_iou": 0.19313102300022794,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "3bbe66ac1c67d151",
+      "added": false,
+      "category": "bed",
+      "query": 2030,
+      "score": 0.15708710253238678,
+      "same_iou": 0.2950852487098001,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "10684f436e1b45a3",
+      "added": false,
+      "category": "chair",
+      "query": 2285,
+      "score": 0.603669285774231,
+      "same_iou": 0.0,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "weak_or_no_overlap"
+    },
+    {
+      "photo": "6b8ea9e11a8e775c",
+      "added": false,
+      "category": "chair",
+      "query": 2713,
+      "score": 0.44148412346839905,
+      "same_iou": 0.0,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "weak_or_no_overlap"
+    },
+    {
+      "photo": "6b8ea9e11a8e775c",
+      "added": false,
+      "category": "chair",
+      "query": 2654,
+      "score": 0.5864787697792053,
+      "same_iou": 0.0,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "weak_or_no_overlap"
+    },
+    {
+      "photo": "6b8ea9e11a8e775c",
+      "added": false,
+      "category": "chair",
+      "query": 3262,
+      "score": 0.2008359581232071,
+      "same_iou": 0.37530262869350267,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "mixed"
+    },
+    {
+      "photo": "6b8ea9e11a8e775c",
+      "added": false,
+      "category": "chair",
+      "query": 2719,
+      "score": 0.1907912939786911,
+      "same_iou": 0.03731004138905033,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "weak_or_no_overlap"
+    },
+    {
+      "photo": "6b8ea9e11a8e775c",
+      "added": false,
+      "category": "chair",
+      "query": 2840,
+      "score": 0.41971907019615173,
+      "same_iou": 0.0708571525831038,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "weak_or_no_overlap"
+    },
+    {
+      "photo": "6b8ea9e11a8e775c",
+      "added": false,
+      "category": "chair",
+      "query": 2844,
+      "score": 0.3391379415988922,
+      "same_iou": 0.5851020046988991,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "duplicate"
+    },
+    {
+      "photo": "6b8ea9e11a8e775c",
+      "added": false,
+      "category": "chair",
+      "query": 2725,
+      "score": 0.40333396196365356,
+      "same_iou": 0.46432456233273944,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "6b8ea9e11a8e775c",
+      "added": false,
+      "category": "chair",
+      "query": 2850,
+      "score": 0.3950442373752594,
+      "same_iou": 0.2374496302762681,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "6b8ea9e11a8e775c",
+      "added": true,
+      "category": "chair",
+      "query": 2790,
+      "score": 0.16090406477451324,
+      "same_iou": 0.10559604436255364,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "6b8ea9e11a8e775c",
+      "added": false,
+      "category": "chair",
+      "query": 2792,
+      "score": 0.2944726347923279,
+      "same_iou": 0.19092553500404544,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "211a1d25f8d18c81",
+      "added": false,
+      "category": "bed",
+      "query": 2067,
+      "score": 0.16399061679840088,
+      "same_iou": 0.44037977198198486,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "99b32b847cabaf16",
+      "added": false,
+      "category": "sofa",
+      "query": 1291,
+      "score": 0.1744544506072998,
+      "same_iou": 0.31595218035301365,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "19d1729908d577f6",
+      "added": true,
+      "category": "chair",
+      "query": 2947,
+      "score": 0.18037503957748413,
+      "same_iou": 0.0,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "weak_or_no_overlap"
+    },
+    {
+      "photo": "19d1729908d577f6",
+      "added": true,
+      "category": "chair",
+      "query": 2245,
+      "score": 0.17220480740070343,
+      "same_iou": 0.283722649508871,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "0d4668a71b41c8f1",
+      "added": false,
+      "category": "chair",
+      "query": 2667,
+      "score": 0.1744171530008316,
+      "same_iou": 0.24550805498051703,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "mixed"
+    },
+    {
+      "photo": "0d4668a71b41c8f1",
+      "added": false,
+      "category": "chair",
+      "query": 2165,
+      "score": 0.19487914443016052,
+      "same_iou": 0.11180548593478792,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "0d4668a71b41c8f1",
+      "added": true,
+      "category": "chair",
+      "query": 2422,
+      "score": 0.16384583711624146,
+      "same_iou": 0.4964409649870427,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "0d4668a71b41c8f1",
+      "added": false,
+      "category": "chair",
+      "query": 2121,
+      "score": 0.28898507356643677,
+      "same_iou": 0.06294935674660317,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    },
+    {
+      "photo": "0d4668a71b41c8f1",
+      "added": false,
+      "category": "chair",
+      "query": 1955,
+      "score": 0.1505708396434784,
+      "same_iou": 0.0942913993246356,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "weak_or_no_overlap"
+    },
+    {
+      "photo": "0d4668a71b41c8f1",
+      "added": false,
+      "category": "chair",
+      "query": 2017,
+      "score": 0.41899189352989197,
+      "same_iou": 0.061564693582878326,
+      "other_iou": 0,
+      "other_label": null,
+      "reason": "fragment"
+    }
+  ],
+  "fp_counts": {
+    "fragment": 15,
+    "weak_or_no_overlap": 7,
+    "mixed": 2,
+    "duplicate": 1
+  }
+}

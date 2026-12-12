@@ -1,0 +1,21 @@
+{
+  "historical": {
+    "development": 36,
+    "train": 120
+  },
+  "frozen_slots": {
+    "provisional_candidate": 18,
+    "unresolved_screening": 23,
+    "quarantined_licensing_not_acquired": 16,
+    "quarantined_scene": 3
+  },
+  "provisional_native_mid_counts": {
+    "3": 6,
+    "5": 2,
+    "4": 4,
+    "1": 2,
+    "2": 4
+  },
+  "inactive_modern": 3,
+  "qualified_for_complete_seven_class_independent_evaluation": 0
+}

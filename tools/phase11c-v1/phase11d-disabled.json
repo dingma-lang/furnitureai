@@ -1,0 +1,44 @@
+{
+  "phase": "11D",
+  "enabled": false,
+  "authorized": false,
+  "arms": 1,
+  "objective": "Preserve whole-Chair recoveries while reducing repeated high scores on pieces of the same Chair. Training-only geometry flagged 18 to 27 part-like Chair outputs across 11 to 15 groups. The existing 262 scoped negatives all score below 0.027, so they barely constrain these outputs.",
+  "initialization": {
+    "detector_sha256": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+    "frozen_11b_sha256": "aed0112cf7fbacc61dbf45c629a6985e114ed1d1bfb18626ca22f2dcc2aa6897",
+    "partition_sha256": "3bcb0853063aa342e997b67d9e4608a5d399a2f83bdb2ae177e0be3f214763b5",
+    "trainable": "One zero-initialized 512-vector v on centered 11B visual coordinates. Keep every existing weight fixed. For Chair only, add tanh(x @ w11B + x[:512] @ v) to original OWLv2. The entire correction stays within +/-1. At v=0 require 11B equivalence.",
+    "descriptions": "Retain the same nine frozen inputs. No new prompts. The frozen ablations give little evidence of direct incremental contribution."
+  },
+  "training_scope": {
+    "images": 55,
+    "source_groups": 52,
+    "reuse": "Use 11B training caches, masks and source-group weights only. Preserve 84 positive terms, 262 scoped negatives, 58 competition terms and six same-object pairs.",
+    "new_pair_gate": "From training photos only, require an admitted complete, non-truncated individual Chair with registered native instance mask, no ignored or protected conflict and an assigned whole query at IoU >=0.75. For a second post-NMS 11B Chair query require score >=0.15, IoU <0.5, area <60% of the whole box, at least 80% of query box pixels inside that single instance mask, and zero overlap with another annotated seat, ignored, restricted or ambiguous object. Exclude assigned positives, scoped negatives, source groups of uncertain identity, and unresolved cases. Keep at most the highest-scoring eligible part per instance, tie by lower query ID. Require distinct query IDs and deduplicate. This is relative ordering evidence only. Do not label fragments background.",
+    "minimum_evidence": "Before any updates require at least six qualifying pairs across at least three training groups using only native mask evidence. No such pairs were certified in 11C. Stop if insufficient. No fallback arm or relaxation.",
+    "exclusions": "No diagnostic, exposed development, reserved or independent records for adaptation, pair mining or parameter selection."
+  },
+  "objective_terms": {
+    "reference": "../phase11b-v1/config.json",
+    "loss": "Keep all 11B terms, reduction, group weighting and coefficients. Append eligible same-object pairs to the existing per-photo ranking mean using softplus(0.25 + part_chair_logit - whole_chair_logit). No class negatives derived from missing labels.",
+    "inflation_stop": "Check all 55 training caches each epoch at the same 0.15 and NMS 0.5. Stop if Chair post-NMS count exceeds frozen 11B (178), any scoped negative crosses 0.15, any correction exceeds +/-1, or any non-Chair logit, box, protected mask or frozen tensor changes. Fail on nonfinite values. Never substitute an earlier epoch."
+  },
+  "limits": {
+    "device": "CPU cached features only, subject to separate training approval",
+    "optimizer": "AdamW with 11B betas, epsilon, weight decay, gradient clip and shuffle rules",
+    "lr": 0.001,
+    "seed": 11161,
+    "batch": 4,
+    "epochs": 5,
+    "endpoint": 5,
+    "max_updates": 70,
+    "max_seconds": 600,
+    "max_ram_gib": 4,
+    "max_private_mib": 64,
+    "detector_forwards": 0,
+    "downloads": 0,
+    "retries": 0
+  },
+  "evaluation": "Freeze the sole endpoint before evaluation. Compare original, 11B and 11D once on the 13-photo positive diagnostic and the 19-photo exposed panel under the 11B protocol. Report 0.15 operating counts, same NMS, AP50/75, exact matched recall, Chair fragments, unscored growth, group sensitivity and category regressions. Require fewer training-side part flags, fewer scored Chair fragments on the panel, no loss of matched Chairs on either cohort, no loss of Sofa or Bed TP, no AP75 or precision regression, and no increase in unscored Chairs. These are descriptive progression gates only. No threshold search, deployment or acceptance-set access."
+}

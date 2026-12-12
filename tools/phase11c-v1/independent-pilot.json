@@ -1,0 +1,24 @@
+{
+  "status": "proposal only, no source IDs or images authorized",
+  "purpose": "New, sealed real-room evaluation only. No selection using model scores.",
+  "qualified_local_images": 0,
+  "collection": "Request already annotated photographs and full-class coverage ledgers directly from rights-holding interior photographers, property media studios or annotated room licensors. Use E17 E1 and E2 as unfilled specifications only. The provider supplies annotations, completeness and independent quality sign-off. No user drawing. Exclude sources limited to partial instance tags or missing permission.",
+  "steps": [
+    "Separately authorize provider contact and metadata-only intake. Collect at most 60 candidate records with source IDs, signed permission, original SHA-256, source URLs where applicable, oriented dimensions, room/capture identity, native annotation licence, annotation IDs, masks or boxes and seven explicit completeness declarations. Zero image bytes at this stage.",
+    "Block every previously encountered source ID, creator, room, shoot, property, near-duplicate group or image hash. Reject ambiguity and rights conflicts. Verify permission covers commercial ML evaluation and retention, annotator rights, attribution and releases. Record original evidence digest and date. Require the provider to confirm no previous project exposure.",
+    "Freeze an ordered manifest of at most 30 distinct, eligible creator-room components, one image per component. Select by scene quotas then ascending SHA-256 of 11C-independent-v1 plus source ID. No model outputs. Require separate approval of exact IDs before any photograph transfer.",
+    "After approval, verify byte identity, decode and EXIF alignment, compare exact and perceptual hashes with the full exclusion registry and reject suspected overlap. Check source coordinates, complete per-class status, ignore masks and provider QA. Quarantine failures with no automatic replacement. Seal final manifest and evaluator separately before any predictions."
+  ],
+  "primary_scene_slots": {
+    "living_room_adjacent_armchairs_and_sofa": 8,
+    "cluttered_or_partly_occluded_lounge": 6,
+    "dining_or_kitchen_with_seating_stools_and_table": 6,
+    "bedroom_with_bed_and_standalone_lamp": 5,
+    "office_with_desk_and_enclosed_cabinet": 5
+  },
+  "coverage": "At least five distinct groups containing each class. Require documented completeness for each of seven classes on every photo, including explicit negative evidence for absences. Preserve native definitions and ignore marked uncertain extents. Reject unresolved scope. Include bar stools as Chair. Flag mirrors, screens, fragments, occlusion and whole-versus-component conflicts. Do not count reflections twice.",
+  "taxonomy": "reports/phase10e15-v1/seven-category-annotation-spec.md",
+  "proposed_caps": {"metadata_bytes": 16000000, "photo_bodies_before_manifest_approval": 0, "later_photos": 30, "later_per_photo_bytes": 8000000, "later_transfer_bytes_including_failures": 256000000, "later_storage_mib": 512, "paid_services": false},
+  "isolation": "Keep private acceptance data and labels outside development registries, tracked repositories, training caches and tuning. Analysts receive only aggregate readiness. Hold pending if quotas fail. No scoring authorized.",
+  "future_protocol": "One separately approved paired evaluation after model lock, comparing original and one locked candidate on identical images at 0.15 and class-aware NMS 0.50. Pre-register exhaustive seven-class ignores, IoU 0.50, AP50/75, TP/FP/FN, per-class and per-scene results and paired source-group bootstrap intervals. Report leave-one-group-out sensitivity. No reselection. This pilot cannot certify deployment."
+}
