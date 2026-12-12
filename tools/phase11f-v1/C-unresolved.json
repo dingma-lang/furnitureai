@@ -1,0 +1,920 @@
+{
+  "active": false,
+  "authorized": false,
+  "dataset": "Dataseeds/DataSeeds.AI-Sample-Dataset-DSD",
+  "purpose": "Semantic labels only. Identity and group gates open.",
+  "records": [
+    {
+      "admission": "inactive",
+      "flags": [
+        "potential_chair_sofa_competition"
+      ],
+      "furniture_native": {
+        "Chair": 2,
+        "Lamp": 2,
+        "Loveseat": 1,
+        "Table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "d887f73e-9989-4b91-8089-9da73ab763f6",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        7,
+        8
+      ],
+      "polygon_count": 10,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 23,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "potential_chair_sofa_competition"
+      ],
+      "furniture_native": {
+        "Chair": 17,
+        "Couch": 2,
+        "Table": 10
+      },
+      "geometry_failures": 0,
+      "image_id": "db78c0dd-b9a1-4eae-9606-0d38885f3a49",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 63,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 193,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "no_target_region"
+      ],
+      "furniture_native": {},
+      "geometry_failures": 0,
+      "image_id": "47e7a6e3-19f6-4580-889f-ea2d4d780231",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 2,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 697,
+      "viewer_wh": [
+        1900,
+        1256
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Chair": 3,
+        "Chairs": 1,
+        "Table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "1ae063e5-14d0-4dfb-b6b2-cd67674ff52d",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        3
+      ],
+      "polygon_count": 8,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 803,
+      "viewer_wh": [
+        1900,
+        1426
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Chairs": 2,
+        "Table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "98987118-edb1-4a74-a82b-137a6e7386d8",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 9,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 1329,
+      "viewer_wh": [
+        1900,
+        1414
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Chairs": 6,
+        "Dining Table": 2,
+        "Lamps": 5
+      },
+      "geometry_failures": 0,
+      "image_id": "9c072cb8-7618-45a3-b401-44a8484b5b5f",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 35,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 1595,
+      "viewer_wh": [
+        1900,
+        1316
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Bed": 1,
+        "Chairs": 1,
+        "Desk": 1,
+        "desk lamp": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "6c6a7cc0-8d78-4697-91a2-a6444772f4a1",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 9,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 1858,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "potential_chair_sofa_competition"
+      ],
+      "furniture_native": {
+        "Chair": 7,
+        "Couch": 1,
+        "Table": 1,
+        "cupboard": 3,
+        "dining table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "130b7e4f-5699-49d9-9485-4ec46739d762",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 23,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 1979,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "no_target_region"
+      ],
+      "furniture_native": {},
+      "geometry_failures": 0,
+      "image_id": "3c317b20-28d7-48e6-bdc9-c4f9e30921e6",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 2,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 2100,
+      "viewer_wh": [
+        1900,
+        1267
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [],
+      "furniture_native": {
+        "Desk": 1,
+        "Floor Lamp": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "8f33ad63-707a-45f5-99b7-6890fa887a00",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 34,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 2265,
+      "viewer_wh": [
+        1900,
+        1548
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [],
+      "furniture_native": {
+        "Bed": 1,
+        "Couch": 1,
+        "Lamp": 4
+      },
+      "geometry_failures": 0,
+      "image_id": "2d286f39-f663-4393-94a5-c7e574fb9873",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 12,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 2702,
+      "viewer_wh": [
+        1900,
+        1267
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "orientation_missing",
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Chairs": 2,
+        "Tables": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "333b15b3-30f6-4c4d-87c5-1e4c3ff354d6",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 7,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 3079,
+      "viewer_wh": [
+        1900,
+        1847
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [],
+      "furniture_native": {
+        "Bed.": 1,
+        "Chair": 1,
+        "Desk": 1,
+        "Table": 1,
+        "Table Lamp": 2
+      },
+      "geometry_failures": 0,
+      "image_id": "7a5dbb0c-358d-451e-8e1c-835772abfd2a",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        12
+      ],
+      "polygon_count": 18,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 3278,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [],
+      "furniture_native": {
+        "Bed": 1,
+        "Chair": 1,
+        "Lamp": 1,
+        "Table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "ffecc8f5-133f-4a2d-85f2-1986d887d214",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        5
+      ],
+      "polygon_count": 16,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 3541,
+      "viewer_wh": [
+        1900,
+        1520
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Chairs": 6,
+        "Tables": 3
+      },
+      "geometry_failures": 0,
+      "image_id": "e17e3fad-f0ca-422b-8ebd-79f7508d9971",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 24,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 3542,
+      "viewer_wh": [
+        1900,
+        1266
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [],
+      "furniture_native": {
+        "Chair": 6,
+        "Desk": 1,
+        "Oil lamp": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "dff9a287-0eb0-4837-991b-992d82c13890",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        1
+      ],
+      "polygon_count": 16,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 3589,
+      "viewer_wh": [
+        1900,
+        1614
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "potential_chair_sofa_competition"
+      ],
+      "furniture_native": {
+        "Armchair": 1,
+        "Couch": 1,
+        "Lamp": 1,
+        "Table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "737279c2-aa49-45bf-b22b-9bc3739fc8d4",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        0
+      ],
+      "polygon_count": 9,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 3700,
+      "viewer_wh": [
+        2939,
+        1963
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Armchairs": 3,
+        "Table": 1,
+        "Table lamp": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "d500f8ed-0249-449c-b2b6-77ab39c80a0e",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 17,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 3765,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "stool_purpose_unknown"
+      ],
+      "furniture_native": {
+        "Table": 1,
+        "Wooden Stool": 2
+      },
+      "geometry_failures": 0,
+      "image_id": "c22616b4-5220-4b37-a523-e23a3e81bc2e",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 18,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 3785,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Wooden Chairs": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "458e0e90-5333-4af7-a1dc-d339a4c44aa7",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 1,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 3859,
+      "viewer_wh": [
+        5472,
+        3648
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Bed": 1,
+        "Chair": 2,
+        "desk": 1,
+        "lamp": 1,
+        "tables": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "ff0a0871-e299-4716-a01c-fde34efb21dd",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        2,
+        4
+      ],
+      "polygon_count": 25,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 3867,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [],
+      "furniture_native": {
+        "Bed": 1,
+        "Table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "14ab2257-faf4-4f39-9ab7-a59dbb8c978a",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 14,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 3904,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Chairs": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "a9d7126a-a80a-4e91-baa8-855599755697",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 3,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 4161,
+      "viewer_wh": [
+        1900,
+        1428
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "no_target_region"
+      ],
+      "furniture_native": {},
+      "geometry_failures": 0,
+      "image_id": "ab98c940-dcdf-486f-bbaf-0e5be76f8ea1",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 2,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 4467,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [],
+      "furniture_native": {
+        "Bed": 1,
+        "Chair": 2,
+        "Lamp": 1,
+        "Table": 3
+      },
+      "geometry_failures": 0,
+      "image_id": "5decdedd-96e0-4955-8796-13ae7f24b261",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        9,
+        19
+      ],
+      "polygon_count": 23,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 4677,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Cabinet": 2,
+        "Chairs": 1,
+        "Lamp": 2,
+        "Table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "13c48b06-98a0-4a36-8b0e-d7ddcdd3e152",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 13,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 4691,
+      "viewer_wh": [
+        1900,
+        1422
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [],
+      "furniture_native": {
+        "Chair": 7,
+        "Table": 3,
+        "Table Lamp": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "e6252e54-1542-496b-80aa-9e712d21f3c1",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 18,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 4725,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region",
+        "potential_chair_sofa_competition"
+      ],
+      "furniture_native": {
+        "Couch": 1,
+        "chairs": 3
+      },
+      "geometry_failures": 0,
+      "image_id": "a9024958-2097-4c6a-9741-80b7f58834e7",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 10,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 4864,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Chair": 1,
+        "Chairs": 9
+      },
+      "geometry_failures": 0,
+      "image_id": "a0f3c8a1-cff0-4d2f-9f85-8937b5163b86",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        18
+      ],
+      "polygon_count": 20,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 4901,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "no_target_region"
+      ],
+      "furniture_native": {},
+      "geometry_failures": 0,
+      "image_id": "7243af53-842d-4e58-a182-da86049c23d1",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 1,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 5287,
+      "viewer_wh": [
+        1900,
+        1347
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "potential_chair_sofa_competition"
+      ],
+      "furniture_native": {
+        "Chair": 2,
+        "Couch": 3,
+        "Table": 3
+      },
+      "geometry_failures": 0,
+      "image_id": "0555b583-a865-4155-ab94-216109897c52",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 21,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 5636,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Cabinet": 1,
+        "Chairs": 4,
+        "Table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "c44a18c8-e22c-49f1-abc4-b247c1bff160",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 10,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 5674,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Cabinet": 2,
+        "Chair": 3,
+        "Chairs": 1,
+        "Table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "2005a673-c1b4-4faa-a4b7-57813d1f8f9c",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        20
+      ],
+      "polygon_count": 21,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 5912,
+      "viewer_wh": [
+        1900,
+        1268
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "potential_chair_sofa_competition"
+      ],
+      "furniture_native": {
+        "Chair": 2,
+        "Sofa": 1,
+        "Table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "939f8a24-54fd-4eb8-91b0-87c434032357",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 17,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 5968,
+      "viewer_wh": [
+        3081,
+        2696
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Chair": 2,
+        "Desk": 1,
+        "Folding Chairs": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "3c9c699a-7e93-4e73-a72b-f4fe85c8f067",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        9,
+        13
+      ],
+      "polygon_count": 14,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 6162,
+      "viewer_wh": [
+        1900,
+        1267
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Mesh chair": 2,
+        "Pool chairs": 6,
+        "Wooden table": 3
+      },
+      "geometry_failures": 0,
+      "image_id": "d73ec806-dc31-4abb-9e92-5a3a1b215742",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [
+        8,
+        10
+      ],
+      "polygon_count": 30,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 6698,
+      "viewer_wh": [
+        1900,
+        1427
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [],
+      "furniture_native": {
+        "Bed": 1,
+        "cabinet": 2
+      },
+      "geometry_failures": 0,
+      "image_id": "8b585ff3-f514-4919-a374-c970677d3732",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 18,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 6725,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "plural_region"
+      ],
+      "furniture_native": {
+        "Cabinets": 1,
+        "Chair": 1,
+        "Chairs": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "7da01ede-3daa-4994-ae3a-25f818787b20",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 14,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 6902,
+      "viewer_wh": [
+        1900,
+        1391
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [],
+      "furniture_native": {
+        "Chair": 9,
+        "Table": 1
+      },
+      "geometry_failures": 0,
+      "image_id": "7f78f02b-2fb9-4951-b073-5f567b486dd4",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 37,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 6950,
+      "viewer_wh": [
+        1900,
+        1425
+      ]
+    },
+    {
+      "admission": "inactive",
+      "flags": [
+        "no_target_region"
+      ],
+      "furniture_native": {},
+      "geometry_failures": 0,
+      "image_id": "649201a5-3b3c-4d1e-91c9-eb419532d7e7",
+      "instance_identity_verified": false,
+      "interior_singular_chair_ordinals": [],
+      "polygon_count": 17,
+      "rights": "DSD commercial-use claim, contributor chain and releases unresolved",
+      "source_group": null,
+      "train_row": 6994,
+      "viewer_wh": [
+        1900,
+        1386
+      ]
+    }
+  ],
+  "revision": "ec9d657bedb70db5f70c9d49a634ad119153b993",
+  "split": "train"
+}

@@ -1,0 +1,9 @@
+{
+  "active": false,
+  "authorized": false,
+  "dataset": "Dataseeds/DataSeeds.AI-Sample-Dataset-DSD",
+  "purpose": "No cleared training instances",
+  "records": [],
+  "revision": "ec9d657bedb70db5f70c9d49a634ad119153b993",
+  "split": "train"
+}
