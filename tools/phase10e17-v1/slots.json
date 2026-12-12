@@ -1,0 +1,15 @@
+{
+  "schema": "modern-room-creator-slots-v1",
+  "minimum_training_creator_room_components": 4,
+  "minimum_evaluation_creator_room_components": 2,
+  "slots": [
+    {"slot": "T1", "purpose": "training", "scene": "Bedroom with a whole bed and a standalone bedside lamp"},
+    {"slot": "T2", "purpose": "training", "scene": "Second bedroom with a different layout, partial occlusion and a bedside lamp"},
+    {"slot": "T3", "purpose": "training", "scene": "Home office showing a dedicated desk, bounded cabinet and screen"},
+    {"slot": "T4", "purpose": "training", "scene": "Small office showing filing storage, a desk and surrounding clutter"},
+    {"slot": "T5", "purpose": "training", "scene": "Dining room with identifiable seating stools and table; nearby appliances welcome"},
+    {"slot": "T6", "purpose": "training", "scene": "Cluttered living room with occluded furniture, plants and television; people only with permission"},
+    {"slot": "E1", "purpose": "independent_evaluation", "scene": "Separately sourced bedroom with a bed and standalone lamp"},
+    {"slot": "E2", "purpose": "independent_evaluation", "scene": "Separately sourced office with a desk and enclosed storage"}
+  ]
+}
