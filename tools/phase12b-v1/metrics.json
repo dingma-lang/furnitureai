@@ -1,0 +1,2512 @@
+{
+  "comparison": {
+    "attribution": {
+      "counts": {
+        "component": 8237,
+        "above_cut": 0,
+        "supported_unclipped_unique": 1664,
+        "below_floor_inversions": 130,
+        "instance_pass": 12,
+        "part_threshold_pass": 0,
+        "inversion_protected": 11,
+        "inversion_unobscured": 2
+      },
+      "max_component_score": 0.10276403278112411,
+      "clean_max": 0.05953124165534973,
+      "highest_active_part_fraction": 0.38347177848775293,
+      "by_chair": {
+        "office": 22,
+        "armchair": 1,
+        "bar": 4,
+        "dining": 2
+      }
+    },
+    "new_synthetic": {
+      "original": {
+        "tp": 23,
+        "fp": 34,
+        "fn": 30,
+        "precision": 0.40350877192982454,
+        "recall": 0.4339622641509434,
+        "ap50": 0.37122759320023696,
+        "ap75": 0.33474944433218834,
+        "detections": 57,
+        "categories": {
+          "sofa": {
+            "tp": 4,
+            "fp": 12,
+            "fn": 0,
+            "precision": 0.25,
+            "recall": 1.0,
+            "ap50": 0.3999999999999999,
+            "ap75": 0.3999999999999999,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.9634167802862892,
+            "unknown_unmatched": 0
+          },
+          "chair": {
+            "tp": 10,
+            "fp": 17,
+            "fn": 10,
+            "precision": 0.37037037037037035,
+            "recall": 0.5,
+            "ap50": 0.424664915465758,
+            "ap75": 0.25866336633663367,
+            "duplicate_fp": 1,
+            "mean_matched_iou": 0.8364284660681939,
+            "unknown_unmatched": 0
+          },
+          "table": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "ap50": 0.026547709716026543,
+            "ap75": 0.021216407355021217,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 0
+          },
+          "bed": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "ap50": 0.026557949912638316,
+            "ap75": 0.0,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 0
+          },
+          "desk": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.5,
+            "recall": 0.25,
+            "ap50": 0.3124312431243125,
+            "ap75": 0.25742574257425743,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.9277558764956922,
+            "unknown_unmatched": 0
+          },
+          "cabinet": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.4,
+            "ap50": 0.4083913341829232,
+            "ap75": 0.40594059405940597,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.9796005221321656,
+            "unknown_unmatched": 0
+          },
+          "lamp": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "ap50": 1.0,
+            "ap75": 1.0,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.9741768532134183,
+            "unknown_unmatched": 0
+          }
+        }
+      },
+      "11B": {
+        "tp": 22,
+        "fp": 37,
+        "fn": 31,
+        "precision": 0.3728813559322034,
+        "recall": 0.41509433962264153,
+        "ap50": 0.32105559849291293,
+        "ap75": 0.28020766362350524,
+        "detections": 59,
+        "categories": {
+          "sofa": {
+            "tp": 0,
+            "fp": 9,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "ap50": 0.0,
+            "ap75": 0.0,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 0
+          },
+          "chair": {
+            "tp": 13,
+            "fp": 23,
+            "fn": 7,
+            "precision": 0.3611111111111111,
+            "recall": 0.65,
+            "ap50": 0.47370084833482934,
+            "ap75": 0.29808730873087314,
+            "duplicate_fp": 1,
+            "mean_matched_iou": 0.8220276149519964,
+            "unknown_unmatched": 0
+          },
+          "table": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 7,
+            "precision": 0.0,
+            "recall": 0.0,
+            "ap50": 0.011485148514851487,
+            "ap75": 0.0,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 0
+          },
+          "bed": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "ap50": 0.025652565256525647,
+            "ap75": 0.0,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 0
+          },
+          "desk": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.5,
+            "recall": 0.25,
+            "ap50": 0.3281471004243281,
+            "ap75": 0.25742574257425743,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.9277558764956922,
+            "unknown_unmatched": 0
+          },
+          "cabinet": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 6,
+            "precision": 1.0,
+            "recall": 0.4,
+            "ap50": 0.4084035269198562,
+            "ap75": 0.40594059405940597,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.9796005221321656,
+            "unknown_unmatched": 0
+          },
+          "lamp": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "ap50": 1.0,
+            "ap75": 1.0,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.9741768532134183,
+            "unknown_unmatched": 0
+          }
+        }
+      },
+      "changes": {
+        "gained": 3,
+        "lost": 0,
+        "partial_kept": 5,
+        "partial_lost": 0,
+        "partial_gained": 2,
+        "partlike_before": 4,
+        "partlike_after": 5,
+        "partlike_added": 1,
+        "partlike_removed": 0
+      },
+      "frames": [
+        {
+          "scene": 48,
+          "group": "workshop",
+          "counts": {
+            "original": [
+              1,
+              3,
+              1,
+              4
+            ],
+            "11B": [
+              1,
+              3,
+              1,
+              4
+            ]
+          }
+        },
+        {
+          "scene": 49,
+          "group": "workshop",
+          "counts": {
+            "original": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "11B": [
+              1,
+              1,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "scene": 50,
+          "group": "workshop",
+          "counts": {
+            "original": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "11B": [
+              1,
+              1,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "scene": 51,
+          "group": "workshop",
+          "counts": {
+            "original": [
+              0,
+              1,
+              2,
+              1
+            ],
+            "11B": [
+              0,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "scene": 52,
+          "group": "den",
+          "counts": {
+            "original": [
+              2,
+              1,
+              1,
+              3
+            ],
+            "11B": [
+              2,
+              1,
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "scene": 53,
+          "group": "den",
+          "counts": {
+            "original": [
+              3,
+              1,
+              1,
+              4
+            ],
+            "11B": [
+              3,
+              1,
+              1,
+              4
+            ]
+          }
+        },
+        {
+          "scene": 54,
+          "group": "den",
+          "counts": {
+            "original": [
+              3,
+              1,
+              1,
+              4
+            ],
+            "11B": [
+              3,
+              1,
+              1,
+              4
+            ]
+          }
+        },
+        {
+          "scene": 55,
+          "group": "den",
+          "counts": {
+            "original": [
+              3,
+              1,
+              1,
+              4
+            ],
+            "11B": [
+              2,
+              2,
+              2,
+              4
+            ]
+          }
+        },
+        {
+          "scene": 56,
+          "group": "cafe",
+          "counts": {
+            "original": [
+              1,
+              3,
+              2,
+              4
+            ],
+            "11B": [
+              1,
+              4,
+              2,
+              5
+            ]
+          }
+        },
+        {
+          "scene": 57,
+          "group": "cafe",
+          "counts": {
+            "original": [
+              1,
+              3,
+              3,
+              4
+            ],
+            "11B": [
+              1,
+              3,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "scene": 58,
+          "group": "cafe",
+          "counts": {
+            "original": [
+              1,
+              3,
+              3,
+              4
+            ],
+            "11B": [
+              1,
+              3,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "scene": 59,
+          "group": "cafe",
+          "counts": {
+            "original": [
+              1,
+              2,
+              3,
+              3
+            ],
+            "11B": [
+              1,
+              2,
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "scene": 60,
+          "group": "alcove",
+          "counts": {
+            "original": [
+              2,
+              1,
+              1,
+              3
+            ],
+            "11B": [
+              2,
+              1,
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "scene": 61,
+          "group": "alcove",
+          "counts": {
+            "original": [
+              1,
+              4,
+              3,
+              5
+            ],
+            "11B": [
+              1,
+              4,
+              3,
+              5
+            ]
+          }
+        },
+        {
+          "scene": 62,
+          "group": "alcove",
+          "counts": {
+            "original": [
+              1,
+              3,
+              3,
+              4
+            ],
+            "11B": [
+              1,
+              3,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "scene": 63,
+          "group": "alcove",
+          "counts": {
+            "original": [
+              1,
+              5,
+              3,
+              6
+            ],
+            "11B": [
+              1,
+              5,
+              3,
+              6
+            ]
+          }
+        }
+      ],
+      "families": {
+        "alcove": {
+          "changes": {
+            "gained": 0,
+            "lost": 0,
+            "partial_kept": 3,
+            "partial_lost": 0,
+            "partial_gained": 0,
+            "partlike_before": 0,
+            "partlike_after": 0,
+            "partlike_added": 0,
+            "partlike_removed": 0
+          },
+          "counts": {
+            "original": [
+              5,
+              13,
+              10,
+              18
+            ],
+            "11B": [
+              5,
+              13,
+              10,
+              18
+            ]
+          }
+        },
+        "cafe": {
+          "changes": {
+            "gained": 0,
+            "lost": 0,
+            "partial_kept": 0,
+            "partial_lost": 0,
+            "partial_gained": 0,
+            "partlike_before": 0,
+            "partlike_after": 1,
+            "partlike_added": 1,
+            "partlike_removed": 0
+          },
+          "counts": {
+            "original": [
+              4,
+              11,
+              11,
+              15
+            ],
+            "11B": [
+              4,
+              12,
+              11,
+              16
+            ]
+          }
+        },
+        "den": {
+          "changes": {
+            "gained": 3,
+            "lost": 0,
+            "partial_kept": 0,
+            "partial_lost": 0,
+            "partial_gained": 2,
+            "partlike_before": 0,
+            "partlike_after": 0,
+            "partlike_added": 0,
+            "partlike_removed": 0
+          },
+          "counts": {
+            "original": [
+              11,
+              4,
+              4,
+              15
+            ],
+            "11B": [
+              10,
+              5,
+              5,
+              15
+            ]
+          }
+        },
+        "workshop": {
+          "changes": {
+            "gained": 0,
+            "lost": 0,
+            "partial_kept": 2,
+            "partial_lost": 0,
+            "partial_gained": 0,
+            "partlike_before": 4,
+            "partlike_after": 4,
+            "partlike_added": 0,
+            "partlike_removed": 0
+          },
+          "counts": {
+            "original": [
+              3,
+              6,
+              5,
+              9
+            ],
+            "11B": [
+              3,
+              7,
+              5,
+              10
+            ]
+          }
+        }
+      },
+      "bands": [
+        {
+          "original": {
+            "targets": {
+              "n": 4,
+              "detected": 1,
+              "any75": 1,
+              "raw75": 3,
+              "retained75": 0,
+              "status": {
+                "no_geometry": 3,
+                "low_score": 1
+              },
+              "sofa_overlap": 1,
+              "possible": 1948,
+              "pure": 1069,
+              "dominant": 722,
+              "raw_active_parts": 3,
+              "post_parts": 3,
+              "inverted": 0,
+              "informative": 0,
+              "blockers": {
+                "no_unique_whole": 3,
+                "component": 3,
+                "conflict": 3
+              }
+            },
+            "counts": [
+              6,
+              8,
+              5,
+              14
+            ],
+            "chair_tp": 2,
+            "ap50": 0.5993840067236537,
+            "ap75": 0.5297029702970297
+          },
+          "11B": {
+            "targets": {
+              "n": 4,
+              "detected": 2,
+              "any75": 1,
+              "raw75": 3,
+              "retained75": 0,
+              "status": {
+                "no_geometry": 3,
+                "low_score": 1
+              },
+              "sofa_overlap": 0,
+              "possible": 1948,
+              "pure": 1069,
+              "dominant": 722,
+              "raw_active_parts": 6,
+              "post_parts": 4,
+              "inverted": 0,
+              "informative": 0,
+              "blockers": {
+                "no_unique_whole": 6,
+                "component": 6,
+                "conflict": 5
+              }
+            },
+            "counts": [
+              6,
+              9,
+              5,
+              15
+            ],
+            "chair_tp": 3,
+            "ap50": 0.5215516789774215,
+            "ap75": 0.4582743988684583
+          }
+        },
+        {
+          "original": {
+            "targets": {
+              "n": 4,
+              "detected": 2,
+              "any75": 3,
+              "raw75": 21,
+              "retained75": 1,
+              "status": {
+                "low_score": 1,
+                "competition": 1,
+                "no_geometry": 1,
+                "retained": 1
+              },
+              "sofa_overlap": 1,
+              "possible": 1554,
+              "pure": 927,
+              "dominant": 675,
+              "raw_active_parts": 0,
+              "post_parts": 0,
+              "inverted": 0,
+              "informative": 0,
+              "blockers": {}
+            },
+            "counts": [
+              6,
+              9,
+              8,
+              15
+            ],
+            "chair_tp": 3,
+            "ap50": 0.35946546709465466,
+            "ap75": 0.30622347949080625
+          },
+          "11B": {
+            "targets": {
+              "n": 4,
+              "detected": 3,
+              "any75": 3,
+              "raw75": 21,
+              "retained75": 2,
+              "status": {
+                "suppressed": 1,
+                "retained": 2,
+                "no_geometry": 1
+              },
+              "sofa_overlap": 0,
+              "possible": 1554,
+              "pure": 927,
+              "dominant": 675,
+              "raw_active_parts": 1,
+              "post_parts": 0,
+              "inverted": 1,
+              "informative": 1,
+              "blockers": {
+                "protected": 1,
+                "component": 1,
+                "conflict": 1
+              }
+            },
+            "counts": [
+              6,
+              9,
+              8,
+              15
+            ],
+            "chair_tp": 4,
+            "ap50": 0.3004279548834004,
+            "ap75": 0.2545968882602546
+          }
+        },
+        {
+          "original": {
+            "targets": {
+              "n": 4,
+              "detected": 2,
+              "any75": 3,
+              "raw75": 27,
+              "retained75": 1,
+              "status": {
+                "suppressed": 1,
+                "competition": 1,
+                "no_geometry": 1,
+                "retained": 1
+              },
+              "sofa_overlap": 1,
+              "possible": 1339,
+              "pure": 808,
+              "dominant": 609,
+              "raw_active_parts": 1,
+              "post_parts": 0,
+              "inverted": 1,
+              "informative": 1,
+              "blockers": {
+                "protected": 1,
+                "component": 1,
+                "conflict": 1
+              }
+            },
+            "counts": [
+              6,
+              8,
+              8,
+              14
+            ],
+            "chair_tp": 3,
+            "ap50": 0.37367818414494514,
+            "ap75": 0.2871287128712871
+          },
+          "11B": {
+            "targets": {
+              "n": 4,
+              "detected": 3,
+              "any75": 3,
+              "raw75": 27,
+              "retained75": 2,
+              "status": {
+                "suppressed": 1,
+                "retained": 2,
+                "no_geometry": 1
+              },
+              "sofa_overlap": 0,
+              "possible": 1339,
+              "pure": 808,
+              "dominant": 609,
+              "raw_active_parts": 1,
+              "post_parts": 0,
+              "inverted": 1,
+              "informative": 1,
+              "blockers": {
+                "protected": 1,
+                "component": 1,
+                "conflict": 1
+              }
+            },
+            "counts": [
+              6,
+              8,
+              8,
+              14
+            ],
+            "chair_tp": 4,
+            "ap50": 0.3721213900365778,
+            "ap75": 0.2536539368222536
+          }
+        },
+        {
+          "original": {
+            "targets": {
+              "n": 4,
+              "detected": 1,
+              "any75": 3,
+              "raw75": 16,
+              "retained75": 1,
+              "status": {
+                "identity_or_support": 1,
+                "low_score": 1,
+                "no_geometry": 1,
+                "retained": 1
+              },
+              "sofa_overlap": 1,
+              "possible": 1203,
+              "pure": 715,
+              "dominant": 519,
+              "raw_active_parts": 1,
+              "post_parts": 1,
+              "inverted": 0,
+              "informative": 0,
+              "blockers": {
+                "protected": 1,
+                "no_unique_whole": 1,
+                "component": 1,
+                "conflict": 1
+              }
+            },
+            "counts": [
+              5,
+              9,
+              9,
+              14
+            ],
+            "chair_tp": 2,
+            "ap50": 0.3118811881188119,
+            "ap75": 0.3111739745403112
+          },
+          "11B": {
+            "targets": {
+              "n": 4,
+              "detected": 1,
+              "any75": 3,
+              "raw75": 16,
+              "retained75": 1,
+              "status": {
+                "identity_or_support": 1,
+                "low_score": 1,
+                "no_geometry": 1,
+                "retained": 1
+              },
+              "sofa_overlap": 1,
+              "possible": 1203,
+              "pure": 715,
+              "dominant": 519,
+              "raw_active_parts": 3,
+              "post_parts": 1,
+              "inverted": 0,
+              "informative": 0,
+              "blockers": {
+                "protected": 3,
+                "no_unique_whole": 3,
+                "component": 3,
+                "conflict": 2
+              }
+            },
+            "counts": [
+              4,
+              11,
+              10,
+              15
+            ],
+            "chair_tp": 2,
+            "ap50": 0.24752386289841924,
+            "ap75": 0.2395096652522395
+          }
+        }
+      ]
+    },
+    "old_synthetic": {
+      "original": {
+        "tp": 33,
+        "fp": 17,
+        "fn": 11,
+        "precision": 0.66,
+        "recall": 0.75,
+        "ap50": 0.8048271676779462,
+        "ap75": 0.6489046014249958,
+        "detections": 50,
+        "categories": {
+          "sofa": {
+            "tp": 4,
+            "fp": 6,
+            "fn": 0,
+            "precision": 0.4,
+            "recall": 1.0,
+            "ap50": 0.7524752475247528,
+            "ap75": 0.7524752475247528,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.8988811976457977,
+            "unknown_unmatched": 0
+          },
+          "chair": {
+            "tp": 13,
+            "fp": 3,
+            "fn": 7,
+            "precision": 0.8125,
+            "recall": 0.65,
+            "ap50": 0.7984065021414214,
+            "ap75": 0.2426935696288409,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.7532310370664745,
+            "unknown_unmatched": 0
+          },
+          "table": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "ap50": null,
+            "ap75": null,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 0
+          },
+          "bed": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.25,
+            "ap50": 0.40679412768863105,
+            "ap75": 0.2744964151587573,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.9520864956442184,
+            "unknown_unmatched": 0
+          },
+          "desk": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "ap50": 1.0,
+            "ap75": 0.7524752475247525,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.842962295493454,
+            "unknown_unmatched": 0
+          },
+          "cabinet": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "ap50": 1.0,
+            "ap75": 1.0,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.9739617564552169,
+            "unknown_unmatched": 0
+          },
+          "lamp": {
+            "tp": 7,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.5833333333333334,
+            "recall": 0.875,
+            "ap50": 0.8712871287128713,
+            "ap75": 0.8712871287128713,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.91486634009683,
+            "unknown_unmatched": 0
+          }
+        }
+      },
+      "11B": {
+        "tp": 36,
+        "fp": 21,
+        "fn": 8,
+        "precision": 0.631578947368421,
+        "recall": 0.8181818181818182,
+        "ap50": 0.8159782233012574,
+        "ap75": 0.6488699783203027,
+        "detections": 57,
+        "categories": {
+          "sofa": {
+            "tp": 4,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.4444444444444444,
+            "recall": 1.0,
+            "ap50": 0.7524752475247528,
+            "ap75": 0.7524752475247528,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.8988811976457977,
+            "unknown_unmatched": 0
+          },
+          "chair": {
+            "tp": 16,
+            "fp": 8,
+            "fn": 4,
+            "precision": 0.6666666666666666,
+            "recall": 0.8,
+            "ap50": 0.8653128358812894,
+            "ap75": 0.2424858310006825,
+            "duplicate_fp": 1,
+            "mean_matched_iou": 0.7334347192121372,
+            "unknown_unmatched": 0
+          },
+          "table": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": null,
+            "ap50": null,
+            "ap75": null,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 0
+          },
+          "bed": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 3,
+            "precision": 1.0,
+            "recall": 0.25,
+            "ap50": 0.40679412768863105,
+            "ap75": 0.2744964151587573,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.9520864956442184,
+            "unknown_unmatched": 0
+          },
+          "desk": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "ap50": 1.0,
+            "ap75": 0.7524752475247525,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.842962295493454,
+            "unknown_unmatched": 0
+          },
+          "cabinet": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.8,
+            "recall": 1.0,
+            "ap50": 1.0,
+            "ap75": 1.0,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.9739617564552169,
+            "unknown_unmatched": 0
+          },
+          "lamp": {
+            "tp": 7,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.5833333333333334,
+            "recall": 0.875,
+            "ap50": 0.8712871287128713,
+            "ap75": 0.8712871287128713,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.91486634009683,
+            "unknown_unmatched": 0
+          }
+        }
+      },
+      "changes": {
+        "gained": 3,
+        "lost": 0,
+        "partial_kept": 3,
+        "partial_lost": 0,
+        "partial_gained": 0,
+        "partlike_before": 2,
+        "partlike_after": 4,
+        "partlike_added": 2,
+        "partlike_removed": 0
+      },
+      "frames": [
+        {
+          "scene": 24,
+          "group": "loft",
+          "counts": {
+            "original": [
+              4,
+              3,
+              2,
+              7
+            ],
+            "11B": [
+              4,
+              4,
+              2,
+              8
+            ]
+          }
+        },
+        {
+          "scene": 25,
+          "group": "loft",
+          "counts": {
+            "original": [
+              6,
+              3,
+              0,
+              9
+            ],
+            "11B": [
+              6,
+              3,
+              0,
+              9
+            ]
+          }
+        },
+        {
+          "scene": 26,
+          "group": "loft",
+          "counts": {
+            "original": [
+              6,
+              0,
+              0,
+              6
+            ],
+            "11B": [
+              6,
+              0,
+              0,
+              6
+            ]
+          }
+        },
+        {
+          "scene": 27,
+          "group": "loft",
+          "counts": {
+            "original": [
+              5,
+              2,
+              1,
+              7
+            ],
+            "11B": [
+              5,
+              5,
+              1,
+              10
+            ]
+          }
+        },
+        {
+          "scene": 28,
+          "group": "suite",
+          "counts": {
+            "original": [
+              3,
+              2,
+              2,
+              5
+            ],
+            "11B": [
+              3,
+              2,
+              2,
+              5
+            ]
+          }
+        },
+        {
+          "scene": 29,
+          "group": "suite",
+          "counts": {
+            "original": [
+              4,
+              1,
+              1,
+              5
+            ],
+            "11B": [
+              4,
+              1,
+              1,
+              5
+            ]
+          }
+        },
+        {
+          "scene": 30,
+          "group": "suite",
+          "counts": {
+            "original": [
+              2,
+              4,
+              3,
+              6
+            ],
+            "11B": [
+              3,
+              4,
+              2,
+              7
+            ]
+          }
+        },
+        {
+          "scene": 31,
+          "group": "suite",
+          "counts": {
+            "original": [
+              3,
+              2,
+              2,
+              5
+            ],
+            "11B": [
+              5,
+              2,
+              0,
+              7
+            ]
+          }
+        }
+      ],
+      "families": {
+        "loft": {
+          "changes": {
+            "gained": 0,
+            "lost": 0,
+            "partial_kept": 3,
+            "partial_lost": 0,
+            "partial_gained": 0,
+            "partlike_before": 2,
+            "partlike_after": 4,
+            "partlike_added": 2,
+            "partlike_removed": 0
+          },
+          "counts": {
+            "original": [
+              21,
+              8,
+              3,
+              29
+            ],
+            "11B": [
+              21,
+              12,
+              3,
+              33
+            ]
+          }
+        },
+        "suite": {
+          "changes": {
+            "gained": 3,
+            "lost": 0,
+            "partial_kept": 0,
+            "partial_lost": 0,
+            "partial_gained": 0,
+            "partlike_before": 0,
+            "partlike_after": 0,
+            "partlike_added": 0,
+            "partlike_removed": 0
+          },
+          "counts": {
+            "original": [
+              12,
+              9,
+              8,
+              21
+            ],
+            "11B": [
+              15,
+              9,
+              5,
+              24
+            ]
+          }
+        }
+      }
+    },
+    "real_diagnostic": {
+      "original": {
+        "hit50": {
+          "chair": 17,
+          "bed": 3,
+          "sofa": 10,
+          "table": 3,
+          "desk": 1,
+          "lamp": 1
+        },
+        "hit75": {
+          "chair": 14,
+          "bed": 2,
+          "sofa": 10,
+          "table": 3,
+          "desk": 1,
+          "lamp": 1
+        },
+        "chair_outputs": 26
+      },
+      "11B": {
+        "hit50": {
+          "chair": 19,
+          "bed": 3,
+          "sofa": 10,
+          "table": 3,
+          "desk": 1,
+          "lamp": 1
+        },
+        "hit75": {
+          "chair": 16,
+          "bed": 2,
+          "sofa": 10,
+          "table": 3,
+          "desk": 1,
+          "lamp": 1
+        },
+        "chair_outputs": 37
+      },
+      "targets": {
+        "chair": 27,
+        "bed": 4,
+        "sofa": 10,
+        "table": 3,
+        "desk": 1,
+        "lamp": 1
+      },
+      "groups": [
+        {
+          "group": "733b59802fdb0680",
+          "hits": [
+            5,
+            5
+          ],
+          "chair_outputs": [
+            4,
+            4
+          ]
+        },
+        {
+          "group": "92ec19741417ff57",
+          "hits": [
+            4,
+            4
+          ],
+          "chair_outputs": [
+            3,
+            3
+          ]
+        },
+        {
+          "group": "771f5006cf470099",
+          "hits": [
+            1,
+            1
+          ],
+          "chair_outputs": [
+            0,
+            1
+          ]
+        },
+        {
+          "group": "336a46e610d2bdad",
+          "hits": [
+            4,
+            4
+          ],
+          "chair_outputs": [
+            6,
+            7
+          ]
+        },
+        {
+          "group": "f948c19c1d51a2d9",
+          "hits": [
+            6,
+            6
+          ],
+          "chair_outputs": [
+            6,
+            6
+          ]
+        },
+        {
+          "group": "3e74c2f721e7c7ca",
+          "hits": [
+            1,
+            1
+          ],
+          "chair_outputs": [
+            1,
+            1
+          ]
+        },
+        {
+          "group": "fc1f13bbfbd255c1",
+          "hits": [
+            2,
+            2
+          ],
+          "chair_outputs": [
+            2,
+            4
+          ]
+        },
+        {
+          "group": "bb3192fb2df45acf",
+          "hits": [
+            2,
+            4
+          ],
+          "chair_outputs": [
+            0,
+            2
+          ]
+        },
+        {
+          "group": "b4e034cc975e5093",
+          "hits": [
+            4,
+            4
+          ],
+          "chair_outputs": [
+            0,
+            1
+          ]
+        },
+        {
+          "group": "c4edcc790ec8d01c",
+          "hits": [
+            2,
+            2
+          ],
+          "chair_outputs": [
+            2,
+            4
+          ]
+        },
+        {
+          "group": "e50cfb7ddf3161cd",
+          "hits": [
+            1,
+            1
+          ],
+          "chair_outputs": [
+            0,
+            0
+          ]
+        },
+        {
+          "group": "994621be99b2df38",
+          "hits": [
+            1,
+            1
+          ],
+          "chair_outputs": [
+            0,
+            1
+          ]
+        },
+        {
+          "group": "ad0878ba10f7bd08",
+          "hits": [
+            2,
+            2
+          ],
+          "chair_outputs": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "exposed": {
+      "original": {
+        "precision": 0.6268656716417911,
+        "recall": 0.6885245901639344,
+        "f1": 0.65625,
+        "tp": 42,
+        "fp": 25,
+        "fn": 19,
+        "ap50": 0.7498814303618803,
+        "ap75": 0.5527764298889658,
+        "categories": {
+          "sofa": {
+            "tp": 11,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.9166666666666666,
+            "recall": 0.8461538461538461,
+            "ap50": 0.900990099009901,
+            "ap75": 0.693069306930693,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.8606409239958919,
+            "unknown_unmatched": 264
+          },
+          "chair": {
+            "tp": 24,
+            "fp": 19,
+            "fn": 15,
+            "precision": 0.5581395348837209,
+            "recall": 0.6153846153846154,
+            "ap50": 0.554594786135146,
+            "ap75": 0.3174523448295566,
+            "duplicate_fp": 1,
+            "mean_matched_iou": 0.81292981134276,
+            "unknown_unmatched": 634
+          },
+          "table": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "ap50": null,
+            "ap75": null,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 477
+          },
+          "bed": {
+            "tp": 7,
+            "fp": 5,
+            "fn": 2,
+            "precision": 0.5833333333333334,
+            "recall": 0.7777777777777778,
+            "ap50": 0.794059405940594,
+            "ap75": 0.6478076379066479,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.8786225566742453,
+            "unknown_unmatched": 59
+          },
+          "desk": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "ap50": null,
+            "ap75": null,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 934
+          },
+          "cabinet": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "ap50": null,
+            "ap75": null,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 851
+          },
+          "lamp": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "ap50": null,
+            "ap75": null,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 1505
+          }
+        },
+        "diagnostic_heuristics": {
+          "mixed_object_candidates": 15,
+          "fragmentation_candidates": 4,
+          "category_disagreement_candidates": 14
+        },
+        "confidence": 0.15,
+        "nms_iou": 0.5,
+        "independent_verified_accuracy": false,
+        "detections": 284
+      },
+      "11B": {
+        "precision": 0.6428571428571429,
+        "recall": 0.7377049180327869,
+        "f1": 0.6870229007633588,
+        "tp": 45,
+        "fp": 25,
+        "fn": 16,
+        "ap50": 0.7931012032030762,
+        "ap75": 0.6066952977844067,
+        "categories": {
+          "sofa": {
+            "tp": 11,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.9166666666666666,
+            "recall": 0.8461538461538461,
+            "ap50": 0.900990099009901,
+            "ap75": 0.7623762376237624,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.88139708033555,
+            "unknown_unmatched": 266
+          },
+          "chair": {
+            "tp": 27,
+            "fp": 19,
+            "fn": 12,
+            "precision": 0.5869565217391305,
+            "recall": 0.6923076923076923,
+            "ap50": 0.6842541046587338,
+            "ap75": 0.40990201782281,
+            "duplicate_fp": 1,
+            "mean_matched_iou": 0.8290884808273719,
+            "unknown_unmatched": 570
+          },
+          "table": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "ap50": null,
+            "ap75": null,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 499
+          },
+          "bed": {
+            "tp": 7,
+            "fp": 5,
+            "fn": 2,
+            "precision": 0.5833333333333334,
+            "recall": 0.7777777777777778,
+            "ap50": 0.794059405940594,
+            "ap75": 0.6478076379066479,
+            "duplicate_fp": 0,
+            "mean_matched_iou": 0.8786225566742453,
+            "unknown_unmatched": 60
+          },
+          "desk": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "ap50": null,
+            "ap75": null,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 990
+          },
+          "cabinet": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "ap50": null,
+            "ap75": null,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 863
+          },
+          "lamp": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": null,
+            "recall": null,
+            "ap50": null,
+            "ap75": null,
+            "duplicate_fp": 0,
+            "mean_matched_iou": null,
+            "unknown_unmatched": 1562
+          }
+        },
+        "diagnostic_heuristics": {
+          "mixed_object_candidates": 16,
+          "fragmentation_candidates": 5,
+          "category_disagreement_candidates": 13
+        },
+        "confidence": 0.15,
+        "nms_iou": 0.5,
+        "independent_verified_accuracy": false,
+        "detections": 294
+      },
+      "groups": [
+        {
+          "group": "2f4596b27f92c557",
+          "counts": [
+            [
+              2,
+              4,
+              0,
+              11
+            ],
+            [
+              2,
+              4,
+              0,
+              11
+            ]
+          ]
+        },
+        {
+          "group": "07663cf3179f7d5a",
+          "counts": [
+            [
+              2,
+              1,
+              0,
+              7
+            ],
+            [
+              2,
+              1,
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "group": "097c9ddd8f716d7a",
+          "counts": [
+            [
+              2,
+              0,
+              0,
+              6
+            ],
+            [
+              2,
+              0,
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "group": "9ae71f6054bef1bb",
+          "counts": [
+            [
+              4,
+              12,
+              0,
+              47
+            ],
+            [
+              4,
+              10,
+              0,
+              45
+            ]
+          ]
+        },
+        {
+          "group": "4cb9e1c7e5fbffc7",
+          "counts": [
+            [
+              1,
+              1,
+              0,
+              9
+            ],
+            [
+              1,
+              1,
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "group": "42ebd53ef04f93c8",
+          "counts": [
+            [
+              6,
+              0,
+              2,
+              28
+            ],
+            [
+              6,
+              0,
+              2,
+              29
+            ]
+          ]
+        },
+        {
+          "group": "901072ac2bdc5e23",
+          "counts": [
+            [
+              0,
+              0,
+              2,
+              6
+            ],
+            [
+              0,
+              0,
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "group": "0dc376ea8fd5513b",
+          "counts": [
+            [
+              3,
+              0,
+              0,
+              33
+            ],
+            [
+              3,
+              0,
+              0,
+              34
+            ]
+          ]
+        },
+        {
+          "group": "8b5de79cf115a47f",
+          "counts": [
+            [
+              2,
+              0,
+              0,
+              6
+            ],
+            [
+              2,
+              0,
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "group": "499fa7bc18624b50",
+          "counts": [
+            [
+              3,
+              0,
+              0,
+              8
+            ],
+            [
+              3,
+              0,
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "group": "a357aa55410ccb0c",
+          "counts": [
+            [
+              3,
+              0,
+              0,
+              12
+            ],
+            [
+              3,
+              0,
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "group": "bfbd6a8975ee4926",
+          "counts": [
+            [
+              1,
+              1,
+              0,
+              16
+            ],
+            [
+              1,
+              1,
+              0,
+              18
+            ]
+          ]
+        },
+        {
+          "group": "d766292f9555d035",
+          "counts": [
+            [
+              0,
+              0,
+              13,
+              15
+            ],
+            [
+              3,
+              0,
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "group": "70884e4203204b7f",
+          "counts": [
+            [
+              2,
+              0,
+              1,
+              10
+            ],
+            [
+              2,
+              0,
+              1,
+              12
+            ]
+          ]
+        },
+        {
+          "group": "dfeb0b13d31cd90f",
+          "counts": [
+            [
+              4,
+              0,
+              1,
+              32
+            ],
+            [
+              4,
+              0,
+              1,
+              32
+            ]
+          ]
+        },
+        {
+          "group": "67eb3bb1d92306a7",
+          "counts": [
+            [
+              1,
+              0,
+              0,
+              11
+            ],
+            [
+              1,
+              2,
+              0,
+              13
+            ]
+          ]
+        },
+        {
+          "group": "eed6f21757fa9711",
+          "counts": [
+            [
+              1,
+              0,
+              0,
+              7
+            ],
+            [
+              1,
+              0,
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "group": "2e1e310860a6ca47",
+          "counts": [
+            [
+              1,
+              0,
+              0,
+              5
+            ],
+            [
+              1,
+              0,
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "group": "9665892a4ac77e97",
+          "counts": [
+            [
+              4,
+              6,
+              0,
+              15
+            ],
+            [
+              4,
+              6,
+              0,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    "decision": "bf1fe2116ac65c55592ab26f7f8b7281cbc391e98f08c3d4c48d939092f20904"
+  },
+  "training": {
+    "original": {
+      "all_chairs": {
+        "n": 56,
+        "detected": 38,
+        "any75": 46,
+        "raw75": 545,
+        "retained75": 20,
+        "status": {
+          "retained": 19,
+          "no_geometry": 10,
+          "low_score": 25,
+          "competition": 2
+        },
+        "sofa_overlap": 9,
+        "possible": 19660,
+        "pure": 11185,
+        "dominant": 8237,
+        "raw_active_parts": 16,
+        "post_parts": 14,
+        "inverted": 5,
+        "informative": 5,
+        "blockers": {
+          "no_unique_whole": 10,
+          "component": 16,
+          "conflict": 9,
+          "protected": 8,
+          "easy": 1
+        }
+      },
+      "targets": [
+        {
+          "n": 12,
+          "detected": 8,
+          "any75": 9,
+          "raw75": 125,
+          "retained75": 4,
+          "status": {
+            "retained": 4,
+            "no_geometry": 3,
+            "low_score": 5
+          },
+          "sofa_overlap": 1,
+          "possible": 6109,
+          "pure": 3494,
+          "dominant": 2484,
+          "raw_active_parts": 8,
+          "post_parts": 7,
+          "inverted": 1,
+          "informative": 1,
+          "blockers": {
+            "no_unique_whole": 6,
+            "component": 8,
+            "conflict": 3,
+            "easy": 1
+          }
+        },
+        {
+          "n": 12,
+          "detected": 10,
+          "any75": 11,
+          "raw75": 138,
+          "retained75": 4,
+          "status": {
+            "retained": 4,
+            "low_score": 7,
+            "no_geometry": 1
+          },
+          "sofa_overlap": 3,
+          "possible": 4910,
+          "pure": 2901,
+          "dominant": 2102,
+          "raw_active_parts": 2,
+          "post_parts": 2,
+          "inverted": 1,
+          "informative": 1,
+          "blockers": {
+            "protected": 2,
+            "component": 2,
+            "no_unique_whole": 1
+          }
+        },
+        {
+          "n": 12,
+          "detected": 10,
+          "any75": 12,
+          "raw75": 138,
+          "retained75": 5,
+          "status": {
+            "retained": 4,
+            "low_score": 8
+          },
+          "sofa_overlap": 3,
+          "possible": 4346,
+          "pure": 2477,
+          "dominant": 1858,
+          "raw_active_parts": 1,
+          "post_parts": 1,
+          "inverted": 1,
+          "informative": 1,
+          "blockers": {
+            "protected": 1,
+            "component": 1,
+            "conflict": 1
+          }
+        },
+        {
+          "n": 12,
+          "detected": 6,
+          "any75": 10,
+          "raw75": 106,
+          "retained75": 3,
+          "status": {
+            "retained": 3,
+            "low_score": 5,
+            "no_geometry": 2,
+            "competition": 2
+          },
+          "sofa_overlap": 2,
+          "possible": 3952,
+          "pure": 2125,
+          "dominant": 1610,
+          "raw_active_parts": 5,
+          "post_parts": 4,
+          "inverted": 2,
+          "informative": 2,
+          "blockers": {
+            "protected": 5,
+            "component": 5,
+            "conflict": 5,
+            "no_unique_whole": 3
+          }
+        }
+      ],
+      "pairs": [],
+      "negative": [],
+      "negative_observations": 0
+    },
+    "11B": {
+      "all_chairs": {
+        "n": 56,
+        "detected": 44,
+        "any75": 46,
+        "raw75": 545,
+        "retained75": 23,
+        "status": {
+          "retained": 21,
+          "no_geometry": 10,
+          "low_score": 23,
+          "competition": 1,
+          "suppressed": 1
+        },
+        "sofa_overlap": 6,
+        "possible": 19660,
+        "pure": 11185,
+        "dominant": 8237,
+        "raw_active_parts": 29,
+        "post_parts": 20,
+        "inverted": 13,
+        "informative": 13,
+        "blockers": {
+          "no_unique_whole": 15,
+          "component": 29,
+          "conflict": 21,
+          "protected": 18,
+          "easy": 1
+        }
+      },
+      "targets": [
+        {
+          "n": 12,
+          "detected": 9,
+          "any75": 9,
+          "raw75": 125,
+          "retained75": 5,
+          "status": {
+            "retained": 5,
+            "no_geometry": 3,
+            "low_score": 4
+          },
+          "sofa_overlap": 1,
+          "possible": 6109,
+          "pure": 3494,
+          "dominant": 2484,
+          "raw_active_parts": 11,
+          "post_parts": 9,
+          "inverted": 2,
+          "informative": 2,
+          "blockers": {
+            "no_unique_whole": 8,
+            "component": 11,
+            "conflict": 6,
+            "easy": 1
+          }
+        },
+        {
+          "n": 12,
+          "detected": 11,
+          "any75": 11,
+          "raw75": 138,
+          "retained75": 4,
+          "status": {
+            "retained": 4,
+            "low_score": 6,
+            "no_geometry": 1,
+            "suppressed": 1
+          },
+          "sofa_overlap": 2,
+          "possible": 4910,
+          "pure": 2901,
+          "dominant": 2102,
+          "raw_active_parts": 6,
+          "post_parts": 3,
+          "inverted": 3,
+          "informative": 3,
+          "blockers": {
+            "protected": 6,
+            "component": 6,
+            "conflict": 4,
+            "no_unique_whole": 3
+          }
+        },
+        {
+          "n": 12,
+          "detected": 11,
+          "any75": 12,
+          "raw75": 138,
+          "retained75": 5,
+          "status": {
+            "retained": 4,
+            "low_score": 8
+          },
+          "sofa_overlap": 2,
+          "possible": 4346,
+          "pure": 2477,
+          "dominant": 1858,
+          "raw_active_parts": 5,
+          "post_parts": 2,
+          "inverted": 5,
+          "informative": 5,
+          "blockers": {
+            "protected": 5,
+            "component": 5,
+            "conflict": 4
+          }
+        },
+        {
+          "n": 12,
+          "detected": 9,
+          "any75": 10,
+          "raw75": 106,
+          "retained75": 5,
+          "status": {
+            "retained": 4,
+            "low_score": 5,
+            "no_geometry": 2,
+            "competition": 1
+          },
+          "sofa_overlap": 1,
+          "possible": 3952,
+          "pure": 2125,
+          "dominant": 1610,
+          "raw_active_parts": 7,
+          "post_parts": 6,
+          "inverted": 3,
+          "informative": 3,
+          "blockers": {
+            "protected": 7,
+            "component": 7,
+            "conflict": 7,
+            "no_unique_whole": 4
+          }
+        }
+      ],
+      "pairs": [],
+      "negative": [],
+      "negative_observations": 0
+    }
+  },
+  "decision": {
+    "decision": "ranking gate failed",
+    "adapter": "aed0112cf7fbacc61dbf45c629a6985e114ed1d1bfb18626ca22f2dcc2aa6897",
+    "epochs": 0,
+    "updates": 0,
+    "qualification": "e0eb5807018d639ae10119958b026985c253ee5c40f1332fee8950e1fc1ac3be"
+  },
+  "quality": {
+    "train": {
+      "frames": 48,
+      "bands": [
+        {
+          "n": 12,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "mean": 0.0
+        },
+        {
+          "n": 12,
+          "minimum": 0.14991861096039066,
+          "maximum": 0.15006130218752017,
+          "mean": 0.14999584686013046
+        },
+        {
+          "n": 12,
+          "minimum": 0.2499078367837948,
+          "maximum": 0.25009783969943644,
+          "mean": 0.250003157137245
+        },
+        {
+          "n": 12,
+          "minimum": 0.34986973279073275,
+          "maximum": 0.35010053138015224,
+          "mean": 0.35000496921998997
+        }
+      ],
+      "instances": 148,
+      "visible": {
+        "chair": 56,
+        "cabinet": 27,
+        "desk": 5,
+        "lamp": 16,
+        "sofa": 5,
+        "table": 25,
+        "bed": 4
+      },
+      "hidden": 10,
+      "clipped": 48,
+      "discrepancy": 4,
+      "target_scale_range": [
+        0.08806920934606481,
+        0.24056441695601852
+      ]
+    },
+    "diagnostic": {
+      "frames": 16,
+      "bands": [
+        {
+          "n": 4,
+          "minimum": 0.0,
+          "maximum": 0.0,
+          "mean": 0.0
+        },
+        {
+          "n": 4,
+          "minimum": 0.14995414588319503,
+          "maximum": 0.15000305629699057,
+          "mean": 0.14998745285747128
+        },
+        {
+          "n": 4,
+          "minimum": 0.24991596306329464,
+          "maximum": 0.2500503276891762,
+          "mean": 0.2499796595152803
+        },
+        {
+          "n": 4,
+          "minimum": 0.3499804480196637,
+          "maximum": 0.35092402045681453,
+          "mean": 0.3502481931036649
+        }
+      ],
+      "instances": 53,
+      "visible": {
+        "chair": 20,
+        "desk": 4,
+        "sofa": 4,
+        "lamp": 4,
+        "cabinet": 10,
+        "table": 7,
+        "bed": 4
+      },
+      "hidden": 0,
+      "clipped": 17,
+      "discrepancy": 0,
+      "target_scale_range": [
+        0.10106291594328703,
+        0.20233154296875
+      ]
+    },
+    "seal": "58b83b5162947b32ecf67e96220008da6c499aa101d675af81202f025392572b"
+  },
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "precision": "fp32 detector, fp16 cached visual, fp32 frozen adapter",
+  "gpu": {
+    "forwards": 64,
+    "completed": 64,
+    "updates": 0,
+    "seconds": 34.37027284499345,
+    "allocated": 2007325696,
+    "reserved": 2654994432,
+    "storage": 323604480
+  },
+  "private_bytes": 323874816,
+  "renderer": "llvmpipe (LLVM 21.1.8, 256 bits)",
+  "render_seconds": 67.40231610099727,
+  "native_check_seconds": 1.5264782340018428,
+  "native_check": {
+    "clipped": 80,
+    "changed": 25,
+    "maximum": 9
+  },
+  "alignment_error_max": 0.0,
+  "diagnostic_sofa_losses": [
+    {
+      "scene": 52,
+      "object": 4,
+      "query": 1065,
+      "winner": "chair",
+      "retained": true,
+      "reassigned_tp": false
+    },
+    {
+      "scene": 53,
+      "object": 4,
+      "query": 1065,
+      "winner": "chair",
+      "retained": true,
+      "reassigned_tp": false
+    },
+    {
+      "scene": 54,
+      "object": 4,
+      "query": 1065,
+      "winner": "chair",
+      "retained": true,
+      "reassigned_tp": false
+    },
+    {
+      "scene": 55,
+      "object": 4,
+      "query": 1065,
+      "winner": "chair",
+      "retained": true,
+      "reassigned_tp": false
+    }
+  ],
+  "previous_tree": "c33c3c87cd7e8b96ca1f8f15f576b25ba19c3ad6f43ed97cbd1a108b6666619e",
+  "seals": {
+    "prior.json": "54d9ea692bee040606511d1e78cd1a2c5f2133c32c8e4e0c365dba2a40c32a4d",
+    "registration.json": "7692987ea159701c8b9767e8fd43bb3a93af65d43965e786a8c33f37527edcf7",
+    "preflight.json": "ad16dff64ba8dd3f85070fd40b12cf73495f7a860174732cbc001f1f08794682",
+    "synthetic-cache/done.json": "0da75beaaadade921347ba259d2107b235bc5270e84d6786d7e1730ade6870a5",
+    "comparison.json": "d9839e6a4905beeecbb181d9990c4769060975a040f984cfce12820b1af27515",
+    "diagnostic.json": "e6ee81de1960e3c58910254e8c44b937809ed54fc6ca400c71e8c3d5d4959997",
+    "qualification.json": "e0eb5807018d639ae10119958b026985c253ee5c40f1332fee8950e1fc1ac3be"
+  }
+}

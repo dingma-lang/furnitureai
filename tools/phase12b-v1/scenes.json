@@ -1,0 +1,2539 @@
+{
+  "size": [
+    768,
+    576
+  ],
+  "box": "pixel xyxy, exclusive maximum",
+  "scale": "solo pixels / image area",
+  "physical_id": "family + instance id",
+  "scenes": [
+    {
+      "scene": 0,
+      "family": "reed",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120200,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 38959,
+        "visible_xyxy": [
+          251,
+          107,
+          489,
+          510
+        ],
+        "solo_pixels": 38959,
+        "in_frame_pixels": 38959,
+        "amodal_xyxy": [
+          251,
+          107,
+          489,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.08806920934606481,
+      "scene_sha256": "7c061128fbd9f07108c1995e56ea3d2109c7efd6aa9b6e80a9a58f44178d530b",
+      "rgb_sha256": "d72550144357f71876f72ca00362017e53ec2218159f04d428e7fd853fa43332"
+    },
+    {
+      "scene": 1,
+      "family": "reed",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120200,
+      "foreground_x": 0.6149169921875002,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 33116,
+        "visible_xyxy": [
+          251,
+          107,
+          460,
+          510
+        ],
+        "solo_pixels": 38959,
+        "in_frame_pixels": 38959,
+        "amodal_xyxy": [
+          251,
+          107,
+          489,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 5843,
+        "occluders": {
+          "4": 5843
+        },
+        "occlusion": 0.1499781821915347
+      },
+      "scale": 0.08806920934606481,
+      "scene_sha256": "45c6b6e8def7792215f2e7b89b6a09ec6b76bd3205053e1d8d8a7d07cd03b5f0",
+      "rgb_sha256": "afc813ef4d9aa4ae912923c3afee84145ccc7d1c75659b24d680527c61ee69fc"
+    },
+    {
+      "scene": 2,
+      "family": "reed",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120200,
+      "foreground_x": 0.5670166015624999,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 29218,
+        "visible_xyxy": [
+          251,
+          108,
+          435,
+          510
+        ],
+        "solo_pixels": 38959,
+        "in_frame_pixels": 38959,
+        "amodal_xyxy": [
+          251,
+          107,
+          489,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 9741,
+        "occluders": {
+          "4": 9741
+        },
+        "occlusion": 0.250032085012449
+      },
+      "scale": 0.08806920934606481,
+      "scene_sha256": "1e81b78329045aefe2eede2a42b0cd735c9c6ba6767ef11e9d5204387cb9beb8",
+      "rgb_sha256": "8600b2c27f195db58b1aa093302de693afee1eba1205d435c3837204fbf7a06c"
+    },
+    {
+      "scene": 3,
+      "family": "reed",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120200,
+      "foreground_x": 0.5293212890625,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 25321,
+        "visible_xyxy": [
+          251,
+          108,
+          416,
+          510
+        ],
+        "solo_pixels": 38959,
+        "in_frame_pixels": 38959,
+        "amodal_xyxy": [
+          251,
+          107,
+          489,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 13638,
+        "occluders": {
+          "4": 13638
+        },
+        "occlusion": 0.3500603198234041
+      },
+      "scale": 0.08806920934606481,
+      "scene_sha256": "8d9c5e0c07fd58a67a43f230dea0bba2041ba44b49e5e586bb2df5a87ae419fe",
+      "rgb_sha256": "7bf8da56b838747cabbcc259b99404ca4e9fbeffae6d404222a19a5372bc654c"
+    },
+    {
+      "scene": 4,
+      "family": "boardroom",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120201,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 55290,
+        "visible_xyxy": [
+          287,
+          88,
+          511,
+          516
+        ],
+        "solo_pixels": 55290,
+        "in_frame_pixels": 55290,
+        "amodal_xyxy": [
+          287,
+          88,
+          511,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.12498643663194445,
+      "scene_sha256": "8b8f6d3a79d6fec2a6bdadc7b72d62bb6efa823037e178e5abf0ad5a2ffa37ea",
+      "rgb_sha256": "b222e9e859444e22bac3cde89713d3e7afb92142e56742b3ace0baa0db803354"
+    },
+    {
+      "scene": 5,
+      "family": "boardroom",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120201,
+      "foreground_x": -0.40559082031249993,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 47001,
+        "visible_xyxy": [
+          301,
+          88,
+          511,
+          516
+        ],
+        "solo_pixels": 55290,
+        "in_frame_pixels": 55290,
+        "amodal_xyxy": [
+          287,
+          88,
+          511,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 8289,
+        "occluders": {
+          "8": 8289
+        },
+        "occlusion": 0.14991861096039066
+      },
+      "scale": 0.12498643663194445,
+      "scene_sha256": "e0503514848476068cbe377c1f3732c904f6ad9dc9f1d3f5456def2cc1dfa80b",
+      "rgb_sha256": "c83953ea3380b2a0c6a64b82d91c3bb372b62a81853555abc1f652ba213579a8"
+    },
+    {
+      "scene": 6,
+      "family": "boardroom",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120201,
+      "foreground_x": -0.36711425781249996,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 41466,
+        "visible_xyxy": [
+          312,
+          88,
+          511,
+          513
+        ],
+        "solo_pixels": 55290,
+        "in_frame_pixels": 55290,
+        "amodal_xyxy": [
+          287,
+          88,
+          511,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 13824,
+        "occluders": {
+          "8": 13824
+        },
+        "occlusion": 0.2500271296798698
+      },
+      "scale": 0.12498643663194445,
+      "scene_sha256": "748cf520c6e3ee513598db884412205b9d73e680c072d36da4c828540ec35d4f",
+      "rgb_sha256": "aa69c48fa8bc4684431f9c8ed5b91989cc48f2f1ea703e245294d31eca153b88"
+    },
+    {
+      "scene": 7,
+      "family": "boardroom",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120201,
+      "foreground_x": -0.32976074218750007,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 35936,
+        "visible_xyxy": [
+          320,
+          88,
+          511,
+          513
+        ],
+        "solo_pixels": 55290,
+        "in_frame_pixels": 55290,
+        "amodal_xyxy": [
+          287,
+          88,
+          511,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 19354,
+        "occluders": {
+          "8": 19354
+        },
+        "occlusion": 0.3500452161331163
+      },
+      "scale": 0.12498643663194445,
+      "scene_sha256": "0760317464c352fee6080975d5f427e91db56572e88f6e4c3041091faefe98a2",
+      "rgb_sha256": "d598b300e7074f462cabbb3d68123c98e6ee3e30b49e652f4668cea2c6543bcf"
+    },
+    {
+      "scene": 8,
+      "family": "velvet",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120202,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 106418,
+        "visible_xyxy": [
+          162,
+          117,
+          540,
+          523
+        ],
+        "solo_pixels": 106418,
+        "in_frame_pixels": 106418,
+        "amodal_xyxy": [
+          162,
+          117,
+          540,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.24056441695601852,
+      "scene_sha256": "d2c6807ae9cf4dbda7c4b2c6c45d60ca3ae39123bd17b62a9ab3e1c92c089ae7",
+      "rgb_sha256": "69ecf5aee97c0987ca6db2d130e43dcb43c8cf83ef87936180d82cd2f1840d0a"
+    },
+    {
+      "scene": 9,
+      "family": "velvet",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120202,
+      "foreground_x": 0.7837646484375002,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 90459,
+        "visible_xyxy": [
+          162,
+          117,
+          523,
+          523
+        ],
+        "solo_pixels": 106418,
+        "in_frame_pixels": 106418,
+        "amodal_xyxy": [
+          162,
+          117,
+          540,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 15959,
+        "occluders": {
+          "7": 15959
+        },
+        "occlusion": 0.14996523144580803
+      },
+      "scale": 0.24056441695601852,
+      "scene_sha256": "795e699f5540b4977535011606830789d1b6eecc234a881d64706e571a7aa368",
+      "rgb_sha256": "1f3bc11efa8ca632fbefc51a72aa7fe2900c3e69359aea0b619471af09b4c912"
+    },
+    {
+      "scene": 10,
+      "family": "velvet",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120202,
+      "foreground_x": 0.7050048828124998,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 79812,
+        "visible_xyxy": [
+          162,
+          117,
+          523,
+          488
+        ],
+        "solo_pixels": 106418,
+        "in_frame_pixels": 106418,
+        "amodal_xyxy": [
+          162,
+          117,
+          540,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 26606,
+        "occluders": {
+          "7": 26606
+        },
+        "occlusion": 0.25001409535980756
+      },
+      "scale": 0.24056441695601852,
+      "scene_sha256": "d11ff674eddebbc69c4daad0dd3c906ad781844da6b6a914fbef9e283c3fac3f",
+      "rgb_sha256": "8a59b3f90cd5b32403a354830bc5b714da3184735e52b5d71d5698a8bee7aa4e"
+    },
+    {
+      "scene": 11,
+      "family": "velvet",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120202,
+      "foreground_x": 0.6046142578124999,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 69177,
+        "visible_xyxy": [
+          162,
+          117,
+          523,
+          498
+        ],
+        "solo_pixels": 106418,
+        "in_frame_pixels": 106418,
+        "amodal_xyxy": [
+          162,
+          117,
+          540,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 37241,
+        "occluders": {
+          "7": 37241
+        },
+        "occlusion": 0.34995019639534664
+      },
+      "scale": 0.24056441695601852,
+      "scene_sha256": "f096b51cb476aa74451fc7a366916ea4cdb2e01d5cb62abcf59d9e09ade25bf0",
+      "rgb_sha256": "1ad97b6c0aa7a621e6a400a9bf2bdd6c29a12b9f6b2af472afb2a3e32ec05794"
+    },
+    {
+      "scene": 12,
+      "family": "terrace",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120203,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "bar",
+        "label": "chair",
+        "visible_pixels": 45466,
+        "visible_xyxy": [
+          288,
+          87,
+          526,
+          530
+        ],
+        "solo_pixels": 45466,
+        "in_frame_pixels": 45466,
+        "amodal_xyxy": [
+          288,
+          87,
+          526,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.10277868200231481,
+      "scene_sha256": "e97c954cdf9e83f80fdf1d18c26b56fb6d6abf2ad9a377937943f8472b85e048",
+      "rgb_sha256": "9be858b354cc1fd4866108f290c6f7c959e848ddeeeed13ac5ffb8b11e104876"
+    },
+    {
+      "scene": 13,
+      "family": "terrace",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120203,
+      "foreground_x": -0.39338378906250004,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "bar",
+        "label": "chair",
+        "visible_pixels": 38645,
+        "visible_xyxy": [
+          300,
+          87,
+          526,
+          530
+        ],
+        "solo_pixels": 45466,
+        "in_frame_pixels": 45466,
+        "amodal_xyxy": [
+          288,
+          87,
+          526,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 6821,
+        "occluders": {
+          "7": 6821
+        },
+        "occlusion": 0.1500241939031364
+      },
+      "scale": 0.10277868200231481,
+      "scene_sha256": "fa2f1b042a3814bda8bef3c0d1cdb02db407aa977d19751dfab2c43b25d842cb",
+      "rgb_sha256": "a8602b13f5d12cc6482331975b4d5758b7a9aeb53b4b2f58fb0fc4c8f27c84f7"
+    },
+    {
+      "scene": 14,
+      "family": "terrace",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120203,
+      "foreground_x": -0.3378662109375,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "bar",
+        "label": "chair",
+        "visible_pixels": 34101,
+        "visible_xyxy": [
+          352,
+          87,
+          526,
+          530
+        ],
+        "solo_pixels": 45466,
+        "in_frame_pixels": 45466,
+        "amodal_xyxy": [
+          288,
+          87,
+          526,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 11365,
+        "occluders": {
+          "7": 11365
+        },
+        "occlusion": 0.2499670083139049
+      },
+      "scale": 0.10277868200231481,
+      "scene_sha256": "e751fbcefdd4ff5bd3dbbce742a453ce9fa1c5ee1beb626c4cc1f69c862fff37",
+      "rgb_sha256": "650618b80fdb587c0892616dedc0f0f2af9e5539096ef0e9d8d3c8e509bbf6f0"
+    },
+    {
+      "scene": 15,
+      "family": "terrace",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120203,
+      "foreground_x": -0.2907958984375,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "bar",
+        "label": "chair",
+        "visible_pixels": 29554,
+        "visible_xyxy": [
+          379,
+          87,
+          526,
+          530
+        ],
+        "solo_pixels": 45466,
+        "in_frame_pixels": 45466,
+        "amodal_xyxy": [
+          288,
+          87,
+          526,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 15912,
+        "occluders": {
+          "7": 15912
+        },
+        "occlusion": 0.3499758060968636
+      },
+      "scale": 0.10277868200231481,
+      "scene_sha256": "2bfb5af64428ae681836891926a87babf9695a60b2e7ac70a9c0b2cf7e1d1ef8",
+      "rgb_sha256": "a77a488c87d53582be352f0e04dc9266a17ec6da812475b03574a5574bb36b76"
+    },
+    {
+      "scene": 16,
+      "family": "library",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120204,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 85410,
+        "visible_xyxy": [
+          235,
+          127,
+          583,
+          510
+        ],
+        "solo_pixels": 85410,
+        "in_frame_pixels": 85410,
+        "amodal_xyxy": [
+          235,
+          127,
+          583,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.19307454427083334,
+      "scene_sha256": "da73cdf0ce2205ed46ad0962dc31fd9e967f24f0d78cdfe4563a487e552024d0",
+      "rgb_sha256": "a52b58ed64a89475b53309aae01f80625ff57863dd19671ee6d86f0f12401430"
+    },
+    {
+      "scene": 17,
+      "family": "library",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120204,
+      "foreground_x": -0.6922119140624999,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 72598,
+        "visible_xyxy": [
+          241,
+          127,
+          583,
+          510
+        ],
+        "solo_pixels": 85410,
+        "in_frame_pixels": 85410,
+        "amodal_xyxy": [
+          235,
+          127,
+          583,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 12812,
+        "occluders": {
+          "6": 12812
+        },
+        "occlusion": 0.15000585411544315
+      },
+      "scale": 0.19307454427083334,
+      "scene_sha256": "56a0a0e85720bfbd5fb6acf30b2aac56aa66dc20e16659d5a7fadedb3470db98",
+      "rgb_sha256": "cb83c98b5ace1dd7c5f3a8d5f1c4aa9c3c5e1b4d940fee127f1f16198a9ad947"
+    },
+    {
+      "scene": 18,
+      "family": "library",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120204,
+      "foreground_x": -0.5947021484375,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 64058,
+        "visible_xyxy": [
+          241,
+          127,
+          583,
+          510
+        ],
+        "solo_pixels": 85410,
+        "in_frame_pixels": 85410,
+        "amodal_xyxy": [
+          235,
+          127,
+          583,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 21352,
+        "occluders": {
+          "6": 21352
+        },
+        "occlusion": 0.24999414588455685
+      },
+      "scale": 0.19307454427083334,
+      "scene_sha256": "3e30b7fce48805018d83cf886674e578fecc050e8ea21f96b649f4065db0f376",
+      "rgb_sha256": "b3718776ef93bf05f5e2774269ecefde7763a9df66eee49c188342756950bea5"
+    },
+    {
+      "scene": 19,
+      "family": "library",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120204,
+      "foreground_x": -0.5167724609375001,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 55516,
+        "visible_xyxy": [
+          241,
+          127,
+          583,
+          493
+        ],
+        "solo_pixels": 85410,
+        "in_frame_pixels": 85410,
+        "amodal_xyxy": [
+          235,
+          127,
+          583,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 29894,
+        "occluders": {
+          "6": 29894
+        },
+        "occlusion": 0.35000585411544316
+      },
+      "scale": 0.19307454427083334,
+      "scene_sha256": "8c58e031afa6af80deb3b2dc587e20d358a45b6a2716cd36d15ecc2cc5559015",
+      "rgb_sha256": "9f96eda035c4faf1e7f70cd7746456e93f2a7b42fa8e7d6fa6fccff84d7266e6"
+    },
+    {
+      "scene": 20,
+      "family": "birch",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120205,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 51104,
+        "visible_xyxy": [
+          212,
+          106,
+          484,
+          516
+        ],
+        "solo_pixels": 51104,
+        "in_frame_pixels": 51104,
+        "amodal_xyxy": [
+          212,
+          106,
+          484,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.11552372685185185,
+      "scene_sha256": "0bf41683500dfac5a5eab0a5cbd99bd2ba516c1888171a9ace3a0cee3f24031b",
+      "rgb_sha256": "467b59f34a034a2cfc813e238e49a00b92df41594230881fbf492d16e4518250"
+    },
+    {
+      "scene": 21,
+      "family": "birch",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120205,
+      "foreground_x": 0.6088623046875,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 43439,
+        "visible_xyxy": [
+          212,
+          106,
+          399,
+          516
+        ],
+        "solo_pixels": 51104,
+        "in_frame_pixels": 51104,
+        "amodal_xyxy": [
+          212,
+          106,
+          484,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 7665,
+        "occluders": {
+          "7": 7665
+        },
+        "occlusion": 0.14998825923606762
+      },
+      "scale": 0.11552372685185185,
+      "scene_sha256": "cc0c6937c84cf84689e4496fa5e3758e63fb6813fa408b17091e905d59b6b95d",
+      "rgb_sha256": "be36fb66636274d910a96210d97fbf697cb96c070c2d99a1817e64be12bceeec"
+    },
+    {
+      "scene": 22,
+      "family": "birch",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120205,
+      "foreground_x": 0.5483642578125,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 38323,
+        "visible_xyxy": [
+          212,
+          106,
+          484,
+          516
+        ],
+        "solo_pixels": 51104,
+        "in_frame_pixels": 51104,
+        "amodal_xyxy": [
+          212,
+          106,
+          484,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 12781,
+        "occluders": {
+          "7": 12781
+        },
+        "occlusion": 0.25009783969943644
+      },
+      "scale": 0.11552372685185185,
+      "scene_sha256": "7d84f129c520a5b5d0467ba5d9b52184775db09fa9c4c3255ac67f4afb4ec84d",
+      "rgb_sha256": "9ab82718295d96c5c720bdede476595984ec01bcdda9daf3563906e86632b6d2"
+    },
+    {
+      "scene": 23,
+      "family": "birch",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120205,
+      "foreground_x": 0.5249755859375,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 33216,
+        "visible_xyxy": [
+          212,
+          106,
+          484,
+          516
+        ],
+        "solo_pixels": 51104,
+        "in_frame_pixels": 51104,
+        "amodal_xyxy": [
+          212,
+          106,
+          484,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 17888,
+        "occluders": {
+          "7": 17888
+        },
+        "occlusion": 0.35003130870381965
+      },
+      "scale": 0.11552372685185185,
+      "scene_sha256": "2d2c7ae049ff74894ef30620add096d5086045d5dfad1ca9fe7673f837ae1ef1",
+      "rgb_sha256": "8dd304a8974035d392356035fe09d3991739031408933b8bcce57493d7c9046f"
+    },
+    {
+      "scene": 24,
+      "family": "studio",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120206,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 55704,
+        "visible_xyxy": [
+          300,
+          78,
+          550,
+          523
+        ],
+        "solo_pixels": 55704,
+        "in_frame_pixels": 55704,
+        "amodal_xyxy": [
+          300,
+          78,
+          550,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.1259223090277778,
+      "scene_sha256": "2122c55c6c48ddf2b4ce1c4f59197405edb336ea2a318e682cba3a605d8fe2ac",
+      "rgb_sha256": "f2d0ac8922f6678ab4474b6524fbe8c45699668644b6a77bfeb7341f016b7a62"
+    },
+    {
+      "scene": 25,
+      "family": "studio",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120206,
+      "foreground_x": -0.6303955078124999,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 47351,
+        "visible_xyxy": [
+          369,
+          78,
+          550,
+          518
+        ],
+        "solo_pixels": 55704,
+        "in_frame_pixels": 55704,
+        "amodal_xyxy": [
+          300,
+          78,
+          550,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 8353,
+        "occluders": {
+          "8": 8353
+        },
+        "occlusion": 0.1499533247163579
+      },
+      "scale": 0.1259223090277778,
+      "scene_sha256": "e8c80bc0eac27d80505c4b789c50aa92ed272d438fd90312205cf7fd2521d166",
+      "rgb_sha256": "3ce336484e7cd082e3450666ae3c10304cc541aafff7f58e459a31d7c207e523"
+    },
+    {
+      "scene": 26,
+      "family": "studio",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120206,
+      "foreground_x": -0.5716552734374999,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 41780,
+        "visible_xyxy": [
+          398,
+          78,
+          550,
+          518
+        ],
+        "solo_pixels": 55704,
+        "in_frame_pixels": 55704,
+        "amodal_xyxy": [
+          300,
+          78,
+          550,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 13924,
+        "occluders": {
+          "8": 13924
+        },
+        "occlusion": 0.2499640959356599
+      },
+      "scale": 0.1259223090277778,
+      "scene_sha256": "e69432ca4a95e886cc9d5fb1e98d7095ebb5d40d724cffa0b15132bea54ad42e",
+      "rgb_sha256": "227923c17b0084832ecaa0b1d79fd529fe788899e10f5d400f5a0e646ed830a6"
+    },
+    {
+      "scene": 27,
+      "family": "studio",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120206,
+      "foreground_x": -0.5278076171875,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 36202,
+        "visible_xyxy": [
+          345,
+          78,
+          550,
+          522
+        ],
+        "solo_pixels": 55704,
+        "in_frame_pixels": 55704,
+        "amodal_xyxy": [
+          300,
+          78,
+          550,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 19502,
+        "occluders": {
+          "8": 19502
+        },
+        "occlusion": 0.35010053138015224
+      },
+      "scale": 0.1259223090277778,
+      "scene_sha256": "a6e272ff9fea44a325d8c8da7d1bdfd91de76ab8b46386701fa8db32dc3730cb",
+      "rgb_sha256": "a763d45c58f29917e8188104a59c82a40cddb8e336954fe2c2c8e3e7ca40f2bb"
+    },
+    {
+      "scene": 28,
+      "family": "kitchen",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120207,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "stool",
+        "label": "chair",
+        "visible_pixels": 85408,
+        "visible_xyxy": [
+          159,
+          96,
+          573,
+          530
+        ],
+        "solo_pixels": 85408,
+        "in_frame_pixels": 85408,
+        "amodal_xyxy": [
+          159,
+          96,
+          573,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.19307002314814814,
+      "scene_sha256": "0476d47b3285a221ca2e4ca57cb9a8e0e3c4da3ff700637fddb2c607ac4d1cb1",
+      "rgb_sha256": "e3b320e614ece57425f351e9b8a4f19491c85edb7a24f1ed2780c13c9fabb821"
+    },
+    {
+      "scene": 29,
+      "family": "kitchen",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120207,
+      "foreground_x": 0.6033935546874999,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "stool",
+        "label": "chair",
+        "visible_pixels": 72594,
+        "visible_xyxy": [
+          159,
+          96,
+          513,
+          530
+        ],
+        "solo_pixels": 85408,
+        "in_frame_pixels": 85408,
+        "amodal_xyxy": [
+          159,
+          96,
+          573,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 12814,
+        "occluders": {
+          "7": 12814
+        },
+        "occlusion": 0.1500327838141626
+      },
+      "scale": 0.19307002314814814,
+      "scene_sha256": "d950a59c8b03804cb5c1289999f80185f24b01a230a57c6f9349b7c4d8f9212e",
+      "rgb_sha256": "a6145cc982b9605e37ece59fa365e1fcd16412030c7cf58f96e61a08eff8c275"
+    },
+    {
+      "scene": 30,
+      "family": "kitchen",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120207,
+      "foreground_x": 0.5603759765624999,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "stool",
+        "label": "chair",
+        "visible_pixels": 64061,
+        "visible_xyxy": [
+          159,
+          96,
+          472,
+          530
+        ],
+        "solo_pixels": 85408,
+        "in_frame_pixels": 85408,
+        "amodal_xyxy": [
+          159,
+          96,
+          573,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 21347,
+        "occluders": {
+          "7": 21347
+        },
+        "occlusion": 0.24994145747470964
+      },
+      "scale": 0.19307002314814814,
+      "scene_sha256": "63b80881a76f56dda120ed48145dd78350b4af21e38d78d1a63142561f4a8690",
+      "rgb_sha256": "52fc53fdb7293b47cb343a3dc95a6ef365f4a294fd5271a0b6e2dbd37aa0b982"
+    },
+    {
+      "scene": 31,
+      "family": "kitchen",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120207,
+      "foreground_x": 0.5253173828125,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "stool",
+        "label": "chair",
+        "visible_pixels": 55513,
+        "visible_xyxy": [
+          159,
+          96,
+          438,
+          530
+        ],
+        "solo_pixels": 85408,
+        "in_frame_pixels": 85408,
+        "amodal_xyxy": [
+          159,
+          96,
+          573,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 29895,
+        "occluders": {
+          "7": 29895
+        },
+        "occlusion": 0.3500257587111278
+      },
+      "scale": 0.19307002314814814,
+      "scene_sha256": "00ca5ecd186ec26fa306b13b6e3f798a6f04083c9c06a7d0ecbd7e385d039dae",
+      "rgb_sha256": "59a63d6c6da5896bd13f8bb0ef4966d65b05081defdd569f9bb6ed56060b8053"
+    },
+    {
+      "scene": 32,
+      "family": "lounge",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120208,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 99492,
+        "visible_xyxy": [
+          192,
+          119,
+          545,
+          510
+        ],
+        "solo_pixels": 99492,
+        "in_frame_pixels": 99492,
+        "amodal_xyxy": [
+          192,
+          119,
+          545,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.2249077690972222,
+      "scene_sha256": "7417ed4bf9fb9e4ee27fb8bb47faf4109319925c4042f35631187bb45be95a55",
+      "rgb_sha256": "5c0f683ea8f7ee753bfe57d97c7580d4940b9ac14b84b8f7c4b10073ca47890f"
+    },
+    {
+      "scene": 33,
+      "family": "lounge",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120208,
+      "foreground_x": 0.4821533203124999,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 84564,
+        "visible_xyxy": [
+          192,
+          119,
+          504,
+          510
+        ],
+        "solo_pixels": 99492,
+        "in_frame_pixels": 99492,
+        "amodal_xyxy": [
+          192,
+          119,
+          545,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 14928,
+        "occluders": {
+          "8": 14928
+        },
+        "occlusion": 0.15004221444940297
+      },
+      "scale": 0.2249077690972222,
+      "scene_sha256": "afd026fdcff2c00f0e1709fe04aeb6f798fc611e04a6c8b42bb00d016666c67f",
+      "rgb_sha256": "20d441f7c53620516789bd71046f62e85626710ca33453049b87f3e908f0ce94"
+    },
+    {
+      "scene": 34,
+      "family": "lounge",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120208,
+      "foreground_x": 0.41350097656249996,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 74620,
+        "visible_xyxy": [
+          192,
+          119,
+          469,
+          510
+        ],
+        "solo_pixels": 99492,
+        "in_frame_pixels": 99492,
+        "amodal_xyxy": [
+          192,
+          119,
+          545,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 24872,
+        "occluders": {
+          "8": 24872
+        },
+        "occlusion": 0.24998994894061835
+      },
+      "scale": 0.2249077690972222,
+      "scene_sha256": "69cec0663c029ba035c53b076968a1366b06d780fac82469b78572c565329806",
+      "rgb_sha256": "c109be66284e05ed6062065200933c2ffaab4fdd6ed9c1891e2af7a27af677ff"
+    },
+    {
+      "scene": 35,
+      "family": "lounge",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120208,
+      "foreground_x": 0.3545166015625,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 64671,
+        "visible_xyxy": [
+          192,
+          119,
+          444,
+          510
+        ],
+        "solo_pixels": 99492,
+        "in_frame_pixels": 99492,
+        "amodal_xyxy": [
+          192,
+          119,
+          545,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 34821,
+        "occluders": {
+          "8": 34821
+        },
+        "occlusion": 0.349987938728742
+      },
+      "scale": 0.2249077690972222,
+      "scene_sha256": "85b1fdd84538ea83dfdedbba7dea6126378021f3d0707c846774534b2c3df995",
+      "rgb_sha256": "bb99cb7e9eae610e6fff3c0dff29a35ae06930efb4141fa568e437e9ceebe834"
+    },
+    {
+      "scene": 36,
+      "family": "slats",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120209,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 46443,
+        "visible_xyxy": [
+          293,
+          88,
+          508,
+          516
+        ],
+        "solo_pixels": 46443,
+        "in_frame_pixels": 46443,
+        "amodal_xyxy": [
+          293,
+          88,
+          508,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.10498725043402778,
+      "scene_sha256": "939e1d072ae4b31aeb8130a0b7122b2bd9f27e943b5e2ec0cee52935fa28d697",
+      "rgb_sha256": "0f9d3f3d2eac2df9d02323e663ac48215cb5f3f6b25612df864f9cd8415db091"
+    },
+    {
+      "scene": 37,
+      "family": "slats",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120209,
+      "foreground_x": -0.3892822265625,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 39474,
+        "visible_xyxy": [
+          311,
+          88,
+          508,
+          516
+        ],
+        "solo_pixels": 46443,
+        "in_frame_pixels": 46443,
+        "amodal_xyxy": [
+          293,
+          88,
+          508,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 6969,
+        "occluders": {
+          "7": 6969
+        },
+        "occlusion": 0.1500549060138234
+      },
+      "scale": 0.10498725043402778,
+      "scene_sha256": "eaeecce8664eb54c89a9eeb2093f3424ab6b3952ef5c0a2b5746cb85a09abcf8",
+      "rgb_sha256": "f593b1c5e6d43dd3edefb72106181fb46d5596f5ba56e8ba5fa6ec6fd00e6870"
+    },
+    {
+      "scene": 38,
+      "family": "slats",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120209,
+      "foreground_x": -0.3554443359374999,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 34829,
+        "visible_xyxy": [
+          328,
+          88,
+          508,
+          516
+        ],
+        "solo_pixels": 46443,
+        "in_frame_pixels": 46443,
+        "amodal_xyxy": [
+          293,
+          88,
+          508,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 11614,
+        "occluders": {
+          "7": 11614
+        },
+        "occlusion": 0.25006997825291216
+      },
+      "scale": 0.10498725043402778,
+      "scene_sha256": "4b2aa1cdc6d5f7541a47bca4f614e1f0d555c2b7868fc2393cd4b9b4f436db42",
+      "rgb_sha256": "b67f03b7651b892070b443d0fa2568c467df4316564b561122c374adfbdd27dd"
+    },
+    {
+      "scene": 39,
+      "family": "slats",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120209,
+      "foreground_x": -0.3143310546875,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 30194,
+        "visible_xyxy": [
+          352,
+          88,
+          508,
+          516
+        ],
+        "solo_pixels": 46443,
+        "in_frame_pixels": 46443,
+        "amodal_xyxy": [
+          293,
+          88,
+          508,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 16249,
+        "occluders": {
+          "7": 16249
+        },
+        "occlusion": 0.34986973279073275
+      },
+      "scale": 0.10498725043402778,
+      "scene_sha256": "8f796427d7222494ed094d4cd2130fcd59df7b65f397c773d6534bd967853a39",
+      "rgb_sha256": "797b4b1f28ea5dd0ae957364bfe0bc19e466d35a6f33cc96b596c655e0e71ba1"
+    },
+    {
+      "scene": 40,
+      "family": "drafting",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120210,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 51539,
+        "visible_xyxy": [
+          253,
+          95,
+          471,
+          523
+        ],
+        "solo_pixels": 51539,
+        "in_frame_pixels": 51539,
+        "amodal_xyxy": [
+          253,
+          95,
+          471,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.11650707103587964,
+      "scene_sha256": "0b45726a90ed4cb171605e144853f5acd0ea07726c9e57fcb3499c312f447a1a",
+      "rgb_sha256": "66797dc0567e99b7fd5a19054fc8479022f5ef67eca8f937f0b11aefc69a6d1c"
+    },
+    {
+      "scene": 41,
+      "family": "drafting",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120210,
+      "foreground_x": 0.5725341796874999,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 43812,
+        "visible_xyxy": [
+          253,
+          95,
+          423,
+          523
+        ],
+        "solo_pixels": 51539,
+        "in_frame_pixels": 51539,
+        "amodal_xyxy": [
+          253,
+          95,
+          471,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 7727,
+        "occluders": {
+          "4": 7727
+        },
+        "occlusion": 0.1499252992879179
+      },
+      "scale": 0.11650707103587964,
+      "scene_sha256": "017c5d84664dfdf9938fae27e4914e6758539997b21978d886795976b226b1e9",
+      "rgb_sha256": "e4ffa4b038e4e51a4bb56447adf68d682fbca39fc352ccb42f27d10c234bffd1"
+    },
+    {
+      "scene": 42,
+      "family": "drafting",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120210,
+      "foreground_x": 0.5226318359375001,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 38659,
+        "visible_xyxy": [
+          253,
+          95,
+          423,
+          523
+        ],
+        "solo_pixels": 51539,
+        "in_frame_pixels": 51539,
+        "amodal_xyxy": [
+          253,
+          95,
+          471,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 12880,
+        "occluders": {
+          "4": 12880
+        },
+        "occlusion": 0.2499078367837948
+      },
+      "scale": 0.11650707103587964,
+      "scene_sha256": "a87a09d57e2a6709724b7892b6d834edda5dbaeac527ae07a5660148cee92c61",
+      "rgb_sha256": "b506ff4eb2aa61e0d6eac97bcab3f49708e6a7fc3caf1b37fecfa87a9c5480bb"
+    },
+    {
+      "scene": 43,
+      "family": "drafting",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120210,
+      "foreground_x": 0.4819580078125,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 33496,
+        "visible_xyxy": [
+          253,
+          95,
+          423,
+          521
+        ],
+        "solo_pixels": 51539,
+        "in_frame_pixels": 51539,
+        "amodal_xyxy": [
+          253,
+          95,
+          471,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 18043,
+        "occluders": {
+          "4": 18043
+        },
+        "occlusion": 0.3500844021032616
+      },
+      "scale": 0.11650707103587964,
+      "scene_sha256": "886a2166fc44396ff17a94fc740043c525eaac78921760605910f0154b115b5a",
+      "rgb_sha256": "765a7db979b0541403b04b735430549a0e44897db0c914e177064d2bf1b5db0f"
+    },
+    {
+      "scene": 44,
+      "family": "linen",
+      "partition": "train",
+      "variant": 0,
+      "seed": 120211,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 61988,
+        "visible_xyxy": [
+          255,
+          89,
+          524,
+          530
+        ],
+        "solo_pixels": 61988,
+        "in_frame_pixels": 61988,
+        "amodal_xyxy": [
+          255,
+          89,
+          524,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.14012767650462962,
+      "scene_sha256": "383915e4fc01c7b4458c529ca263cad4d40f3db4c3bed3c1e8734160b28ce062",
+      "rgb_sha256": "3d399a869dcf627391de4dfbefd25b423ed15a9ecf33d0da586726643b020903"
+    },
+    {
+      "scene": 45,
+      "family": "linen",
+      "partition": "train",
+      "variant": 1,
+      "seed": 120211,
+      "foreground_x": -0.6214111328124999,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 52686,
+        "visible_xyxy": [
+          292,
+          89,
+          524,
+          530
+        ],
+        "solo_pixels": 61988,
+        "in_frame_pixels": 61988,
+        "amodal_xyxy": [
+          255,
+          89,
+          524,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 9302,
+        "occluders": {
+          "6": 9302
+        },
+        "occlusion": 0.15006130218752017
+      },
+      "scale": 0.14012767650462962,
+      "scene_sha256": "2742d55fe40a6c0e26d859e52fd7a27bea3346fb095cf028ff276f60994bf77e",
+      "rgb_sha256": "ba4f240a7d53ee92017ffca5d9b7c99e53d5c9ac5f22c64064a7f65419483a7c"
+    },
+    {
+      "scene": 46,
+      "family": "linen",
+      "partition": "train",
+      "variant": 2,
+      "seed": 120211,
+      "foreground_x": -0.5794677734374999,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 46489,
+        "visible_xyxy": [
+          315,
+          89,
+          524,
+          530
+        ],
+        "solo_pixels": 61988,
+        "in_frame_pixels": 61988,
+        "amodal_xyxy": [
+          255,
+          89,
+          524,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 15499,
+        "occluders": {
+          "6": 15499
+        },
+        "occlusion": 0.25003226430922115
+      },
+      "scale": 0.14012767650462962,
+      "scene_sha256": "eff2ce1d166dbee14cc668fae97cc8280b9324bd1a07581de0c6fa8562fdea2a",
+      "rgb_sha256": "464ce88d32ab3108cb54ea4eea0abe4a05eb6b6fb860abf07b5b1908c5b844fb"
+    },
+    {
+      "scene": 47,
+      "family": "linen",
+      "partition": "train",
+      "variant": 3,
+      "seed": 120211,
+      "foreground_x": -0.5384033203125,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 40297,
+        "visible_xyxy": [
+          339,
+          89,
+          524,
+          530
+        ],
+        "solo_pixels": 61988,
+        "in_frame_pixels": 61988,
+        "amodal_xyxy": [
+          255,
+          89,
+          524,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 21691,
+        "occluders": {
+          "6": 21691
+        },
+        "occlusion": 0.3499225656578693
+      },
+      "scale": 0.14012767650462962,
+      "scene_sha256": "301c9189d7e2074f21ed32c318631fc0694b50efea64c7d0ec934c13bef4ca2b",
+      "rgb_sha256": "0fbae828452234c639bb08999c1a5bd91a4d39524b08768c41807c4774136150"
+    },
+    {
+      "scene": 48,
+      "family": "workshop",
+      "partition": "diagnostic",
+      "variant": 0,
+      "seed": 120212,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 50573,
+        "visible_xyxy": [
+          234,
+          98,
+          466,
+          510
+        ],
+        "solo_pixels": 50573,
+        "in_frame_pixels": 50573,
+        "amodal_xyxy": [
+          234,
+          98,
+          466,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.11432336877893519,
+      "scene_sha256": "942f1cc6f53e4e63e91a8c60e3d82ecd9cfc6a0fa24439c433e6e2b235cc9b5f",
+      "rgb_sha256": "5272129df99ced1253f43a8e4b0382499bf1b85b212fda334ef030821a317f47"
+    },
+    {
+      "scene": 49,
+      "family": "workshop",
+      "partition": "diagnostic",
+      "variant": 1,
+      "seed": 120212,
+      "foreground_x": 0.3361572265625,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 42987,
+        "visible_xyxy": [
+          234,
+          98,
+          415,
+          510
+        ],
+        "solo_pixels": 50573,
+        "in_frame_pixels": 50573,
+        "amodal_xyxy": [
+          234,
+          98,
+          466,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 7586,
+        "occluders": {
+          "8": 7586
+        },
+        "occlusion": 0.1500009886698436
+      },
+      "scale": 0.11432336877893519,
+      "scene_sha256": "d912c27fa4afc55a512de23e58d952aa2f0991004b53d7198f87b01590fe9c2f",
+      "rgb_sha256": "7e8801788ff7a4dfe5ea9ca33e2630ceb81b78ad584876d48824fff7b15a4d2c"
+    },
+    {
+      "scene": 50,
+      "family": "workshop",
+      "partition": "diagnostic",
+      "variant": 2,
+      "seed": 120212,
+      "foreground_x": 0.2974853515625,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 37934,
+        "visible_xyxy": [
+          234,
+          98,
+          395,
+          510
+        ],
+        "solo_pixels": 50573,
+        "in_frame_pixels": 50573,
+        "amodal_xyxy": [
+          234,
+          98,
+          466,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 12639,
+        "occluders": {
+          "8": 12639
+        },
+        "occlusion": 0.24991596306329464
+      },
+      "scale": 0.11432336877893519,
+      "scene_sha256": "06bd145e1540c276d5d03b2c6c997696d34c2d1ff6ed2d53d9092826ba41f0a9",
+      "rgb_sha256": "ff34e482f9be5ebaa4b6d2c57c592b24516a40552fb37245b2efb70f1c82cf79"
+    },
+    {
+      "scene": 51,
+      "family": "workshop",
+      "partition": "diagnostic",
+      "variant": 3,
+      "seed": 120212,
+      "foreground_x": 0.26350097656250004,
+      "foreground": "planter",
+      "target": {
+        "id": 3,
+        "kind": "office",
+        "label": "chair",
+        "visible_pixels": 32872,
+        "visible_xyxy": [
+          234,
+          98,
+          378,
+          510
+        ],
+        "solo_pixels": 50573,
+        "in_frame_pixels": 50573,
+        "amodal_xyxy": [
+          234,
+          98,
+          466,
+          510
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 17701,
+        "occluders": {
+          "8": 17701
+        },
+        "occlusion": 0.3500088980285923
+      },
+      "scale": 0.11432336877893519,
+      "scene_sha256": "12bb1f4d02d330e08cd88f671f97768e8b8d4156421c60ae2a5cdbeef0938817",
+      "rgb_sha256": "ef659bc91c12183152bf4faa6b1984679f73ff02576b281d7d749c6efb54667f"
+    },
+    {
+      "scene": 52,
+      "family": "den",
+      "partition": "diagnostic",
+      "variant": 0,
+      "seed": 120213,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 89505,
+        "visible_xyxy": [
+          213,
+          127,
+          559,
+          516
+        ],
+        "solo_pixels": 89505,
+        "in_frame_pixels": 89505,
+        "amodal_xyxy": [
+          213,
+          127,
+          559,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.20233154296875,
+      "scene_sha256": "37ce1679c1de86869c5235f52fd6d72ca628b58f391b74a2f65a6dcb96d190a5",
+      "rgb_sha256": "bec4cff99996be0530277af62f70b70b6c1c1a0082a12d18ebbc6ff8901692bf"
+    },
+    {
+      "scene": 53,
+      "family": "den",
+      "partition": "diagnostic",
+      "variant": 1,
+      "seed": 120213,
+      "foreground_x": -0.6597412109375,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 76080,
+        "visible_xyxy": [
+          296,
+          127,
+          559,
+          516
+        ],
+        "solo_pixels": 89505,
+        "in_frame_pixels": 89505,
+        "amodal_xyxy": [
+          213,
+          127,
+          559,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 13425,
+        "occluders": {
+          "7": 13425
+        },
+        "occlusion": 0.14999162057985588
+      },
+      "scale": 0.20233154296875,
+      "scene_sha256": "b9bcf56ace4d5b31b8b9b206e810e75f45c312180fd6b02f54d125c5fd352219",
+      "rgb_sha256": "eb60bea2c6fd0cec926abaa81aad37627b34fa020e769eba2986b953310f5961"
+    },
+    {
+      "scene": 54,
+      "family": "den",
+      "partition": "diagnostic",
+      "variant": 2,
+      "seed": 120213,
+      "foreground_x": -0.5710693359375,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 67128,
+        "visible_xyxy": [
+          307,
+          127,
+          559,
+          516
+        ],
+        "solo_pixels": 89505,
+        "in_frame_pixels": 89505,
+        "amodal_xyxy": [
+          213,
+          127,
+          559,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 22377,
+        "occluders": {
+          "7": 22377
+        },
+        "occlusion": 0.25000837942014414
+      },
+      "scale": 0.20233154296875,
+      "scene_sha256": "c085879d7f09e41a3f3ff0a702f958a016fc4b273507ff73094f9cea1522358f",
+      "rgb_sha256": "e7d5fc27de54988de7778b6b73868cf72d409940a72ac027ab07b0d76b5a1429"
+    },
+    {
+      "scene": 55,
+      "family": "den",
+      "partition": "diagnostic",
+      "variant": 3,
+      "seed": 120213,
+      "foreground_x": -0.4920654296875,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "armchair",
+        "label": "chair",
+        "visible_pixels": 58180,
+        "visible_xyxy": [
+          307,
+          127,
+          559,
+          516
+        ],
+        "solo_pixels": 89505,
+        "in_frame_pixels": 89505,
+        "amodal_xyxy": [
+          213,
+          127,
+          559,
+          516
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 31325,
+        "occluders": {
+          "7": 31325
+        },
+        "occlusion": 0.3499804480196637
+      },
+      "scale": 0.20233154296875,
+      "scene_sha256": "2de6434a4858f6b8e9a5645a44d9f7d14ed97581cc628ce19f21aa56aa2350fa",
+      "rgb_sha256": "3a5c5fe94fa1f54da893e38b851c4a140539009ca6c85d12f221f86c339a1708"
+    },
+    {
+      "scene": 56,
+      "family": "cafe",
+      "partition": "diagnostic",
+      "variant": 0,
+      "seed": 120214,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 44707,
+        "visible_xyxy": [
+          306,
+          91,
+          529,
+          523
+        ],
+        "solo_pixels": 44707,
+        "in_frame_pixels": 44707,
+        "amodal_xyxy": [
+          306,
+          91,
+          529,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.10106291594328703,
+      "scene_sha256": "609ef3fcae1962943b79fc5997621feec4a083caf64cd161956b53011a5ebf66",
+      "rgb_sha256": "ee5861b634fc8879cd1eac97737fb0dcb7028f72e2596d9b6cc2b0662e2e4e0d"
+    },
+    {
+      "scene": 57,
+      "family": "cafe",
+      "partition": "diagnostic",
+      "variant": 1,
+      "seed": 120214,
+      "foreground_x": -0.6903076171875001,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 38003,
+        "visible_xyxy": [
+          306,
+          91,
+          529,
+          523
+        ],
+        "solo_pixels": 44707,
+        "in_frame_pixels": 44707,
+        "amodal_xyxy": [
+          306,
+          91,
+          529,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 6704,
+        "occluders": {
+          "7": 6704
+        },
+        "occlusion": 0.14995414588319503
+      },
+      "scale": 0.10106291594328703,
+      "scene_sha256": "bfe8c278fa307a6aa167fd5af5fc67b84ff2fd83ed7c2d3bf0f0142d31a02464",
+      "rgb_sha256": "d245999c4bdc3e556c2abcbe2592eafa67ac9cc645d83e704d2fb9bf41fb15cd"
+    },
+    {
+      "scene": 58,
+      "family": "cafe",
+      "partition": "diagnostic",
+      "variant": 2,
+      "seed": 120214,
+      "foreground_x": -0.6629638671875001,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 33528,
+        "visible_xyxy": [
+          306,
+          91,
+          529,
+          523
+        ],
+        "solo_pixels": 44707,
+        "in_frame_pixels": 44707,
+        "amodal_xyxy": [
+          306,
+          91,
+          529,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 11179,
+        "occluders": {
+          "7": 11179
+        },
+        "occlusion": 0.2500503276891762
+      },
+      "scale": 0.10106291594328703,
+      "scene_sha256": "3086a7c6e3aad4f0ea9e79749512a0a6665261c518cfacf09eb96a71448e2254",
+      "rgb_sha256": "3780c591dcc5e736ac7841480b5a37b5db72cfaa2f1941bd5f0ca8490e6cd0e7"
+    },
+    {
+      "scene": 59,
+      "family": "cafe",
+      "partition": "diagnostic",
+      "variant": 3,
+      "seed": 120214,
+      "foreground_x": -0.6143798828125,
+      "foreground": "console",
+      "target": {
+        "id": 3,
+        "kind": "dining",
+        "label": "chair",
+        "visible_pixels": 29056,
+        "visible_xyxy": [
+          306,
+          91,
+          529,
+          512
+        ],
+        "solo_pixels": 44707,
+        "in_frame_pixels": 44707,
+        "amodal_xyxy": [
+          306,
+          91,
+          529,
+          523
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 15651,
+        "occluders": {
+          "7": 15651
+        },
+        "occlusion": 0.3500794059095891
+      },
+      "scale": 0.10106291594328703,
+      "scene_sha256": "2e1f4ec5e07bb5a18d21a338ca726460d72268c1768f6c02d6701b9f4631a348",
+      "rgb_sha256": "1f246d65541664318274c4a50c5e3e3d4ce5fe920fbf193758b0ce7b744f82d5"
+    },
+    {
+      "scene": 60,
+      "family": "alcove",
+      "partition": "diagnostic",
+      "variant": 0,
+      "seed": 120215,
+      "foreground_x": null,
+      "foreground": null,
+      "target": {
+        "id": 3,
+        "kind": "bar",
+        "label": "chair",
+        "visible_pixels": 49079,
+        "visible_xyxy": [
+          240,
+          93,
+          496,
+          530
+        ],
+        "solo_pixels": 49079,
+        "in_frame_pixels": 49079,
+        "amodal_xyxy": [
+          240,
+          93,
+          496,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 0,
+        "occluders": {},
+        "occlusion": 0.0
+      },
+      "scale": 0.11094609013310185,
+      "scene_sha256": "441dac766f2bd1d06d03c8c3a010d84ed288e432c8e7e11adec54c714149a664",
+      "rgb_sha256": "adb60fc05b790d26732dd95f7244712591151e610bb8d9d9e8b1cc8c8d0dc985"
+    },
+    {
+      "scene": 61,
+      "family": "alcove",
+      "partition": "diagnostic",
+      "variant": 1,
+      "seed": 120215,
+      "foreground_x": 0.5853759765624998,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "bar",
+        "label": "chair",
+        "visible_pixels": 41717,
+        "visible_xyxy": [
+          240,
+          93,
+          442,
+          530
+        ],
+        "solo_pixels": 49079,
+        "in_frame_pixels": 49079,
+        "amodal_xyxy": [
+          240,
+          93,
+          496,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 7362,
+        "occluders": {
+          "6": 7362
+        },
+        "occlusion": 0.15000305629699057
+      },
+      "scale": 0.11094609013310185,
+      "scene_sha256": "6e725a862858aeb489a5722b97daea88b476a03a5b12a1f15775c59f8f51b49b",
+      "rgb_sha256": "5e9e66af1f766366fc127dd1e98d8324cb54115e4545db70b3741e5bfeb968e3"
+    },
+    {
+      "scene": 62,
+      "family": "alcove",
+      "partition": "diagnostic",
+      "variant": 2,
+      "seed": 120215,
+      "foreground_x": 0.5085693359375,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "bar",
+        "label": "chair",
+        "visible_pixels": 36812,
+        "visible_xyxy": [
+          240,
+          93,
+          401,
+          530
+        ],
+        "solo_pixels": 49079,
+        "in_frame_pixels": 49079,
+        "amodal_xyxy": [
+          240,
+          93,
+          496,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 12267,
+        "occluders": {
+          "6": 12267
+        },
+        "occlusion": 0.24994396788850629
+      },
+      "scale": 0.11094609013310185,
+      "scene_sha256": "21df697136fb3b911681ddc3cbc05e460000b7913d09c4291aa0c93d80f0d9b9",
+      "rgb_sha256": "c7467db8c547b9fbc470f68ec1989f79462098f9443a3af506bbc362a7309055"
+    },
+    {
+      "scene": 63,
+      "family": "alcove",
+      "partition": "diagnostic",
+      "variant": 3,
+      "seed": 120215,
+      "foreground_x": 0.4788818359375,
+      "foreground": "sideboard",
+      "target": {
+        "id": 3,
+        "kind": "bar",
+        "label": "chair",
+        "visible_pixels": 31856,
+        "visible_xyxy": [
+          240,
+          93,
+          386,
+          530
+        ],
+        "solo_pixels": 49079,
+        "in_frame_pixels": 49079,
+        "amodal_xyxy": [
+          240,
+          93,
+          496,
+          530
+        ],
+        "truncated": false,
+        "truncation_fraction": 0.0,
+        "registration_edge_pixels": 0,
+        "occluded_pixels": 17223,
+        "occluders": {
+          "6": 17223
+        },
+        "occlusion": 0.35092402045681453
+      },
+      "scale": 0.11094609013310185,
+      "scene_sha256": "3ef0f7d5a0ee0affd266a6ddcf2131c49adb1be0bade04c2a4d80bd856b30efa",
+      "rgb_sha256": "7ad217461a4f9deb60450ab1e1f9c600c3dcd3a3ca86738c252aa57b1040615f"
+    }
+  ]
+}
