@@ -1,0 +1,581 @@
+{
+  "config": {
+    "seed": 11061,
+    "optimizer": "AdamW",
+    "lr": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "epochs": 5,
+    "batch": 4,
+    "update_limit": 75,
+    "detector_limit": 1,
+    "seconds": 600,
+    "allocated": 6979321856,
+    "private_bytes": 1073741824,
+    "bound": 0.5,
+    "features": 20,
+    "hidden": 32,
+    "classes": [
+      "sofa",
+      "chair",
+      "table",
+      "bed",
+      "desk",
+      "cabinet",
+      "lamp"
+    ],
+    "precision": "float32",
+    "positive": 0.25,
+    "rank": 1.0,
+    "competition": 0.5,
+    "negative": 0.5,
+    "regularizer": 1.0,
+    "rank_gap": 0.1,
+    "margin": 0.25,
+    "score": 0.15,
+    "nms": 0.5,
+    "floor": 0.001,
+    "cap": 300,
+    "endpoint": "epoch5",
+    "teacher_loss": false
+  },
+  "parent_sha256": "4aa261d7cc018efd20cb79eecf98a334c462f09e2f00532b84945cedd170d9aa",
+  "excluded": [
+    "COCO:120066",
+    "COCO:122414",
+    "COCO:1617903",
+    "COCO:1965366",
+    "COCO:2132318",
+    "OpenImages:664453e01ba8fbb24713"
+  ],
+  "all": {
+    "photos": 68,
+    "groups": 65,
+    "boxes": 204,
+    "masks": 160,
+    "classes": {
+      "chair": 115,
+      "bed": 28,
+      "table": 11,
+      "sofa": 40,
+      "cabinet": 1,
+      "desk": 6,
+      "lamp": 3
+    },
+    "negatives": 41
+  },
+  "train": {
+    "photos": 55,
+    "groups": 52,
+    "boxes": 158,
+    "masks": 119,
+    "classes": {
+      "chair": 88,
+      "bed": 24,
+      "table": 8,
+      "sofa": 30,
+      "cabinet": 1,
+      "desk": 5,
+      "lamp": 2
+    },
+    "negatives": 30
+  },
+  "diagnostic": {
+    "photos": 13,
+    "groups": 13,
+    "boxes": 46,
+    "masks": 41,
+    "classes": {
+      "chair": 27,
+      "bed": 4,
+      "sofa": 10,
+      "table": 3,
+      "desk": 1,
+      "lamp": 1
+    },
+    "negatives": 11
+  },
+  "membership": [
+    {
+      "photo": "79aedb5ad050a842364b679c79f95241306176319bd4af3d3da7fd6ad1437fed",
+      "group": "3d1841f5116d9615cae35a425da7714542cda5f65824bcf53e2abc3da940c72e",
+      "role": "train",
+      "targets": "0851464c53fe174bfd783f153b32b02426691285a61fd73e09c860adf359704f",
+      "restrictions": "022ca0c6cf81873eef09b5561ef2ab5560d5f5b0a591f07bc7d78872153be5ba"
+    },
+    {
+      "photo": "98bf2657925e910a9ee3663b3139253d400b0d6e5105ab000cfc46d8debcefe7",
+      "group": "95266f35538fdc7016acea3696b82bdea6540458a26c531d1bf5bc67dfe7777e",
+      "role": "train",
+      "targets": "96068bc3bb6bd7090269b62d222f1e44928ed9a838dfdc42dfd8e36cec863c54",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "da0c19b32f3e9b229df2b9b2f379ac58c9a4b5dedcaaa619d5de29b567d011e8",
+      "group": "1da0ca7766902c0f30488e91b3d39fcfeba7c200bde89868d99dcc7ed1f7aba3",
+      "role": "train",
+      "targets": "19b06db8aca9fba726f83ca0705ac8a3ceccaba197e5b7f7d552bf5cc1175510",
+      "restrictions": "b3f3ee40fb16389a986ae11d5be4e67285807ba82e24f6685a10500eda5241b3"
+    },
+    {
+      "photo": "7d5e26195169c9ee83deec06ac98de956874cdb8be2a2f138395aa66202d39ec",
+      "group": "81e10d7d0d95087f45cd9713a492292d6c2c4aae130081217c299c7c4efb4c5c",
+      "role": "train",
+      "targets": "afe29bddfcd2d6a67a93ca906e1e7e86487ce14d6b3aedc5738eb365ee509363",
+      "restrictions": "e1905facad1f8e8f14bbcf6b846a3588ee3b555bef09b620c023f93eb906a572"
+    },
+    {
+      "photo": "867830a57e829bd6557a47323a93219ff2f63eee705154fa73c723c5d37fb50a",
+      "group": "377cd13219466958d1fea4196abe5d9b7dc8cb9ae505a261a4e3362e30a6fb7a",
+      "role": "train",
+      "targets": "8b030b0e61469da2c0464187552000b643c1f69bd3e5aefc5841f4fddb2753dd",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "91eb13a4bd927382a8b0661c9c919bd98c4e0311497a631d42870b7638a3efca",
+      "group": "92f4adcbeefff299902d124be028b1abd212f2d133b58bff0ed0c83e0a206183",
+      "role": "train",
+      "targets": "a57e1947386d12a376689be491331700927163b0de92babd667686ef1838d96e",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "f9f4d9725a288ebb314e1caee9aadb836c641aaab7b6340e01025607cc4b167f",
+      "group": "34315ffe6b2c177ca343e40217a2ec3cd0dbf3b92098da18ff9680d22e6d5b9e",
+      "role": "train",
+      "targets": "96473097b72605bb530b822f66ab9f64163a379579a41fdb113c7857c2a7376d",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "87e531efd3389f4c0f91bf1d16583f710db777888477c671ce435a8c069de808",
+      "group": "ecde471958d398d118d54f36cd4e3b538b655a06b56bdf9b0c629b64f43beb23",
+      "role": "train",
+      "targets": "78144807162382f2f074c42fc40689e87409e7b2ea08b1969daf1d3daad9b69c",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "69913fd44cc371d8dd33233339c9ac326b9ab5c986cde9c0c5f8e54c058dc08d",
+      "group": "a44e2259f580453883faf8b72c5c9c44935f2db43a9c6d05e0aaa2fc9bd9271a",
+      "role": "train",
+      "targets": "1cd2f2af6bcc4e3d6d586b811133c27c564724631563872a4110f64f508c41f8",
+      "restrictions": "97e38ba52fccf32fbbceb139f7d1d249cfd1c6c7d201be929396fc4a1b6289e7"
+    },
+    {
+      "photo": "211dfadb5a345708072bd87c60502c7de203c850bdcf0bc3f07cf132ce6dab36",
+      "group": "7b663285736ab4ff36a46100e8710143fec75f008ca09e9eff1a53452628c46f",
+      "role": "train",
+      "targets": "69dcb6375498aaa72dbd2dc762ce8e628f814d9d7b1fb19eca56315ede0e1a86",
+      "restrictions": "bd7f915a10b94335a5f05e967bf1d9ceb58d15c2ff2700f2e3b0885a3e487a31"
+    },
+    {
+      "photo": "a17b6bd52738b35d8c16b79aaccc1e88be9a44f30e37b919d62e214c0e9d46fe",
+      "group": "e4cd048e2d58832a2f5162abaf2d36d4eaaf1da90d25e24333b84adce28d7bfe",
+      "role": "train",
+      "targets": "28066a419926cebd75d0d194c062e0f741573af86f22d672ea9b034cad58678f",
+      "restrictions": "a62144b839574d6025b1f35e517a9b3ea0cf26d7268a1845bc748837d4a43c1b"
+    },
+    {
+      "photo": "bba6967526d91112d68cb732b2ace303ad71e6fcc31aab070ebae244eee74bff",
+      "group": "c7749b5e8d9f6f542f0a3c3b9c909c83e5e13555ee1c813c49365af23a263313",
+      "role": "train",
+      "targets": "6fb3f9b2fa6733c8ff93789f59561ada6f0cab144ea75f4d4665c8b530442471",
+      "restrictions": "2ae9b88f57cd78f3ec4e46a88da582ccfdb18608012c980bbadd9bc12989dc21"
+    },
+    {
+      "photo": "e2e11ce4ead776af5e9dd6e5cad5e18c6aff927083e0c5778aa784c587805821",
+      "group": "733b59802fdb0680ee078847a283cbfcf9844042d9354d9373d8d41df9c86879",
+      "role": "diagnostic",
+      "targets": "02678d467f59fc1d852bdba5153303efa9baed9d5dcf9e3fbbafbf0e6a4bce5d",
+      "restrictions": "6a52228bf52cf87e33dab93445c4ad38654f930dc39ae1102290515032865295"
+    },
+    {
+      "photo": "ca8d8609e5906e861b3afdb115b7ae7c16f65f49c1131430e0631561bb76ce0b",
+      "group": "ac6b20ef1801fefe77e3cbdaf4aab03f9b222a2fbeb3608978643d5f5437ce8b",
+      "role": "train",
+      "targets": "552b623df68afbc5ff35433f49bba14cf3468a2eaf40f8dffd921029c9a6ae8b",
+      "restrictions": "0822872d4fdef8314c7f3bdb30b08e0779bfbd40b14d29ecc77440aaa13f1d12"
+    },
+    {
+      "photo": "8e719711a7f87f2b213e8f5a84f2f267bed0bdbfa38458872949b68eaa98a45d",
+      "group": "deceffe76fb9741858c0619fda2e010beaba41c9dfff4877cdcfe9f553225578",
+      "role": "train",
+      "targets": "527059fd00df44c68705ed3b68582abbc66fa0d8bf0ca865477fa3658e92cebb",
+      "restrictions": "1e2902f1ff5fab7b0d5e163507e7187c33562ad8c6166b310d82ed005da14715"
+    },
+    {
+      "photo": "ae50bb5886bd47b9f97114e25232d2a7a5e6d5054c3e86311320b284898d890b",
+      "group": "92ec19741417ff57fcd4fabf516b9eeff16af2f5e7149bba4182eb06c822d79e",
+      "role": "diagnostic",
+      "targets": "39917bd05fc5b0dd750e553bcc473442ab871088ab56b9d4c877d8cd6bf212ec",
+      "restrictions": "32ef41e43ff6ca99471ce649f7bae00443c7bb7362acc161a7e4c9412e386cc1"
+    },
+    {
+      "photo": "d2ea513001949c73f9a0d4e9b128e9f3b67ac6c99d9b3a79d1818f5278f94ed9",
+      "group": "771f5006cf4700990cebbb60c860ecf1077f101ce20980851a183e03816b5b92",
+      "role": "diagnostic",
+      "targets": "4e92f21be5a11115bb9943f44924e315758abe00c255f458b3df18a1a867b7c4",
+      "restrictions": "e2344b1579742dff6ccd6d46431fc8ad88ead56d7b7c1f7f88f4ffc648b693a6"
+    },
+    {
+      "photo": "585de0100afbb70ff68566e7108f0ab1928c8c9e5462aebb0b0d0b0c63c936bb",
+      "group": "68ca9eb1d8457453c599dd44ec54848d09d1f9a9cde29374aec13f363c9dbcda",
+      "role": "train",
+      "targets": "47409db7c5d6f0dba7a00ec6655f34271492edf19aaa6c1b7f17ce930ad99cbc",
+      "restrictions": "ca56bf045bc0681f97b648dabf09ef1e4679d63e6ab045b3cdebf7c3ded99cc4"
+    },
+    {
+      "photo": "f9b413f7e68979438f45700a55529b8972fc51bf6bb96fbfa05fd660a166c29c",
+      "group": "25721fecfcb936573f143a975cbfc8e860590bed448192edcbcab9bc07b00625",
+      "role": "train",
+      "targets": "ba59655ca7ac6d5463bbb8426c5ec96471e6e7c4095da3ac59a3b0a0e684ff1c",
+      "restrictions": "1d581ce6b611b92ff1ab7617ce81c850e1e23f5393f566e7b57de87f988d37fe"
+    },
+    {
+      "photo": "7b20c64bb1df79b9017627a92ab2ccc202875958f33cac9aaf1b9ee22cdac233",
+      "group": "11314dcf60805ae4de1c7654b9f32ae32215f0dfc202ecbeb523ffc1947d7218",
+      "role": "train",
+      "targets": "da1c315253e7da2c1447417efe318f080d99c563840b721f8838fa29ab00f0bf",
+      "restrictions": "5ab93567552e5e727044839de2e5b8b800639b1e19143cb4c938f76111436f6e"
+    },
+    {
+      "photo": "45b8c5399a2e6b1b5fd97921a7f7d342313d8b9cf0276788660490ce9b43dd76",
+      "group": "b1a3245ead5a5137b72f8bb694c50e2a66b4bd2312bdc0a578f6fcb45624ba5b",
+      "role": "train",
+      "targets": "1d0b6c9e746206d4196bcb3cc4da09b95e0cf449af7871ad6a120dc0b1fb9eb2",
+      "restrictions": "400cbbf0fe6d5ef3a172cc6894ae89e53f9cba6841b44844c991211f7fe005c2"
+    },
+    {
+      "photo": "92384a84085e58c4824d452b0cff0f6f7fc2b3cb9a618bddcd57f0451a438753",
+      "group": "3880504aea6c83d7cd77a4ccfeb3fa1052d1b0fcdb2f14374730ddddf027bf63",
+      "role": "train",
+      "targets": "b76c4ea9f69df7c785fd5dd382ef8791e2229b128e38ba17df41f19332ec7594",
+      "restrictions": "fdf2572fac3a7c9e36edb4d934e728e96b0fcad5ca887d1e73afa5f10814fe2c"
+    },
+    {
+      "photo": "1b706f58a049dd60b7404ae5edc908458f90f614aac64b776886daae76eb9986",
+      "group": "56b002066ccd6f6d5c69b9551ef4a34a431a9bb55443cafffb5532ffa6c5413a",
+      "role": "train",
+      "targets": "5541e0b86034165fb1db03b562c200a4942c5757532b5c6ca7f9eaf2d085107f",
+      "restrictions": "c3eccb953c885462e893024188bcc84913c84b85fc60afddf60f28bbbc54ed72"
+    },
+    {
+      "photo": "a88b18ca480695efee9e43e9f289d36f31e84c884cee9a6228979b2fce5efec4",
+      "group": "336a46e610d2bdadaa12970668930db0c98ab59272314338529f06e0c1af456e",
+      "role": "diagnostic",
+      "targets": "9961c3a375724012467c5f573044bfc34571e70968c350b0b6cf777f2fea38aa",
+      "restrictions": "36cd1d4a7b91d41f4c5927b83499fe755d8700e17ab5e500c0a1904eacffc90e"
+    },
+    {
+      "photo": "0497c1f089721869e3bb906f362295d138c0dadee0b3d131198c3c61c2ae4467",
+      "group": "7a3d8ac3921ed1c8637e0b1425dd697177795bf98361d103f94289b0a0c97fbb",
+      "role": "train",
+      "targets": "7f0ee524c84479eace0ee739b0837af68489364df736394cfe28164c08971b34",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "6159c26097b87ad95e31ee0fe8d2a10e31cde25ed105e0b5aff768aea62a7162",
+      "group": "6ac02dc0dc5c87526eb849a04046eca40a42eae2db9a0795fb1bb4155a9d37e8",
+      "role": "train",
+      "targets": "7c27476487fd0d5fe4c7f70df6dc3b6631bbc820b6b76def22bede971ca52bd6",
+      "restrictions": "0ac65ae84b447eb1d1f2075e7e3a5830653fd1ba6741df2329c698692283c59e"
+    },
+    {
+      "photo": "81c442ae6c04c9be36a6f06f6f3aa9c72f464ab98f9a15a91e4ef4638a01dd7c",
+      "group": "41e31a408a6c20a129759dd909b77979367e2d2242e8e2072c0d0c76ca40cad6",
+      "role": "train",
+      "targets": "c998813c3582fe1f2573d6954b322a0183d33cb3ab1ea406ac404debfa8990bd",
+      "restrictions": "4bac0e6cd223d7ffc201589ea3d399e314ffafa0c72744f011870224e6cf83bc"
+    },
+    {
+      "photo": "58354716a0044f3ff0d792600158b6fe331d423831f0efcb947ba8b2050fb437",
+      "group": "f65e3efabe42fe692ed43c22a267ba79ad8723e5955bfe2c28b6f5f014de1e28",
+      "role": "train",
+      "targets": "1254735d660f55bc32afa01b28ec3c3738312f86b3306fe329279db8ff82e997",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "02696893c6a8fba9d1bcf3aea30bc7314f59f01803f5f31b1b5e11b154565739",
+      "group": "fcd3c5b359d660490a08702ca64d5d0dcb2ac17eecbb5e391ac87018a175c464",
+      "role": "train",
+      "targets": "2a5776afa38e81e4212cdfebab58ac18775b39b378df6f50693d23a972af5fac",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "dbfbb8e8b7ec007a4764b9fef7a25478a04dd96e03c369b946e7597c33458c28",
+      "group": "a9aae10dba626f9cc707bce6920f9e793089b7e9a6723ea25971ffa343e4c7a2",
+      "role": "train",
+      "targets": "ee40802f64c39ee113ff1aff46318c6c672ac8db0500eab60bebb550408c2dca",
+      "restrictions": "a880146d2457001817884af3524ec8816cd5599ada634c0f5cdf7f85cb0d344c"
+    },
+    {
+      "photo": "38aa85479ba87bb64f23e83473298093d840300f18927d974cca5171468ca995",
+      "group": "0c13081b61f3778d50c793bd486f77e31ae6ab9f0d998c526350f9064495c3f2",
+      "role": "train",
+      "targets": "b0e4871211dd6cd09f3da02e2f236f7ff7a24e44899207e773d37c0ff1562851",
+      "restrictions": "8320fa835cda6ff3a4403a6dc8e4f74f84188bf293cf2ffc542470b5d59ae616"
+    },
+    {
+      "photo": "7c6f472b3524679ef9068e4d78aa06d46674bd4fb5a41be4523b1c6f19497330",
+      "group": "bea3f8a9ae026bf47cfb20ba12d50b6879f4d684dcf2ef47d4effa85cd1a1bb4",
+      "role": "train",
+      "targets": "421998b6958d09b9d3fb367aa05ff012fe41bb47529e3ebbb9e7e166546a7b14",
+      "restrictions": "5b4e1293e836e8df06696e55da2d732686d63d9ee95f8f81de018eee719d3263"
+    },
+    {
+      "photo": "54b50c9adea5849ecf454792ec63c792e98ea141287ba9477ca27264c6b0a5ff",
+      "group": "dfbfbabd57b35740add79f501705097ed90d6e5d72a18440e61facccfdf87cfb",
+      "role": "train",
+      "targets": "584dfcb9083b73f2f4114974e56acbebb219f8bbd41b7d6c621862941ec570fa",
+      "restrictions": "ff340cf6059eef5da263c2102f92cc2deafa9a95be127f66ec16ad70c39204f7"
+    },
+    {
+      "photo": "77284f275668889a48c95df9a0c2d1492c01de3f7b087859dfcd571481fff223",
+      "group": "94a1a5b9bdff79f719e73941a5ee3fcd3974cb689deb85da8de66eeac40b072e",
+      "role": "train",
+      "targets": "f21a4f06cd4232420303310b7cb02d2aa9c4d72b97be20d5bc9a51e653900489",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "4808a622d11e08e93691248883536b652aee711b571d73d7fd6c09ded4fe1b08",
+      "group": "f65e3efabe42fe692ed43c22a267ba79ad8723e5955bfe2c28b6f5f014de1e28",
+      "role": "train",
+      "targets": "409ad9bceb1829db5eb25324b7df98c6944e90039a7512167b82718a3703f403",
+      "restrictions": "8977f41edddfdb58f4d394e2c5586817c556e7103fb1520e107a24e9cea751fc"
+    },
+    {
+      "photo": "59c4947c64b6b8bf7a27b513f815ff0c7dc7348a7b611da81d17733267e1fa7f",
+      "group": "1c09ca20adc8b7d8cdce132ac67d311ac48cfaed930e2acd845e36e4709d0ca3",
+      "role": "train",
+      "targets": "03ca81c6739b191dfcd350ae34dd4b93706c61a61bca2f3911375fd2ada6f89f",
+      "restrictions": "4d3b26eeb5f3889ffe641f2ddf405ee829b604b178f21f59719972bd73a94bfe"
+    },
+    {
+      "photo": "219681a6c6825251851cd3239eced5eadadeeab04fdb0f2210479f82a397e992",
+      "group": "4c365fe23eceebdd9f52ee8736ff59e725bd0972319846080d7e378639a1b9eb",
+      "role": "train",
+      "targets": "53cd818fb6c50bf1170c848e27c92bf96243fa57c72ec425a2003db367e2bc7b",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "7c75ed94c4e98d2195c1e112f6db90292de321697b6c7cc81f928103d09ea17f",
+      "group": "f65e3efabe42fe692ed43c22a267ba79ad8723e5955bfe2c28b6f5f014de1e28",
+      "role": "train",
+      "targets": "be16bb275b14ac25ec47e54f98ca99424e0b6d328fb5f3c746291ab768723578",
+      "restrictions": "40acedbdd794778021426f0168e6818733a0a155abb0324a666e91dc1c22998d"
+    },
+    {
+      "photo": "63ede4747e7243bc8c7b23e06715d820154c3c16573b1a457c91970052271233",
+      "group": "f948c19c1d51a2d95f0a08a1a03d0595439e234e375c5d4feb70eea47be4567e",
+      "role": "diagnostic",
+      "targets": "67237187d6ec334aa2317614d218cc336c901af72501759a7621879bf4411d6a",
+      "restrictions": "fde8cbcce1d98d79f3f04f50b9bab2542d8075fd56583172a2f1f9c4971f1d69"
+    },
+    {
+      "photo": "d603da566a904f070c7cc504b8bee0981a490bc5693cc07213505d0b1316485c",
+      "group": "961a814f2511257cda490f5c47dcc1b7246a823e4902cc7123a5b38c804a3b87",
+      "role": "train",
+      "targets": "bfa6c88acae7bcde7d48706f0aa773302a714deb8ff0ad229643bb09bb0d5539",
+      "restrictions": "df1c3174124d2e0d634dcee517a47fe514ba82e72d1307fcfd87c36d47309f34"
+    },
+    {
+      "photo": "122968b5910973dbaa0ced559cfd0dec9f58a48f2ad4e1b8824e891dea861e77",
+      "group": "95c394e2d9430a7572b24a15a12b035c913b16aa57847efd88ac5eef8e1df647",
+      "role": "train",
+      "targets": "c4c53036581bb7acb569d9f72e1c736fe8db5beb4ed431bc6019a75929037a06",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "0098ac6492a38e5737b8ebaf2c1aeb8c5719a49fb760fe55d1867680ce8ba391",
+      "group": "f4d3fec0c3a0072e998cee637b2e74658633018ad31e2718e0a89dd633d2adec",
+      "role": "train",
+      "targets": "515c7de6f56cd2623aa2c6f9f0803968ff4edb02f32e5e75edf83d358237277a",
+      "restrictions": "6ff205adf6f9484fc42d3c7af7c5bfb4f7642007cab21b791189cc0bf73aaad7"
+    },
+    {
+      "photo": "ef2d275e083233d2340ea8f7d7b4ab2900d9da55e393a7ac1ff0acc09d93910e",
+      "group": "945c5896e906904db7435c9147be698ee606e55de39de264d59d04cb66f8e6d3",
+      "role": "train",
+      "targets": "0f557799b559e81d1bd6306c9bde46973321b9e441eb4cadd1c5fefa5df2f9c5",
+      "restrictions": "3355828f9fdc62d631463e4232b0605c59a38af06a03326ce814903dc99218e3"
+    },
+    {
+      "photo": "9d4df90c4a400407769aea6c679659d6dac30d4caf43b0136860720230314683",
+      "group": "2c0335cc542bbfc604033db26c48022ff46c58907ff85f516ace53787758e058",
+      "role": "train",
+      "targets": "730acfc3c3c1a56a0a4ba68a121d2f5d210597a9f4c4092c819cfe6b6afb0021",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "7d22e0f273074073ad060f4b739c5700a02fc295bae5467d300858762128504b",
+      "group": "3e74c2f721e7c7ca0be3f153db0da2645ada0d52288b07f10e24c5fd725d45cd",
+      "role": "diagnostic",
+      "targets": "3ab77f3a7f97e667cdff47e017cf498f2f67907ea0e0024243b40d9db0fc99b0",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "f02d7fb342ac98aeaa88b60b3f229d977d568d1dc7b135e47b2499f9c4306ae4",
+      "group": "caefdc8ec13dd121ce7cfc1d0d93b9ae4804c7eb1493c232ab96ba9ed24f93d1",
+      "role": "train",
+      "targets": "4a3ee4aaacb6f775e777fcf322920d7763667566467b30c120b2793c808ac443",
+      "restrictions": "d7b683c60ef9e3dd8735f8cb60884a7fb8f6d8fdfdf4e599954e6fbc2ef08d4a"
+    },
+    {
+      "photo": "43d95efbb507c562f9c53eba36869df70599632f783e93d89e67df9402d186fe",
+      "group": "f2379b26605a2c6d029d295a1a059f498f56ca0699eb7140e9d89e11429cbc7d",
+      "role": "train",
+      "targets": "e070e94724013c1cc84aabff98c3dc3e84deb7505cf2f39a955d246a7d628b59",
+      "restrictions": "7932b28db4a6f16d4147f658e25df935b536a0168d3770771c5e1e4ddb51262c"
+    },
+    {
+      "photo": "c3e5652070c6b8bca335ea08e78aed5186c58beb7fcf69259d8208509b7a370d",
+      "group": "0c13081b61f3778d50c793bd486f77e31ae6ab9f0d998c526350f9064495c3f2",
+      "role": "train",
+      "targets": "af36d789ef795c19d08317e916fcdf75a513901618a20edd3d0ca63d9586ec9d",
+      "restrictions": "2d477ca69bb52ea5299b55fd8c34e04eb8c3197477ac24b101702ae0cac9775b"
+    },
+    {
+      "photo": "c7dee920e8689df855cd6ce4cef110103a22e36ddc747338af5f8b4e355e4aec",
+      "group": "b33d6bc9956c52572eefd2f930a1598dcbfe450d6aa727681621e4a9cb169a8f",
+      "role": "train",
+      "targets": "7ee0737441e8c2015eda9abb2e16ad1018f92b688d57279bec5d34f0977419e0",
+      "restrictions": "cc83ca43dea8095437f7bd5a03f0e3d31ab66bc161b7cfbdad08f6e701055950"
+    },
+    {
+      "photo": "2fa05fb087c0ac9ac8dacd2bfca852d7ec4258f7e110ed8ec3281f96bab69487",
+      "group": "fc1f13bbfbd255c1476e5c8f9781a642bc85112ffadafbbdbab37dcd98407c92",
+      "role": "diagnostic",
+      "targets": "f0c0a59fac73190fc668061a90b3576f37173816b5e13162f8ae83127beb674f",
+      "restrictions": "02e2d5bbd7a38ec37d39e02a8778d1a731b00bc2a1ed2324b24a97701c2cbc8f"
+    },
+    {
+      "photo": "b4a917e3f33be7f3b6601495036dadb6da40b802c46c663307df7ae4d99add6a",
+      "group": "60b2760f25442bcb8213ca620748316d23b2b68dc9eefb9d92797a3e530fe2ac",
+      "role": "train",
+      "targets": "15b55924c3250eab9213d1c7a5842827a6c75d72da39701962c7aa86e6126d75",
+      "restrictions": "94916d06a80e79c67fe2f7d9bcc7695aa05d5653d0a350fd1b0114f863d6b7ea"
+    },
+    {
+      "photo": "a35b8fdf42314b4fe055846b99b98bf3976141416684575e02839bd0051afc9b",
+      "group": "e33107a3ddbc758c664966ff11fdd5692142ea5a09c9d62fb4b4c36e93a0f57e",
+      "role": "train",
+      "targets": "007e22601c983bd381ed02ec00c960c37f62023a264953378fe77750dff3a0af",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "2001cfe87c5b169fc4a33640e963d18af6477eb22113945409b6ad096282e239",
+      "group": "bb3192fb2df45acf94b01bee2f90db02a6f72e90da72c6e12d1c01ba711b3abe",
+      "role": "diagnostic",
+      "targets": "283bef93fc519377361679cfc560e592ef4adbca86f4b46fbb8b501548d22888",
+      "restrictions": "7b02a6aa8051b6d25291b84b214649272fbc3173ac7f8f87646620609d1f71f0"
+    },
+    {
+      "photo": "6d1e76aad8c4fbed0ceef392df174084157bff7dacef2ae8a424498dc994f802",
+      "group": "7613c9f12f330faf8a60ef4ceef0ffb2c6707d3f967b8738eac013beba6beb74",
+      "role": "train",
+      "targets": "ed10972286a24f8346da6953c693ce462c51147326df6312ee5a27a174eb133b",
+      "restrictions": "2ebad29141e527156f68133c413f9390e33cdd4cf24d99d00923c7a6bec2d759"
+    },
+    {
+      "photo": "1c23c30f08dbe9195709e1623dc86302f1d5e7ff0d10ffc42c026524be568d8a",
+      "group": "c53e286edae1a97e848dcdc1a537be37faa0e71b3003cfad78abb4413dd40967",
+      "role": "train",
+      "targets": "ded06fd54274965c3c80dc95a5e38f14e81ebe065a491701b62c8cb6704142bd",
+      "restrictions": "c0b052503932fc70f6387f04eecbc043e946d4d8b98ebba2589235053ea49eae"
+    },
+    {
+      "photo": "85bd61234dda7a9732cf84d68bc53f41bf0ec8a35b39d07fdea448e384bd070e",
+      "group": "00654c938f553ec6c336a7aa81345a1a896f90dab888a6f472ac7acaaf66c2cb",
+      "role": "train",
+      "targets": "73876cdef64a3cf45406dd42eeab9efe5dead65f213090279def2afe1e8122e0",
+      "restrictions": "3f792866e8f6004a787d4374f82bf630058668bb99c384a1dad5c48edd101784"
+    },
+    {
+      "photo": "387272c78c820ed1fff35ab596758db584d497d5259d36732e06693bf350e21a",
+      "group": "7214c3d1da5cff46bfc7dc03e8dd0fde77c720ec1f777d4e9092b55fbdbba956",
+      "role": "train",
+      "targets": "2233d9638869efc88974ab6204acd7dd960339b02eeb173ec44a62c646707a90",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "e9973a7de97130c659bef172b85076031229202258abeb17c7ffd3e1c1294967",
+      "group": "b4e034cc975e5093b3493e7a42426052fd8c512d524f7b1411239ea1573e7074",
+      "role": "diagnostic",
+      "targets": "554ebdceec03a2aeb3b37d8acf343648136cc139171b595db57a968e6d6a5ffa",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "3ddf4ed4e626ecb3bccc09e4b279bf44ead48997146656a3de3e0b0109d42a03",
+      "group": "c4edcc790ec8d01cc0fb3f164709c5f8ea6ef6afe67f5e799db85a582806f599",
+      "role": "diagnostic",
+      "targets": "2647273c97f4680bb438ea787a453432ecb92a5c40f60a33225e0ba2a1860c93",
+      "restrictions": "b0ad16b95956bba254780f379bbd0abca86c292fc13c2ffb503a5f033de0fd74"
+    },
+    {
+      "photo": "789103d135cf9af4e2568a2de6704356787fb94923536acef6bb57550c386f4f",
+      "group": "e50cfb7ddf3161cda02eddbe77ddcb7ab10bb6529b724a4b0a274fdb36eea067",
+      "role": "diagnostic",
+      "targets": "7a4fc8f821bf8d5cbb1bf88e1c858a16e66d968cae5b371effc98d686fe0e2b8",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "photo": "911a576f2cf95e8ac71aac48ca6eef3d97dfeabfe51d65996b18eea3b86b6c8a",
+      "group": "4a9befa0f4e71f4c881378edb2d8f6084d32513c4662e5711cbb72763550e61b",
+      "role": "train",
+      "targets": "65000e95fe332b27d149a04a9e60dfba1da8ab0323a2e4b0848953e4970a7ed8",
+      "restrictions": "92a64dc823c45c2e205abb8140bd78450d35da0f2b4b34cd9ea42860c9555c18"
+    },
+    {
+      "photo": "9a5236b15eb5953fdf812d4b1b02360f3996513f5827d50a02fae82569c393c8",
+      "group": "702a46fdf5f743a2bde83904e99108cf63c3e1415b61d925298a27fcedbbc6a3",
+      "role": "train",
+      "targets": "09dff2c7a6bf075f670a46451fa68e51a0fdab34a3a450be034c1d1a2ab2e822",
+      "restrictions": "727f61ac686151d03008486dd48cbf8da280a546f053ad8842698301e03de843"
+    },
+    {
+      "photo": "06124e79da1a5334bfc438e90e56dda16a5657faf30f229fa6228b762e26dea3",
+      "group": "994621be99b2df3882b91d6cf915a426151509e44c21aad3fcff846e871507a8",
+      "role": "diagnostic",
+      "targets": "c8d6f68c43aa7a3317a8a5d534f085af0e69eb217edbb640bc1d01497fa0897b",
+      "restrictions": "c30d39fd737c44f38474e83538b0c54bc298af48f4b4869b514be0bf947c106f"
+    },
+    {
+      "photo": "88cc2d6e95997d5caff54856b6ffba808dba9142f48b49abee11c334f087e18e",
+      "group": "ad0878ba10f7bd08f268ce23a1eef87cd2e4071f450cb2bb4100194a33aae206",
+      "role": "diagnostic",
+      "targets": "1e25d8a7aa651d8a430e639de70ee5a52e7869a9f8e5a7cdb6c41fd2acef84e7",
+      "restrictions": "06def4e3a9aad9bcf4535b6d0f31b937ae2a7f4d0995cbdbda786317d03a1b9c"
+    },
+    {
+      "photo": "e39c1306d55ad4df75a20c586db52bbc75eca5dad3eb8ec7dc4fe6ea265fe6ba",
+      "group": "3ddb976f3efb0e9675e0c33ab8686faf41ceb11dca008ca5dfaa86d97e98518c",
+      "role": "train",
+      "targets": "4b272684b8fa29fb0eb168768b58b5f734176c222cfb41bf7e256a23cae061a5",
+      "restrictions": "f4408bf45842faa5d7112a1152e9e45db0979494e2573b365a21fcd395172710"
+    },
+    {
+      "photo": "59736368370f4e556272a95d13e1e3925a2d8ca8f29f417e1d89edccb17de0d6",
+      "group": "19bf37272e7b6b36e1632239df000a77316ed4bc01300fd1f32f6a872f88a13d",
+      "role": "train",
+      "targets": "0eb3529499fad38112aa9801797c9f11be4b518a1d5e6d283ad0b8c4811df64c",
+      "restrictions": "1ab2ede8721d22e669943bff04a37ceca4066d1b1be876724a1c22468fb72df7"
+    },
+    {
+      "photo": "c1908b9127154fa90a907c218533f3f5f1ae2fb3e1333a339b748dd1ce0e9596",
+      "group": "5a15199634864d3883c3a26f5924454d4db59e560e350534d86c60ab376a9956",
+      "role": "train",
+      "targets": "e7d12cc2c878b729a7a595af1c56ba339efa6b1c1a97f4443ebc10d64a129dde",
+      "restrictions": "4641fe9105d931f483fae44b8e702d996e14cd1efa17dad814bbe86429322d2c"
+    },
+    {
+      "photo": "e12e409c05f90812eed0608114b2125e6215121ad0c5a8aa79d120124addd501",
+      "group": "f036d2e6e441d6ecba5502c378ce79055361e36558af39ee9a460261cdbea087",
+      "role": "train",
+      "targets": "09a02f7ea631584f83d7d555e10c6d1244846c436ffdde2d2f66591de3b7054e",
+      "restrictions": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  ]
+}
