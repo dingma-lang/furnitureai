@@ -1,0 +1,2536 @@
+{
+  "parent_sha256": "5102ad41849c360a399370c97865d7e7fa3ae90e4adf62843634170b61406744",
+  "inspection_sha256": "b89de768de5806403e79b664c68f98ed484789df9b2d02fb64871ab8bba12eba",
+  "active": false,
+  "human_reviewed": false,
+  "training_authorized": false,
+  "inventory": {
+    "boxes": 122,
+    "photos": 49,
+    "groups": 47,
+    "masks": 68
+  },
+  "added": {
+    "boxes": 17,
+    "photos": 16,
+    "groups": 15,
+    "masks": 13
+  },
+  "total": {
+    "boxes": 210,
+    "photos": 68,
+    "groups": 65,
+    "masks": 165
+  },
+  "decision_counts": {
+    "table": {
+      "B": 27,
+      "A": 16,
+      "C": 34,
+      "existing": 1
+    },
+    "cabinet": {
+      "C": 28,
+      "B": 15,
+      "A": 1
+    }
+  },
+  "categories": {
+    "sofa": {
+      "boxes": 40,
+      "photos": 34,
+      "groups": 32,
+      "masks": 38
+    },
+    "chair": {
+      "boxes": 115,
+      "photos": 43,
+      "groups": 41,
+      "masks": 89
+    },
+    "table": {
+      "boxes": 17,
+      "photos": 15,
+      "groups": 14,
+      "masks": 14
+    },
+    "bed": {
+      "boxes": 28,
+      "photos": 25,
+      "groups": 22,
+      "masks": 15
+    },
+    "desk": {
+      "boxes": 6,
+      "photos": 6,
+      "groups": 6,
+      "masks": 6
+    },
+    "cabinet": {
+      "boxes": 1,
+      "photos": 1,
+      "groups": 1,
+      "masks": 0
+    },
+    "lamp": {
+      "boxes": 3,
+      "photos": 2,
+      "groups": 2,
+      "masks": 3
+    }
+  },
+  "decisions": [
+    {
+      "number": 1,
+      "photo": "12e4c0ed71c75b87",
+      "id": "OpenImages:526cb2c7b932fa544d03",
+      "category": "table",
+      "native": "Kitchen & dining room table",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Glass table is real but the box follows the dining set including chair backs and left chair.",
+      "flags": [
+        "set"
+      ],
+      "alias_of": null,
+      "native_sha256": "526cb2c7b932fa544d03a58c31046c739f27671ee0a032e4f3b13ba9ead3b33b",
+      "mask_sha256": null
+    },
+    {
+      "number": 2,
+      "photo": "3a71be7ae113e593",
+      "id": "OpenImages:080769cbb6a5df4c1d24",
+      "category": "table",
+      "native": "Kitchen & dining room table",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "A",
+      "reason": "Restaurant table has a distinct square top and pedestal visible through chairs. Foot reaches frame edge.",
+      "flags": [
+        "occluded",
+        "truncated"
+      ],
+      "alias_of": null,
+      "native_sha256": "080769cbb6a5df4c1d243388ad8d787d8c1064437302b0100f64293f2761ce63",
+      "mask_sha256": null
+    },
+    {
+      "number": 3,
+      "photo": "3a71be7ae113e593",
+      "id": "OpenImages:9fe841064b2150a80ae7",
+      "category": "table",
+      "native": "Kitchen & dining room table",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Right edge cuts through second restaurant table and its base.",
+      "flags": [
+        "truncated"
+      ],
+      "alias_of": null,
+      "native_sha256": "9fe841064b2150a80ae7fef2e632a6a994a3d6ce28409697606a47c1715f396e",
+      "mask_sha256": null
+    },
+    {
+      "number": 4,
+      "photo": "7c3b876233adde13",
+      "id": "OpenImages:eda7ea315e6899509b8b",
+      "category": "table",
+      "native": "Nightstand",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Pillow leaves only a narrow bedside edge.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "eda7ea315e6899509b8bafb341cd34776128aa409f25628a2fd411b69d64ea99",
+      "mask_sha256": null
+    },
+    {
+      "number": 5,
+      "photo": "891eb3db70a678e8",
+      "id": "OpenImages:2cf338920efdfd954291",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Sewing supplies cover a top without identifiable support.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "2cf338920efdfd9542918631a58337fc4cbebd62c833069bfdd88866e3c10a95",
+      "mask_sha256": null
+    },
+    {
+      "number": 6,
+      "photo": "90cb3140198a4085",
+      "id": "OpenImages:0a8aac61aa895af0390c",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Dark surface under lamp lacks a visible support.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "0a8aac61aa895af0390c9ead2fe200759301bf86defa54f5435365df0d97372d",
+      "mask_sha256": null
+    },
+    {
+      "number": 7,
+      "photo": "93641625fc063e6c",
+      "id": "OpenImages:ae36723af11d23a94e61",
+      "category": "cabinet",
+      "native": "Chest of drawers",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Under-bed drawers belong to the bed frame.",
+      "flags": [
+        "part"
+      ],
+      "alias_of": null,
+      "native_sha256": "ae36723af11d23a94e6137c338e1a43555bc54507401a2556ca80fd720aea75d",
+      "mask_sha256": null
+    },
+    {
+      "number": 8,
+      "photo": "93641625fc063e6c",
+      "id": "OpenImages:664453e01ba8fbb24713",
+      "category": "table",
+      "native": "Nightstand",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "A",
+      "reason": "White bedside table has its own drawer, basket space and long legs.",
+      "flags": [
+        "clear"
+      ],
+      "alias_of": null,
+      "native_sha256": "664453e01ba8fbb24713c69e8760587a595b12b65c14562e0ed9b207a8e0dcc6",
+      "mask_sha256": null
+    },
+    {
+      "number": 9,
+      "photo": "988fb6132b97bd38",
+      "id": "OpenImages:fbc0b8c87930cadff0f1",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Chair hides the distant table support and lower extent.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "fbc0b8c87930cadff0f10dcb25f3a42471b4e291030f840c1cc974a52a5a6c28",
+      "mask_sha256": null
+    },
+    {
+      "number": 10,
+      "photo": "98fc5678bc6a942b",
+      "id": "OpenImages:ab81661168642cb1493c",
+      "category": "cabinet",
+      "native": "Chest of drawers",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Multiple connected drawer and base units beneath a continuous counter.",
+      "flags": [
+        "bank"
+      ],
+      "alias_of": null,
+      "native_sha256": "ab81661168642cb1493ced73b86f81ac9903b976496f6f9974f00b1db69c6aac",
+      "mask_sha256": null
+    },
+    {
+      "number": 11,
+      "photo": "98fc5678bc6a942b",
+      "id": "OpenImages:775573bbe54be640869b",
+      "category": "cabinet",
+      "native": "Chest of drawers",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Drawer pair under oven lacks a separate enclosure.",
+      "flags": [
+        "part"
+      ],
+      "alias_of": null,
+      "native_sha256": "775573bbe54be640869b798f12acbc7371d402410a61910f1d893c8139e3a695",
+      "mask_sha256": null
+    },
+    {
+      "number": 12,
+      "photo": "98fc5678bc6a942b",
+      "id": "OpenImages:4d8dbf25ad0758ed9016",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "One leg and corner do not establish the unit.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "4d8dbf25ad0758ed90169c366a00cf1228e4d79b72e33cd0971a85978f759f99",
+      "mask_sha256": null
+    },
+    {
+      "number": 13,
+      "photo": "98fc5678bc6a942b",
+      "id": "OpenImages:2142bc2c4e28347a9b85",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Same base bank as 10 with no reliable unit split.",
+      "flags": [
+        "alias10"
+      ],
+      "alias_of": "OpenImages:ab81661168642cb1493c",
+      "native_sha256": "2142bc2c4e28347a9b852eb43829b33ca4431c7a6510864dae83d1d4dd43dbb7",
+      "mask_sha256": null
+    },
+    {
+      "number": 14,
+      "photo": "98fc5678bc6a942b",
+      "id": "OpenImages:2329d2476d3cd063bf7e",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Glare near sink obscures separations between high cupboards.",
+      "flags": [
+        "bank"
+      ],
+      "alias_of": null,
+      "native_sha256": "2329d2476d3cd063bf7ec110b897f48b30aaa4764c91aac73655d491c69d053e",
+      "mask_sha256": null
+    },
+    {
+      "number": 15,
+      "photo": "98fc5678bc6a942b",
+      "id": "OpenImages:80e28ce8b56d141cbe1b",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Oven and refrigerator wall includes appliances and several cabinets.",
+      "flags": [
+        "bank"
+      ],
+      "alias_of": null,
+      "native_sha256": "80e28ce8b56d141cbe1bc6143953c071342a17b78834b979a71165472eff1b78",
+      "mask_sha256": null
+    },
+    {
+      "number": 16,
+      "photo": "98fc5678bc6a942b",
+      "id": "OpenImages:865a044ced2bd89a7777",
+      "category": "cabinet",
+      "native": "Cupboard",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Kitchen-wide span crosses a passage and appliances.",
+      "flags": [
+        "bank"
+      ],
+      "alias_of": null,
+      "native_sha256": "865a044ced2bd89a77775f38db1b971590e739278b8d9a1db3800dbce06219b5",
+      "mask_sha256": null
+    },
+    {
+      "number": 17,
+      "photo": "9afab31afacbba12",
+      "id": "OpenImages:eb85aa27819d388677b0",
+      "category": "cabinet",
+      "native": "Closet",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Closet outline repeats the freestanding wardrobe.",
+      "flags": [
+        "alias21"
+      ],
+      "alias_of": "OpenImages:5714aeacf7acd8b3ad83",
+      "native_sha256": "eb85aa27819d388677b0ca32c770243e95275bd5243c88e25860f10093497f5e",
+      "mask_sha256": null
+    },
+    {
+      "number": 18,
+      "photo": "9afab31afacbba12",
+      "id": "OpenImages:cc037d25bc23c3a99b20",
+      "category": "cabinet",
+      "native": "Filing cabinet",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "C",
+      "reason": "Filing subtype conflicts with visible wardrobe doors and repeats its box.",
+      "flags": [
+        "alias21"
+      ],
+      "alias_of": "OpenImages:5714aeacf7acd8b3ad83",
+      "native_sha256": "cc037d25bc23c3a99b20299bb757207dc4e64b3a4a158f8dda3d8cf85b462d0a",
+      "mask_sha256": null
+    },
+    {
+      "number": 19,
+      "photo": "9afab31afacbba12",
+      "id": "OpenImages:96d50e08129edd3ae246",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Cabinetry label repeats the wardrobe extent.",
+      "flags": [
+        "alias21"
+      ],
+      "alias_of": "OpenImages:5714aeacf7acd8b3ad83",
+      "native_sha256": "96d50e08129edd3ae246b3db9e9a2e40fea62929f90288fea42d4e86f896815e",
+      "mask_sha256": null
+    },
+    {
+      "number": 20,
+      "photo": "9afab31afacbba12",
+      "id": "OpenImages:b1b12ecd4f2d2da593ec",
+      "category": "cabinet",
+      "native": "Cupboard",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Cupboard covers the same pair of doors and enclosure.",
+      "flags": [
+        "alias21"
+      ],
+      "alias_of": "OpenImages:5714aeacf7acd8b3ad83",
+      "native_sha256": "b1b12ecd4f2d2da593ec8a2fed7c5bc6eb7ff1fa10a8e675c6d4fcd62561eca0",
+      "mask_sha256": null
+    },
+    {
+      "number": 21,
+      "photo": "9afab31afacbba12",
+      "id": "OpenImages:5714aeacf7acd8b3ad83",
+      "category": "cabinet",
+      "native": "Wardrobe",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "A",
+      "reason": "Single freestanding enclosed wardrobe with crown, both sides, two doors and base fully visible.",
+      "flags": [
+        "clear"
+      ],
+      "alias_of": null,
+      "native_sha256": "5714aeacf7acd8b3ad83a3d767942320bf823e59168916bf55a7207d2f06d93f",
+      "mask_sha256": null
+    },
+    {
+      "number": 22,
+      "photo": "a359ca53d4609faa",
+      "id": "OpenImages:83097abd53080901ff37",
+      "category": "table",
+      "native": "Nightstand",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Mirror-side hotel surface behind chair could be vanity or writing desk.",
+      "flags": [
+        "purpose"
+      ],
+      "alias_of": null,
+      "native_sha256": "83097abd53080901ff37c0302acce9d2c0fd31f6295cd35818ea8a0446bf0dbf",
+      "mask_sha256": null
+    },
+    {
+      "number": 23,
+      "photo": "a359ca53d4609faa",
+      "id": "OpenImages:777037c6c58f6db1397e",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Same ambiguous vanity surface.",
+      "flags": [
+        "alias22"
+      ],
+      "alias_of": "OpenImages:83097abd53080901ff37",
+      "native_sha256": "777037c6c58f6db1397e85b1db7ba41a3dccd9b67641beec4c010eb27d685f30",
+      "mask_sha256": null
+    },
+    {
+      "number": 24,
+      "photo": "a86c99772420c77e",
+      "id": "OpenImages:9414d87c9a4241fd9f99",
+      "category": "cabinet",
+      "native": "Chest of drawers",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Native group flag on upper array prevents identifying one enclosure.",
+      "flags": [
+        "group"
+      ],
+      "alias_of": null,
+      "native_sha256": "9414d87c9a4241fd9f99e34604817825cb9b4e34041b88e7719dd5f3e3538ef1",
+      "mask_sha256": null
+    },
+    {
+      "number": 25,
+      "photo": "a86c99772420c77e",
+      "id": "OpenImages:e568b61fa5b597aca912",
+      "category": "cabinet",
+      "native": "Chest of drawers",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Native group flag on storage behind stools.",
+      "flags": [
+        "group"
+      ],
+      "alias_of": null,
+      "native_sha256": "e568b61fa5b597aca912524ce74722e6aad0d63719234c4bd3d7a1898ed811be",
+      "mask_sha256": null
+    },
+    {
+      "number": 26,
+      "photo": "a86c99772420c77e",
+      "id": "OpenImages:7c321992a72a847c71b1",
+      "category": "table",
+      "native": "Nightstand",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Bedside top and drawer visible but lower boundary lost in shadow beside chair.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "7c321992a72a847c71b1ed4bf55c1e724331a1408e24cefbd2ce8d63eba669f6",
+      "mask_sha256": null
+    },
+    {
+      "number": 27,
+      "photo": "a86c99772420c77e",
+      "id": "OpenImages:590aa315385fde4a50ef",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Duplicate of the dark bedside unit.",
+      "flags": [
+        "alias26"
+      ],
+      "alias_of": "OpenImages:7c321992a72a847c71b1",
+      "native_sha256": "590aa315385fde4a50efc0765d19c9fe9334dc5bbce4805280a9b5b18c8422c2",
+      "mask_sha256": null
+    },
+    {
+      "number": 28,
+      "photo": "a86c99772420c77e",
+      "id": "OpenImages:a70653c55bc9943e5f36",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Lamp table top behind chairs lacks identifiable support.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "a70653c55bc9943e5f3661d1b5388dcba745c6c80f8b42b0eb65c5825f714fa8",
+      "mask_sha256": null
+    },
+    {
+      "number": 29,
+      "photo": "a86c99772420c77e",
+      "id": "OpenImages:b8bfbed33e2d33b11e33",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Over-microwave door pair has unclear separation from adjacent upper panels.",
+      "flags": [
+        "bank"
+      ],
+      "alias_of": null,
+      "native_sha256": "b8bfbed33e2d33b11e337a6ae74aa431f1bc48c5f33ede20927acb7e82515b34",
+      "mask_sha256": null
+    },
+    {
+      "number": 30,
+      "photo": "a86c99772420c77e",
+      "id": "OpenImages:dc4d04f27ac0e739452f",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Single upper panel next to appliance without enclosing unit.",
+      "flags": [
+        "part"
+      ],
+      "alias_of": null,
+      "native_sha256": "dc4d04f27ac0e739452f6d5122dad2c4c53f8db20fd6ab63dee1698d17764898",
+      "mask_sha256": null
+    },
+    {
+      "number": 31,
+      "photo": "a86c99772420c77e",
+      "id": "OpenImages:7db53a70d1911e5c4d43",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Small sliver below kitchenette worktop.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "7db53a70d1911e5c4d4316f9b360db12e2b14a6b4b43a8edd78428052cbab7db",
+      "mask_sha256": null
+    },
+    {
+      "number": 32,
+      "photo": "a86c99772420c77e",
+      "id": "OpenImages:7720785990fcb008f08e",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Narrow overhead front without independent surround.",
+      "flags": [
+        "part"
+      ],
+      "alias_of": null,
+      "native_sha256": "7720785990fcb008f08ed8264136d865d473d9d72edad41443f231263fb3ca39",
+      "mask_sha256": null
+    },
+    {
+      "number": 33,
+      "photo": "a86c99772420c77e",
+      "id": "OpenImages:1d592085e616a2bac3bc",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Tall stool hides extent of base storage under counter.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "1d592085e616a2bac3bc186aacb7e4390ceeca854fe94d95a99437136c9d7be5",
+      "mask_sha256": null
+    },
+    {
+      "number": 34,
+      "photo": "bce01b280e7be3c9",
+      "id": "OpenImages:c09a25695cd2f5a9a2c9",
+      "category": "cabinet",
+      "native": "Chest of drawers",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Drawer label repeats the open shelf bedside table on the right.",
+      "flags": [
+        "alias36"
+      ],
+      "alias_of": "OpenImages:6feb921d43737fff7394",
+      "native_sha256": "c09a25695cd2f5a9a2c99702e2e48ad14171301a185c56881b1f93dce722a4e3",
+      "mask_sha256": null
+    },
+    {
+      "number": 35,
+      "photo": "bce01b280e7be3c9",
+      "id": "OpenImages:33862022ba12f7fde35c",
+      "category": "table",
+      "native": "Nightstand",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Left bedside support obscured by bed and pillow.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "33862022ba12f7fde35c448d8a4fd441f4cf2efb4c43b5043077edc1ae939dae",
+      "mask_sha256": null
+    },
+    {
+      "number": 36,
+      "photo": "bce01b280e7be3c9",
+      "id": "OpenImages:6feb921d43737fff7394",
+      "category": "table",
+      "native": "Nightstand",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "A",
+      "reason": "Right bedside table has a top, drawer, open lower shelf and visible leg frame.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "6feb921d43737fff73946dab84ac5d1269a136c1d8f7d84fdb496f4b13bdad4e",
+      "mask_sha256": null
+    },
+    {
+      "number": 37,
+      "photo": "bce01b280e7be3c9",
+      "id": "OpenImages:d487be3d2332804b1852",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Left bedside surface repeats the hidden unit.",
+      "flags": [
+        "alias35"
+      ],
+      "alias_of": "OpenImages:33862022ba12f7fde35c",
+      "native_sha256": "d487be3d2332804b1852c6b18de2bdaec8a37bdfd6a8753f72f4cf068123b57d",
+      "mask_sha256": null
+    },
+    {
+      "number": 38,
+      "photo": "bce01b280e7be3c9",
+      "id": "OpenImages:04620b44a15929d760f4",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Generic label repeats right bedside table.",
+      "flags": [
+        "alias36"
+      ],
+      "alias_of": "OpenImages:6feb921d43737fff7394",
+      "native_sha256": "04620b44a15929d760f451d4da2dbdbcd694aaee72851150f22bca4efdadbcdc",
+      "mask_sha256": null
+    },
+    {
+      "number": 39,
+      "photo": "c2ed6ddf764b96d4",
+      "id": "OpenImages:21813f092b98fa1e54fb",
+      "category": "table",
+      "native": "Nightstand",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Top in front of red chair has no visible support.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "21813f092b98fa1e54fbb089ab9f0c763bba78f3f59cf7a378e47aa3b8a75811",
+      "mask_sha256": null
+    },
+    {
+      "number": 40,
+      "photo": "c2ed6ddf764b96d4",
+      "id": "OpenImages:5f424f5205ee295cdbc4",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Same unsupported top.",
+      "flags": [
+        "alias39"
+      ],
+      "alias_of": "OpenImages:21813f092b98fa1e54fb",
+      "native_sha256": "5f424f5205ee295cdbc475031fd3815e323c7135868da32fbf0f7be47ca95d60",
+      "mask_sha256": null
+    },
+    {
+      "number": 41,
+      "photo": "c2ed6ddf764b96d4",
+      "id": "OpenImages:216076a5573cb5fe1daf",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Lamp shelf at headboard has no independent table structure visible.",
+      "flags": [
+        "integrated"
+      ],
+      "alias_of": null,
+      "native_sha256": "216076a5573cb5fe1daf1ec8c5473f895b267eb1104a031f4353cc438c3a503f",
+      "mask_sha256": null
+    },
+    {
+      "number": 42,
+      "photo": "coco2017:000000008114",
+      "id": "COCO:119382",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Only cloth arc and fruit bowl at near edge.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "dbf6ca97455464a445c4534f0dcde2f4188d7cf5f9a3e8849c372a23981266c8",
+      "mask_sha256": "3cb482e5808eed3dfb0941fea1422fd1892011dee55e5ee4938825cd7a6cdcfe"
+    },
+    {
+      "number": 43,
+      "photo": "coco2017:000000008114",
+      "id": "LVIS:123992",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "A",
+      "reason": "Low square table has distinct front rail and legs between wooden chairs.",
+      "flags": [
+        "clear"
+      ],
+      "alias_of": null,
+      "native_sha256": "d6cccc3609e7dd21555c9418fe1cec36a1fa4f563dcb6fa8388e6d4d37d960f7",
+      "mask_sha256": "9dbd15d527b0b5e41f4bdf7730d45e56a0e0229f1015c826a27181c4de8c0f0c"
+    },
+    {
+      "number": 44,
+      "photo": "coco2017:000000015524",
+      "id": "LVIS:560482",
+      "category": "cabinet",
+      "native": "file_cabinet",
+      "previous": "withheld_after_scene_inspection",
+      "review": "carry",
+      "status": "B",
+      "reason": "Only the top/front strip of the under-desk filing unit enters the bottom of the image. Whole-unit boundaries are unresolved.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "24ce0006e064e4a6e9b48c6bee4477c588825a1bb9033c46d55edb8e61311886",
+      "mask_sha256": "300426ddac098984dfefca0a8a3c4a13b8fcdea9c887e385032958b39480e2ae"
+    },
+    {
+      "number": 45,
+      "photo": "coco2017:000000026221",
+      "id": "COCO:122965",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Rear circular top mask omits the support below.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "008bae033bf24f5b0e22b9186299be476c0b775105990fd224542d018d578ddf",
+      "mask_sha256": "4b21910b6da32d48d75002c564e15c8fa09ead6dab6e949db6440136e33b1120"
+    },
+    {
+      "number": 46,
+      "photo": "coco2017:000000037367",
+      "id": "COCO:122414",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "A",
+      "reason": "Dining table surrounded by chairs has separate legs and apron despite laptop use. Foreleg reaches border.",
+      "flags": [
+        "occluded",
+        "truncated"
+      ],
+      "alias_of": null,
+      "native_sha256": "2fbd8384cc531cdd2cad83b1955fb4e8e91eec60f354c96af09fbf82be81ea6d",
+      "mask_sha256": "4688edb47c49aa5eb31559148846751c475a498185538dde901b9a0aa509f3af"
+    },
+    {
+      "number": 47,
+      "photo": "coco2017:000000074638",
+      "id": "COCO:1960734",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Tablecloth and near leg at left edge leave the full unit uncertain.",
+      "flags": [
+        "truncated"
+      ],
+      "alias_of": null,
+      "native_sha256": "0d5733a6adc1926876101936ea97697e966e84dc9dcd71de3168e8e08eaa8696",
+      "mask_sha256": "13b6b9f7c7a838edfe113b8179141a9b9080e0afb9dbb0ec9ef7e6256a8333f3"
+    },
+    {
+      "number": 48,
+      "photo": "coco2017:000000108375",
+      "id": "COCO:118406",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "carry",
+      "status": "B",
+      "reason": "A restaurant dining surface extends beyond this target amid adjacent tables and diners. Boundaries between units are uncertain.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "75b07b02fea5500840a408a694f4cf7d610494833000c943fa799d6a84c90a5b",
+      "mask_sha256": "b733ca70e37a547c3b137a94272ff51fd04e0972d7d88fca0afa67789a38b6da"
+    },
+    {
+      "number": 49,
+      "photo": "coco2017:000000108375",
+      "id": "COCO:118542",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Adjoins restaurant surface 48 with no separable support visible.",
+      "flags": [
+        "bank"
+      ],
+      "alias_of": null,
+      "native_sha256": "dd66fb6d8d5c82ac6fd75b4be389f2b7229b4621c12cc5144c8d2de088b35c35",
+      "mask_sha256": "df430c0f7984f9279be0daa57c5173aa1128322653d82a0a83c7ee25a5d00681"
+    },
+    {
+      "number": 50,
+      "photo": "coco2017:000000121824",
+      "id": "COCO:119775",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "carry",
+      "status": "B",
+      "reason": "A holiday dining table is obscured by diners, a tablecloth and place settings. Native dining-table geometry stays scoped.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "01aa55f7f77beeeb439ad32ce55f193cb33f8f19d8d929fdb229ea56bab426ef",
+      "mask_sha256": "d73ffb539165620d9fd3527f02623783feb7bfafb55ad9bcdab3b0ab99978497"
+    },
+    {
+      "number": 51,
+      "photo": "coco2017:000000139326",
+      "id": "LVIS:690786",
+      "category": "cabinet",
+      "native": "cabinet",
+      "previous": "historically_masked",
+      "review": "carry",
+      "status": "B",
+      "reason": "Wooden radio console fills frame. Top, right and bottom clipped. Storage versus appliance housing and unit limits unresolved.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "6fcdb6453eb990efbd0a3c5c60d001f5feca5bf43718b5575ac19f9eb4290ec5",
+      "mask_sha256": "bb10cfd7febbf0beb2176a464324f1e7d9fd5aa049325f0a947b91f6be59f6ed"
+    },
+    {
+      "number": 52,
+      "photo": "coco2017:000000165742",
+      "id": "COCO:2131237",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Thin discontinuous patches among laptop and dishes.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "282b96227f5c9113fa0ff60a305ec00dd25c1f1a4389abec9629d81d1a4102ef",
+      "mask_sha256": "6211c3684cfe8a76b883f5b133aab990947d7764d54542a5dcf1235c9d4d1931"
+    },
+    {
+      "number": 53,
+      "photo": "coco2017:000000166565",
+      "id": "LVIS:146564",
+      "category": "cabinet",
+      "native": "cabinet",
+      "previous": "historically_masked",
+      "review": "carry",
+      "status": "B",
+      "reason": "Under-desk drawer unit intersects file cabinet 146590 and desk. Lower unit clipped. Preserve both source records.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "cd43a5efa481a98c5b5f18d0e3c6870636086fdc70ea86d9ddca909bb06eeb77",
+      "mask_sha256": "fb064c4e29d66d65386f4026b7cf2dc957981f6c8325e5d4236b1ea5a277617c"
+    },
+    {
+      "number": 54,
+      "photo": "coco2017:000000166565",
+      "id": "LVIS:146565",
+      "category": "cabinet",
+      "native": "cabinet",
+      "previous": "historically_masked",
+      "review": "carry",
+      "status": "B",
+      "reason": "Rear drawer block overlaps file cabinet 146592. Foreground surface hides lower extent.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "8caf8b3999698895476f191418c46350d0c83bec8598763f98d3eca74dee0a07",
+      "mask_sha256": "086de512d0c3ce62648436adf6a0d9d8277a01a79c30e54baf5c354cccd5a2fa"
+    },
+    {
+      "number": 55,
+      "photo": "coco2017:000000166565",
+      "id": "LVIS:146590",
+      "category": "cabinet",
+      "native": "file_cabinet",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "C",
+      "reason": "Same clipped under-desk drawer block as 146564.",
+      "flags": [
+        "alias53"
+      ],
+      "alias_of": "LVIS:146564",
+      "native_sha256": "ab2e2ef6bd6094add5781c9b4f0e04bcea5ad200a5231c4f3eaef1f4c60ad05f",
+      "mask_sha256": "3e3d060053ea6f0b1efd6baae07b6d212febdb0e18c0873848bd225942e3117b"
+    },
+    {
+      "number": 56,
+      "photo": "coco2017:000000166565",
+      "id": "LVIS:146591",
+      "category": "cabinet",
+      "native": "file_cabinet",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "B",
+      "reason": "White office block behind screens shows a side but no verifiable enclosed extent.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "7e754facd2bd48c1ea862cc1f2ed79330122fead0cbe2fa6e8cf6c824b52f882",
+      "mask_sha256": "c486588cf1110e332ad78fa5af5d4ea06ddfd40482585fd360db3e8d6b43918f"
+    },
+    {
+      "number": 57,
+      "photo": "coco2017:000000166565",
+      "id": "LVIS:146592",
+      "category": "cabinet",
+      "native": "file_cabinet",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "C",
+      "reason": "Same obscured rear block as 146565.",
+      "flags": [
+        "alias54"
+      ],
+      "alias_of": "LVIS:146565",
+      "native_sha256": "64fb1120c7476c4cea900631bbbdd9ad8ef874f226d01c450f789be6de4c72f3",
+      "mask_sha256": "e87d772d19c53cab30d37c3214efa9ae8987ac60c4ce370bdc5af1f23da96612"
+    },
+    {
+      "number": 58,
+      "photo": "coco2017:000000178671",
+      "id": "COCO:1615580",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Balcony mask covers only a thin horizontal top.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "83513bfaa874244e4d2ff077ea3bb90f6b3d0877661cae4c9a992e29a9244524",
+      "mask_sha256": "aa6b34ecf13032dc0074a3fa358ca88ff81191f25383cf46a18a6c31b7fb8c63"
+    },
+    {
+      "number": 59,
+      "photo": "coco2017:000000192403",
+      "id": "COCO:1958899",
+      "category": "table",
+      "native": "dining table",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Hotel wall surface above chair could be desk or ledge. No distinct support.",
+      "flags": [
+        "purpose"
+      ],
+      "alias_of": null,
+      "native_sha256": "b1ffb47db378e5efed217c0477ba39a05e6067153d4b4bf5c743039814563b8a",
+      "mask_sha256": "7f02338cf838a3395c497b94840d20d82940b09c4acaf220b17154edb5dd2024"
+    },
+    {
+      "number": 60,
+      "photo": "coco2017:000000195507",
+      "id": "LVIS:1045382",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "A",
+      "reason": "Slatted low coffee table with visible metal supports around foreground sofa.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "95997e3ad293a9395a906bd863818b68944586b039e6e18fa80527b7d03b0223",
+      "mask_sha256": "39f49538f8f7178167698a1af3d29898556dc746cc95dc9ea3408e07f3c805f7"
+    },
+    {
+      "number": 61,
+      "photo": "coco2017:000000197201",
+      "id": "COCO:120066",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "A",
+      "reason": "Round balcony table and curved metal pedestal visible between chairs.",
+      "flags": [
+        "clear"
+      ],
+      "alias_of": null,
+      "native_sha256": "21c11d8c50d9f16fac90b168e4d20db22453c1f43b97c12f923d35286170da8c",
+      "mask_sha256": "2ac6d4ccc999d78728242499526b07b2e6f45e5fe1881da1ea3f2c31952ba44b"
+    },
+    {
+      "number": 62,
+      "photo": "coco2017:000000199688",
+      "id": "COCO:120811",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Dining top behind chairs lacks clear support within the mask.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "83dffc882931b810861b4b9f3d7abfb8ee0cae699baf18c5ea2c0621034907ae",
+      "mask_sha256": "4235cad9f2c3d1cd7d6b65f868d167bd9d469adeb6e59d8156c4dd5b5b643d63"
+    },
+    {
+      "number": 63,
+      "photo": "coco2017:000000199688",
+      "id": "LVIS:288448",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "A",
+      "reason": "Woven coffee table has a full leg frame and lower shelf beside couch.",
+      "flags": [
+        "clear"
+      ],
+      "alias_of": null,
+      "native_sha256": "650d67a37fa93d73d79d3ca4df995487d15c19e03f957c0d1678cddb0843a948",
+      "mask_sha256": "1c564cd48b986cb06284fac9a916962a3063f892f045cea41bec2691e99e6c22"
+    },
+    {
+      "number": 64,
+      "photo": "coco2017:000000226611",
+      "id": "COCO:412675",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Tiny balcony strip omits support.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "0e1a9929696842676cd91d9bc9895351daca4eff7cc8cbe85f411e7c30a8ecd8",
+      "mask_sha256": "36dce87d0584af195147522b491430b3637f52203632145bd0ca21351c7809f9"
+    },
+    {
+      "number": 65,
+      "photo": "coco2017:000000226611",
+      "id": "LVIS:1121310",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "A",
+      "reason": "Glass coffee table has distinct transparent top and vertical supports behind near bedding.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "b8e739c4b5959a636e8ec2cfa50aeab19cff59bc475483b37167ea4e07158e91",
+      "mask_sha256": "04eca05f3690795ed1eb8e51aefb57662fd3e22d4e8c646325d9cdef480bbaf2"
+    },
+    {
+      "number": 66,
+      "photo": "coco2017:000000230617",
+      "id": "COCO:1966394",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Dining surface runs outside left and lower frame with uncertain extent.",
+      "flags": [
+        "truncated"
+      ],
+      "alias_of": null,
+      "native_sha256": "8f992b603a1ffdad8950182377bbea4bffc8ec16ef875c04d4d519b67cfe1831",
+      "mask_sha256": "7ebcd9c1a9c83d912b238a9f472b3ba43f976e1dd758f9c558dfb4f1b1678961"
+    },
+    {
+      "number": 67,
+      "photo": "coco2017:000000230617",
+      "id": "LVIS:573469",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "A",
+      "reason": "Low rectangular table with visible legs in front of red seating.",
+      "flags": [
+        "clear"
+      ],
+      "alias_of": null,
+      "native_sha256": "711fb044c45764d131451c758bf6fcdd80812f953cb6ec2358fa50f595e17f5a",
+      "mask_sha256": "77018e55baa02e0715c0f06f9992c594a93e35321adec15cf107233f1e4a544f"
+    },
+    {
+      "number": 68,
+      "photo": "coco2017:000000231450",
+      "id": "COCO:1091334",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Narrow work surface near kitchenette may connect to fittings. Support outside mask.",
+      "flags": [
+        "integrated"
+      ],
+      "alias_of": null,
+      "native_sha256": "37714dcd4d97b446999efe701d22e7ede174d3b9c67d9147e1639fec8ced36cb",
+      "mask_sha256": "5ffe64fd754b35a8752b0cb1decc0d6395f9e0fc10f5b7fe9744ac2db27dd492"
+    },
+    {
+      "number": 69,
+      "photo": "coco2017:000000263212",
+      "id": "COCO:1618388",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Thin strip behind meeting participants.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "dfc0aa844273ecf69054c7a39a7e0a524c0b2f76a0229a67cd5987b428086569",
+      "mask_sha256": "ab4921ba897c84da53da8844452487df5fd014751a4fc036e5ff71254035100f"
+    },
+    {
+      "number": 70,
+      "photo": "coco2017:000000263212",
+      "id": "COCO:1621343",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Distant blurred cloth and thin post between people cannot establish object limits.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "7a2c04be486a7ce8e3d454caad6cda742e929205c2f1e71fb06f3e3d2741f258",
+      "mask_sha256": "1913b0c76495d7f5e56ff65604a69b7cced798e0f13d2ae45c3b94dfd7b383cf"
+    },
+    {
+      "number": 71,
+      "photo": "coco2017:000000263212",
+      "id": "COCO:1621919",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Isolated foreground patches among laptop and place settings.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "53b60dd781ad0fc9776d5c96d5f179e82f7031e4f2eea2449a179d7ea556008c",
+      "mask_sha256": "ab487707de8fe7cc17fcaef9ce7127904e6264d44814f5a87e32de1cd523e0f8"
+    },
+    {
+      "number": 72,
+      "photo": "coco2017:000000263212",
+      "id": "COCO:1966075",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Left-edge cloth or papers only.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "45963679a93b754c8032f557c463692fb50c393a766b582814d0cdcc7caba897",
+      "mask_sha256": "8dfda03d010434038cf03fdd2454bb6710cf3de59f5e5f0a1ef6e44bcd6b2f42"
+    },
+    {
+      "number": 73,
+      "photo": "coco2017:000000294698",
+      "id": "COCO:118712",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Diner and food block the table extent and base.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "c3b32faf0d7b5478a6e568563943c81e9bf2999ce654f6e820b354e6b65e12d5",
+      "mask_sha256": "fcd807fff3e750d24766923665aa1494563b89e819405f2b846d30096423ef01"
+    },
+    {
+      "number": 74,
+      "photo": "coco2017:000000294698",
+      "id": "COCO:118781",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Booth surface partly blocked and difficult to separate from adjacent surface.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "f5c9fc903656f70e6ba9f5108c7152e2df36095a585adebbb32187e31fbdee01",
+      "mask_sha256": "58febceb9c539e865aeab1520c01598ed4cd187842f0f2533ac1c7262a243a96"
+    },
+    {
+      "number": 75,
+      "photo": "coco2017:000000294698",
+      "id": "COCO:1621424",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Upper surface near 74 lacks distinct separable structure.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "85e94458988b4dd42f737112f5e7a6fb38b1284d2b90bdd7a6ba749740bf10d3",
+      "mask_sha256": "74e39b59385e6cfff5ba61d529b6fcc0784209e9b8e13635698901afeb95ff5f"
+    },
+    {
+      "number": 76,
+      "photo": "coco2017:000000294698",
+      "id": "COCO:2133494",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Tiny sliver near diner face.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "c297d627bd8a4c2ddc7ed8b4e8bfe415dc20c00e07af85dc599188a4f9e31963",
+      "mask_sha256": "6c29063651773d09bd759b9310c3f0c6e48f430d8d2129107ba573321bd7ae09"
+    },
+    {
+      "number": 77,
+      "photo": "coco2017:000000302240",
+      "id": "LVIS:952119",
+      "category": "cabinet",
+      "native": "cabinet",
+      "previous": "historically_masked",
+      "review": "carry",
+      "status": "C",
+      "reason": "Single overhead cabinet door partly behind person. No enclosed unit extent.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "9e882c6b701622f36f61dd4526e0568fbaf5a04bf72b5d5502f650f52341b017",
+      "mask_sha256": "eab2382a88f532b72239d2ce3fd9c71666082426421c2e2c3fe5718f4df27ccd"
+    },
+    {
+      "number": 78,
+      "photo": "coco2017:000000302240",
+      "id": "LVIS:952120",
+      "category": "cabinet",
+      "native": "cabinet",
+      "previous": "historically_masked",
+      "review": "carry",
+      "status": "C",
+      "reason": "Left door over refrigerator. Neighboring door shares surround.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "35448e442441ece200cd5d3bed2de7384d9286d635f28b9e629b949721cfeb14",
+      "mask_sha256": "6229fe1607fbcb9785fe65845909f30d996f3391f15be6fe00b3af5d69cd4044"
+    },
+    {
+      "number": 79,
+      "photo": "coco2017:000000302240",
+      "id": "LVIS:952121",
+      "category": "cabinet",
+      "native": "cabinet",
+      "previous": "historically_masked",
+      "review": "carry",
+      "status": "C",
+      "reason": "Right door over refrigerator. Adjacent door and frame excluded.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "b6acc5fa196419d5a705e7fcd072081d55556982dcb54923bccc2aa48acd9a94",
+      "mask_sha256": "9558efb35fd021209b701ed7d927f716273d45c4a96880b18e7bea2bea9b11e8"
+    },
+    {
+      "number": 80,
+      "photo": "coco2017:000000302240",
+      "id": "LVIS:952122",
+      "category": "cabinet",
+      "native": "cabinet",
+      "previous": "historically_masked",
+      "review": "carry",
+      "status": "C",
+      "reason": "Single door panel beside head. Shared cabinet boundary missing.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "4ea47726f3663a6ae4334731e84c05b4e0b2d9f5842a54a9cf77fb2ad22a1bda",
+      "mask_sha256": "391f73ffe8be0c6c24ebf250d2121225f8c8dc26f0a90fa24790b9467a2e30cd"
+    },
+    {
+      "number": 81,
+      "photo": "coco2017:000000373101",
+      "id": "COCO:1615931",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Near edge cuts off table with drinks and leaves continuity with 82 unclear.",
+      "flags": [
+        "truncated"
+      ],
+      "alias_of": null,
+      "native_sha256": "9dc520a9b74d048ef68cadc3cf01d35b8b27337f9b876f7c4e1b81354c8e192a",
+      "mask_sha256": "a6ecc532281ca8add2bab80f36d1b008e06dcc21a72c5c0472d2254435a9a648"
+    },
+    {
+      "number": 82,
+      "photo": "coco2017:000000373101",
+      "id": "LVIS:921328",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "B",
+      "reason": "Intervening chair obscures whether dark surface continues from 81.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "49413cd7ddb813226f38b0f30aae8fa0ff12929ff40b6a64ac4cfa4699025b0e",
+      "mask_sha256": "82a7daa822b47c868d8c5c23f9272a9324fe2a9036a36def06034541da87f8d7"
+    },
+    {
+      "number": 83,
+      "photo": "coco2017:000000384375",
+      "id": "COCO:1618314",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Small balcony target partly behind door frame and chairs with unclear support extent.",
+      "flags": [
+        "tiny"
+      ],
+      "alias_of": null,
+      "native_sha256": "4f960d3fb75a42426d8253492c685d92da80d3d0656a2b3de82d4d7665c660cf",
+      "mask_sha256": "ecb33dcad3d2a796ab1281becaddb28ac2b3b693047b00f639fcfd321a8311c6"
+    },
+    {
+      "number": 84,
+      "photo": "coco2017:000000384375",
+      "id": "COCO:1961712",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Hotel surface sliver lacks table support and may belong to desk.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "9817508f9af2bf8c30d5f434aa2fbc68df0a58327b60d1a0d5fa6284e171273b",
+      "mask_sha256": "4d6556e1c906f71bc40ff74ed73a558d42057b5b01800fffe22359854b60944f"
+    },
+    {
+      "number": 85,
+      "photo": "coco2017:000000402655",
+      "id": "COCO:320798",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Same white block as coffee table 87.",
+      "flags": [
+        "alias87"
+      ],
+      "alias_of": "LVIS:1193097",
+      "native_sha256": "8c0b57c0ed6326a6909fdaae59607967e803518566c1991ded720f12182889c4",
+      "mask_sha256": "58823c929371e5900575638de06d25538e9c9f645bc2870db61007418adac0da"
+    },
+    {
+      "number": 86,
+      "photo": "coco2017:000000402655",
+      "id": "COCO:1618287",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Distant horizontal surface behind couch without support.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "6a11763ab1f1717fa51cec09f75ea59e02c64e5fad65a89c828b2d7401c0f9a5",
+      "mask_sha256": "a1814d387bdad64b372719b1dfca92fb80960c2243c7bd76ecb516bdaa2bfd52"
+    },
+    {
+      "number": 87,
+      "photo": "coco2017:000000402655",
+      "id": "LVIS:1193097",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "B",
+      "reason": "Near frame cuts off white block base. Cannot verify table versus ottoman from top.",
+      "flags": [
+        "truncated"
+      ],
+      "alias_of": null,
+      "native_sha256": "c9c00ddbbafe34bb313231e8db8aca5e159b39002e224c2f9f20477a4144612d",
+      "mask_sha256": "ab40e46a6df73b33f46fb07f564fa6e6cffe45a50c78679fcda0c0d95ed8fb78"
+    },
+    {
+      "number": 88,
+      "photo": "coco2017:000000421108",
+      "id": "COCO:120544",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Tiny dark background patch contains no identifiable table structure.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "1777779cfab14a92f538865e789165371291a78f37225d667623bc33a906128b",
+      "mask_sha256": "2e0785aafbcece3e4562be8b6799fa37f7b68eb7c347f3761aa81b75bc3fa10d"
+    },
+    {
+      "number": 89,
+      "photo": "coco2017:000000421108",
+      "id": "COCO:1965315",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Same wooden coffee table as 91 with a less specific subtype.",
+      "flags": [
+        "alias91"
+      ],
+      "alias_of": "LVIS:438818",
+      "native_sha256": "eb4e6540d1ace8b8ce0bab12d9720bb223154d318b75a7ff8e2c57c404de28b8",
+      "mask_sha256": "9443b92d82a528a4d28c275b6195b061aa706206d9020a57573dc7932759d656"
+    },
+    {
+      "number": 90,
+      "photo": "coco2017:000000421108",
+      "id": "COCO:1965366",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "A",
+      "reason": "Pink play table against wall has its own top and thin legs, partly crossed by folding chair.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "ccbf0ae1f653457f0ccf2267c85eebdabf9ffd5e96cc451cd8d9b4c4001bd547",
+      "mask_sha256": "6e9093e1c4975cc811af07b0b569c70d75311a41cc7fc235a4a8e145559aef40"
+    },
+    {
+      "number": 91,
+      "photo": "coco2017:000000421108",
+      "id": "LVIS:438818",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "A",
+      "reason": "Low wooden coffee table has apron, shelf and legs beside children. Shoe obscures side and near leg meets edge.",
+      "flags": [
+        "occluded",
+        "truncated"
+      ],
+      "alias_of": null,
+      "native_sha256": "327335b256bf3f890c0ffee15d6d90fb1e852a8382e2c3639a41cf62157fa84e",
+      "mask_sha256": "cab5043d54321530b722730ff014aa32d0692e493e3a1d5abe78e02d2ad812c5"
+    },
+    {
+      "number": 92,
+      "photo": "coco2017:000000477263",
+      "id": "COCO:414622",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Same large restaurant surface shared by diners.",
+      "flags": [
+        "alias93"
+      ],
+      "alias_of": "LVIS:417673",
+      "native_sha256": "4e5aefcb3a5952224c29b896aab83063e7a37eed6b18a694755e1962bfe9ca7d",
+      "mask_sha256": "dc17d57fe2496b43d0849533d6fd81f4fc4be1af49408b36c83d6c04486dcdde"
+    },
+    {
+      "number": 93,
+      "photo": "coco2017:000000477263",
+      "id": "LVIS:417673",
+      "category": "table",
+      "native": "table",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Dining surface extends out of frame beneath arms and glassware. No clear support.",
+      "flags": [
+        "truncated"
+      ],
+      "alias_of": null,
+      "native_sha256": "d1aee0c47e585c2358d230dd16b82cb9fd35c8360275865cf232dded8c080b3d",
+      "mask_sha256": "8b11a654d256841ff23d5327844319ed18fde7cda29084b18a629ae029ade6fb"
+    },
+    {
+      "number": 94,
+      "photo": "coco2017:000000479935",
+      "id": "LVIS:408236",
+      "category": "cabinet",
+      "native": "file_cabinet",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "B",
+      "reason": "Chair and desktop hide cabinet base and front boundary beside adjacent storage.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "2cc94dfb7e4e4cbe72739cba5711e300f5c99e9b2682032303e53f76bbd50bfe",
+      "mask_sha256": "f9dca94e42665f94123fd69f36e77c2c11bd43015f59798d85fd496bd176fb39"
+    },
+    {
+      "number": 95,
+      "photo": "coco2017:000000479935",
+      "id": "LVIS:408237",
+      "category": "cabinet",
+      "native": "file_cabinet",
+      "previous": "withheld_after_scene_inspection",
+      "review": "carry",
+      "status": "B",
+      "reason": "The bottom-left edge of the office view shows a sliver of dark storage under the desk. The full unit cannot be identified.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "ee99e897ee1966f08e3ed9998e422676f52da4aa31ac84d0dd1e6ec49027ff45",
+      "mask_sha256": "0a3e9587f9e00ceec9b04cbf3b8db6089864d79115fcc5accc67ace99ed23b40"
+    },
+    {
+      "number": 96,
+      "photo": "coco2017:000000479935",
+      "id": "LVIS:408238",
+      "category": "cabinet",
+      "native": "file_cabinet",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "C",
+      "reason": "Only upper drawers of narrow filing unit visible over chair.",
+      "flags": [
+        "part"
+      ],
+      "alias_of": null,
+      "native_sha256": "759bd789c81815b7e8831732da07cb9150823007b607d711656e6d87d0be714b",
+      "mask_sha256": "48004e1cfb42b9ffd3229db54ab8323702e2612229c6118389ef36622a9968cd"
+    },
+    {
+      "number": 97,
+      "photo": "coco2017:000000489700",
+      "id": "LVIS:1202542",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "additional_native_candidate",
+      "review": "carry",
+      "status": "existing",
+      "reason": "The low central coffee table is visible between the sofas. The image crops the near end. Retain only the published visible extent.",
+      "flags": [
+        "carry"
+      ],
+      "alias_of": null,
+      "native_sha256": "4ff88d8b14f8c8655d8efab7f70732bde4e9719ba78bb76e2282482b64333e91",
+      "mask_sha256": "785218ea780d59293c95f4f92b063db8c75854468fed02027706aa33ec1b6c09"
+    },
+    {
+      "number": 98,
+      "photo": "coco2017:000000489700",
+      "id": "LVIS:1202543",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "A",
+      "reason": "Round wooden side table beside couch has a distinct scalloped rim and support, partially hidden by arm.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "41069cf0114ac814b7e5d8fd389afea3e0a5564ff66d28f03809805eeae66be6",
+      "mask_sha256": "3fb8a24c1e0ef2ac2d430d251d0f7c80c29a81089028fccf05b205298bb804b0"
+    },
+    {
+      "number": 99,
+      "photo": "coco2017:000000504586",
+      "id": "COCO:1619800",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Partial vertical frame and slats coincide with chair, tabletop extent unclear.",
+      "flags": [
+        "truncated"
+      ],
+      "alias_of": null,
+      "native_sha256": "bc71493ebb1baa5746d42303116a395011ca1a0d4b9b20c81567ee915aa92b93",
+      "mask_sha256": "294fc7fcc0f951f722308c9de931b76740df13ade3f578fdf6290e45b0e1db19"
+    },
+    {
+      "number": 100,
+      "photo": "coco2017:000000543090",
+      "id": "COCO:121755",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Foreground cafe surface repeats 103.",
+      "flags": [
+        "alias103"
+      ],
+      "alias_of": "LVIS:596783",
+      "native_sha256": "c484a259785142c2107e5ff0a4811c818b335fff4f6133ca72255018f161225a",
+      "mask_sha256": "b47965ea9e01a042baba7e6df318443817fc364a65b742a4f5daa378532f8e2c"
+    },
+    {
+      "number": 101,
+      "photo": "coco2017:000000543090",
+      "id": "COCO:1960698",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Round cafe table top omits pedestal captured by 105.",
+      "flags": [
+        "alias105"
+      ],
+      "alias_of": "LVIS:596785",
+      "native_sha256": "6e4d69a5d779a7977a44621cbe9ba82c93ecd1f2ff107d486a910eb45667158b",
+      "mask_sha256": "8225608041eefa9124e5f8da1a51663e7b47e572165b61ea61927e7b21ab9281"
+    },
+    {
+      "number": 102,
+      "photo": "coco2017:000000543090",
+      "id": "COCO:1961027",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Same rear cafe surface as 104.",
+      "flags": [
+        "alias104"
+      ],
+      "alias_of": "LVIS:596784",
+      "native_sha256": "738d15b9ec170c473f0cff11bbe1833a0c963c12d47fa043ebd578b5fe76d1d3",
+      "mask_sha256": "4b441ec47f80717a282ae770f4e25f143253db8e90b3ce76b30e890f57f1e43f"
+    },
+    {
+      "number": 103,
+      "photo": "coco2017:000000543090",
+      "id": "LVIS:596783",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "C",
+      "reason": "Foreground cafe top runs below frame with support entirely missing.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "67ea0301bfcbe89a3b5192dbaa2a78dbcdcb9afa0168b25b9dac336fa3ef28a3",
+      "mask_sha256": "99779983904cc26141ad264b0f6e810c942e3b88a93047ed34aefa6a414b3613"
+    },
+    {
+      "number": 104,
+      "photo": "coco2017:000000543090",
+      "id": "LVIS:596784",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "C",
+      "reason": "Blurred rear strip above couch without legs in mask.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "86b1394a3cc779bdbb9f891c56415457929ae4c5f0934ee5c3ca8baec346459c",
+      "mask_sha256": "d9c445a94c77f4e241de911e40b9328ad14d7e8e94c53e88e486db367e177524"
+    },
+    {
+      "number": 105,
+      "photo": "coco2017:000000543090",
+      "id": "LVIS:596785",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "A",
+      "reason": "Round cafe table with visible central pedestal between patterned chairs, lower extent partly occluded.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "22d0fa6346eb787e075fbbec912e0ef5a04ad357e33a8b6043149d8223b0a719",
+      "mask_sha256": "5d988ce886fbc0fbd68d5b2b8e7c521cf0358528ed01eb823decc4de6521b339"
+    },
+    {
+      "number": 106,
+      "photo": "coco2017:000000543090",
+      "id": "LVIS:596786",
+      "category": "table",
+      "native": "coffee_table",
+      "previous": "possible_alias_or_protected",
+      "review": "E22",
+      "status": "B",
+      "reason": "Very small rear cafe patch behind sofa cannot be separated confidently from seating.",
+      "flags": [
+        "tiny"
+      ],
+      "alias_of": null,
+      "native_sha256": "1aaeb9268352bc0c59bdc4f5a01afbd0248c298ef8ebba5c8fcad16e31218310",
+      "mask_sha256": "636e41caf0460f48bf08d48b765eaf932759dfe0f465cc38048c240bd9bc4f15"
+    },
+    {
+      "number": 107,
+      "photo": "coco2017:000000543194",
+      "id": "COCO:1617903",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "A",
+      "reason": "Freestanding low spool used as a table has distinct round top, central support and circular base.",
+      "flags": [
+        "clear"
+      ],
+      "alias_of": null,
+      "native_sha256": "d0f0c59a1d18a8590945bb9edaf48d49fa80b176aa7908a4fee005045ebebc90",
+      "mask_sha256": "45c63bf16671668de24b4fc48fed44a174370519e2560ebc55e45a40206cec11"
+    },
+    {
+      "number": 108,
+      "photo": "coco2017:000000575837",
+      "id": "COCO:1623189",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Small round laptop surface has a thin post but its support and attachment are unclear.",
+      "flags": [
+        "purpose"
+      ],
+      "alias_of": null,
+      "native_sha256": "4e6cb2eaa1e26752fbff9f0e93213772ec8611ef3d00a3a81c4eaef0caf3dffd",
+      "mask_sha256": "8a75e7cea30ba4695f8eeec9838261bc723f22dc3610b69a8b54e175f9e5da23"
+    },
+    {
+      "number": 109,
+      "photo": "coco2017:000000580827",
+      "id": "COCO:2132318",
+      "category": "table",
+      "native": "dining table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "A",
+      "reason": "Small separate kitchen table through doorway has distinct top and straight legs behind chair.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "bc59f177e29650d15c25976bfedfeae43aa15108b591495b0e49212569718f3d",
+      "mask_sha256": "b891cd373c33dac846ab660e268be5f4e14de1cbfb472b91374c56e5bba747a5"
+    },
+    {
+      "number": 110,
+      "photo": "d794d9f52414c141",
+      "id": "OpenImages:8781846642b5e9ca6b21",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "C",
+      "reason": "Bed hides lower structure below lamp surface.",
+      "flags": [
+        "fragment"
+      ],
+      "alias_of": null,
+      "native_sha256": "8781846642b5e9ca6b2100c210a9f9da971b146ae58720ae796711ce7406b0a5",
+      "mask_sha256": null
+    },
+    {
+      "number": 111,
+      "photo": "dcbba2e21302e0ad",
+      "id": "OpenImages:b3d04624b281bb86d4f3",
+      "category": "table",
+      "native": "Kitchen & dining room table",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Chairs dominate lower outline and restaurant pedestal disappears below frame.",
+      "flags": [
+        "truncated"
+      ],
+      "alias_of": null,
+      "native_sha256": "b3d04624b281bb86d4f35047c5d0cf08455a523a0d1656af030230b04cc58d46",
+      "mask_sha256": null
+    },
+    {
+      "number": 112,
+      "photo": "e671284913c2cb97",
+      "id": "OpenImages:fc50910916530b5c7c79",
+      "category": "cabinet",
+      "native": "Chest of drawers",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Left base storage partly hidden behind dining table spans several drawers.",
+      "flags": [
+        "bank"
+      ],
+      "alias_of": null,
+      "native_sha256": "fc50910916530b5c7c79f115a9269b44e65e2d66753c179d0ca7f0221890bb6a",
+      "mask_sha256": null
+    },
+    {
+      "number": 113,
+      "photo": "e671284913c2cb97",
+      "id": "OpenImages:3f728427f6e8d4cb027f",
+      "category": "cabinet",
+      "native": "Chest of drawers",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Right base doors and drawers extend behind stove and unit split is unclear.",
+      "flags": [
+        "bank"
+      ],
+      "alias_of": null,
+      "native_sha256": "3f728427f6e8d4cb027f74b80de085071db595d6d1391395f9458175c05834be",
+      "mask_sha256": null
+    },
+    {
+      "number": 114,
+      "photo": "e671284913c2cb97",
+      "id": "OpenImages:9e325b9e3b3455c1bde4",
+      "category": "table",
+      "native": "Table",
+      "previous": "historically_masked",
+      "review": "E22",
+      "status": "B",
+      "reason": "Cloth-covered surface between kitchen chairs has no visible support in target.",
+      "flags": [
+        "occluded"
+      ],
+      "alias_of": null,
+      "native_sha256": "9e325b9e3b3455c1bde42b32ee1c777458a7d67a86ad1035c21a87b781e5baf2",
+      "mask_sha256": null
+    },
+    {
+      "number": 115,
+      "photo": "e671284913c2cb97",
+      "id": "OpenImages:d0aa2a80d96aa5642696",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Same left lower storage bank.",
+      "flags": [
+        "alias112"
+      ],
+      "alias_of": "OpenImages:fc50910916530b5c7c79",
+      "native_sha256": "d0aa2a80d96aa56426962e19e198a6334d4e9e1e7e170e69eb2069dfa7ecca9f",
+      "mask_sha256": null
+    },
+    {
+      "number": 116,
+      "photo": "e671284913c2cb97",
+      "id": "OpenImages:924c6d754bdf791778c3",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Three overhead doors share one frame. Cannot establish one cabinet versus adjoining units.",
+      "flags": [
+        "bank"
+      ],
+      "alias_of": null,
+      "native_sha256": "924c6d754bdf791778c3e805e41590e4dab7d751f03100eeb933f63f5ab47377",
+      "mask_sha256": null
+    },
+    {
+      "number": 117,
+      "photo": "e671284913c2cb97",
+      "id": "OpenImages:5a9cfb8cf274bf695b46",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Same stove-side storage bank.",
+      "flags": [
+        "alias113"
+      ],
+      "alias_of": "OpenImages:3f728427f6e8d4cb027f",
+      "native_sha256": "5a9cfb8cf274bf695b46bc847741c96c47289ddfeae8635f1f11fb5afe5264b1",
+      "mask_sha256": null
+    },
+    {
+      "number": 118,
+      "photo": "e671284913c2cb97",
+      "id": "OpenImages:75a8193f4b1ab6627fca",
+      "category": "cabinet",
+      "native": "Cabinetry",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "B",
+      "reason": "Right upper run has multiple panels and reaches image edge with ambiguous unit limits.",
+      "flags": [
+        "bank"
+      ],
+      "alias_of": null,
+      "native_sha256": "75a8193f4b1ab6627fca8a69c5dd4ca1560f7f1ebb9e3001557dce5e73544b9a",
+      "mask_sha256": null
+    },
+    {
+      "number": 119,
+      "photo": "e671284913c2cb97",
+      "id": "OpenImages:dbab45fcb655c9f660d8",
+      "category": "cabinet",
+      "native": "Cupboard",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Cupboard repeats hidden left base bank.",
+      "flags": [
+        "alias112"
+      ],
+      "alias_of": "OpenImages:fc50910916530b5c7c79",
+      "native_sha256": "dbab45fcb655c9f660d8846584fadf1dcda15e79fa2112e0cc34c80c48c0dc45",
+      "mask_sha256": null
+    },
+    {
+      "number": 120,
+      "photo": "e671284913c2cb97",
+      "id": "OpenImages:697e5aa1b8334b70566a",
+      "category": "cabinet",
+      "native": "Cupboard",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Cupboard repeats upper left bank.",
+      "flags": [
+        "alias116"
+      ],
+      "alias_of": "OpenImages:924c6d754bdf791778c3",
+      "native_sha256": "697e5aa1b8334b70566ac6288c5c9fae077a124582f1942036e2c8b2a5fdcc93",
+      "mask_sha256": null
+    },
+    {
+      "number": 121,
+      "photo": "e671284913c2cb97",
+      "id": "OpenImages:805b15a381cf1a4dd455",
+      "category": "cabinet",
+      "native": "Cupboard",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Cupboard repeats upper right bank.",
+      "flags": [
+        "alias118"
+      ],
+      "alias_of": "OpenImages:75a8193f4b1ab6627fca",
+      "native_sha256": "805b15a381cf1a4dd455f60a67b2e86e3084fe957b8af9dc03f0bd895acaec56",
+      "mask_sha256": null
+    },
+    {
+      "number": 122,
+      "photo": "e671284913c2cb97",
+      "id": "OpenImages:6713ea14439f0f8d8b71",
+      "category": "cabinet",
+      "native": "Cupboard",
+      "previous": "native_context_only",
+      "review": "E22",
+      "status": "C",
+      "reason": "Cupboard repeats stove-side lower bank.",
+      "flags": [
+        "alias113"
+      ],
+      "alias_of": "OpenImages:3f728427f6e8d4cb027f",
+      "native_sha256": "6713ea14439f0f8d8b714ffcbc6d9e44ea66993c0e33320fd1ea46fb87841002",
+      "mask_sha256": null
+    }
+  ],
+  "duplicate_registry_size": 324,
+  "source_checks": {
+    "COCO": 868,
+    "LVIS": 1168,
+    "OpenImages": 236
+  },
+  "replay": {
+    "original": {
+      "total": {
+        "targets": 209,
+        "photos": 67,
+        "iou50": 171,
+        "iou75": 135,
+        "assigned50": 207,
+        "mechanism": {
+          "hit": 171,
+          "low_target_score": 27,
+          "postprocess_or_assignment": 2,
+          "lost_class_vote": 7,
+          "geometry": 2
+        }
+      },
+      "categories": {
+        "sofa": {
+          "targets": 40,
+          "photos": 34,
+          "iou50": 35,
+          "iou75": 30,
+          "assigned50": 40,
+          "mechanism": {
+            "hit": 35,
+            "low_target_score": 5
+          }
+        },
+        "chair": {
+          "targets": 114,
+          "photos": 42,
+          "iou50": 86,
+          "iou75": 66,
+          "assigned50": 112,
+          "mechanism": {
+            "hit": 86,
+            "low_target_score": 21,
+            "lost_class_vote": 5,
+            "geometry": 2
+          }
+        },
+        "table": {
+          "targets": 17,
+          "photos": 15,
+          "iou50": 14,
+          "iou75": 11,
+          "assigned50": 17,
+          "mechanism": {
+            "hit": 14,
+            "lost_class_vote": 2,
+            "low_target_score": 1
+          }
+        },
+        "bed": {
+          "targets": 28,
+          "photos": 25,
+          "iou50": 26,
+          "iou75": 19,
+          "assigned50": 28,
+          "mechanism": {
+            "hit": 26,
+            "postprocess_or_assignment": 2
+          }
+        },
+        "desk": {
+          "targets": 6,
+          "photos": 6,
+          "iou50": 6,
+          "iou75": 5,
+          "assigned50": 6,
+          "mechanism": {
+            "hit": 6
+          }
+        },
+        "cabinet": {
+          "targets": 1,
+          "photos": 1,
+          "iou50": 1,
+          "iou75": 1,
+          "assigned50": 1,
+          "mechanism": {
+            "hit": 1
+          }
+        },
+        "lamp": {
+          "targets": 3,
+          "photos": 2,
+          "iou50": 3,
+          "iou75": 3,
+          "assigned50": 3,
+          "mechanism": {
+            "hit": 3
+          }
+        }
+      },
+      "added": {
+        "targets": 17,
+        "photos": 16,
+        "iou50": 14,
+        "iou75": 11,
+        "assigned50": 17,
+        "mechanism": {
+          "hit": 14,
+          "lost_class_vote": 2,
+          "low_target_score": 1
+        }
+      },
+      "conflicts": {
+        "0.15": {
+          "direct_loss50": 2,
+          "direct_loss75": 8,
+          "same_object": [
+            "OpenImages:f080fce1eae3ab1c6c91",
+            "OpenImages:116e38ff5a95e74fa046",
+            "LVIS:247156",
+            "COCO:290042",
+            "COCO:1957286",
+            "COCO:381583"
+          ],
+          "photos": 6,
+          "low_score75": 21,
+          "groups": 6
+        },
+        "0.10": {
+          "direct_loss50": 2,
+          "direct_loss75": 15,
+          "same_object": [
+            "OpenImages:f080fce1eae3ab1c6c91",
+            "OpenImages:5afcaaebb6858a4d360b",
+            "OpenImages:116e38ff5a95e74fa046",
+            "LVIS:247156",
+            "LVIS:112396",
+            "COCO:114433",
+            "COCO:317565",
+            "COCO:1934921",
+            "COCO:290042",
+            "COCO:1941618",
+            "COCO:1957286",
+            "COCO:381583",
+            "LVIS:156540"
+          ],
+          "photos": 11,
+          "low_score75": 14,
+          "groups": 10
+        },
+        "0.05": {
+          "direct_loss50": 1,
+          "direct_loss75": 15,
+          "same_object": [
+            "OpenImages:f080fce1eae3ab1c6c91",
+            "OpenImages:5afcaaebb6858a4d360b",
+            "OpenImages:116e38ff5a95e74fa046",
+            "COCO:108833",
+            "LVIS:247156",
+            "LVIS:112396",
+            "COCO:114433",
+            "COCO:317565",
+            "COCO:1934921",
+            "COCO:290042",
+            "COCO:1941618",
+            "COCO:1957286",
+            "COCO:381583",
+            "LVIS:156540"
+          ],
+          "photos": 12,
+          "low_score75": 16,
+          "groups": 11
+        }
+      }
+    },
+    "E5": {
+      "total": {
+        "targets": 200,
+        "photos": 59,
+        "iou50": 188,
+        "iou75": 148,
+        "assigned50": 197,
+        "mechanism": {
+          "hit": 188,
+          "lost_class_vote": 7,
+          "geometry": 3,
+          "postprocess_or_assignment": 2
+        }
+      },
+      "categories": {
+        "sofa": {
+          "targets": 40,
+          "photos": 34,
+          "iou50": 36,
+          "iou75": 29,
+          "assigned50": 40,
+          "mechanism": {
+            "hit": 36,
+            "lost_class_vote": 3,
+            "postprocess_or_assignment": 1
+          }
+        },
+        "chair": {
+          "targets": 114,
+          "photos": 42,
+          "iou50": 111,
+          "iou75": 86,
+          "assigned50": 111,
+          "mechanism": {
+            "hit": 111,
+            "geometry": 3
+          }
+        },
+        "table": {
+          "targets": 17,
+          "photos": 15,
+          "iou50": 13,
+          "iou75": 11,
+          "assigned50": 17,
+          "mechanism": {
+            "hit": 13,
+            "lost_class_vote": 4
+          }
+        },
+        "bed": {
+          "targets": 28,
+          "photos": 25,
+          "iou50": 27,
+          "iou75": 21,
+          "assigned50": 28,
+          "mechanism": {
+            "hit": 27,
+            "postprocess_or_assignment": 1
+          }
+        },
+        "desk": {
+          "targets": 0,
+          "photos": 0,
+          "iou50": 0,
+          "iou75": 0,
+          "assigned50": 0,
+          "mechanism": {}
+        },
+        "cabinet": {
+          "targets": 1,
+          "photos": 1,
+          "iou50": 1,
+          "iou75": 1,
+          "assigned50": 1,
+          "mechanism": {
+            "hit": 1
+          }
+        },
+        "lamp": {
+          "targets": 0,
+          "photos": 0,
+          "iou50": 0,
+          "iou75": 0,
+          "assigned50": 0,
+          "mechanism": {}
+        }
+      },
+      "added": {
+        "targets": 17,
+        "photos": 16,
+        "iou50": 13,
+        "iou75": 11,
+        "assigned50": 17,
+        "mechanism": {
+          "hit": 13,
+          "lost_class_vote": 4
+        }
+      },
+      "conflicts": {
+        "0.15": {
+          "direct_loss50": 2,
+          "direct_loss75": 22,
+          "same_object": [
+            "OpenImages:f080fce1eae3ab1c6c91",
+            "OpenImages:16f3ddc04b3c2508f09e",
+            "OpenImages:116e38ff5a95e74fa046",
+            "COCO:108833",
+            "COCO:1933550",
+            "COCO:110534",
+            "COCO:1604369",
+            "COCO:1599116",
+            "COCO:1604952",
+            "LVIS:247156",
+            "LVIS:112396",
+            "COCO:114433",
+            "COCO:317565",
+            "COCO:1934921",
+            "COCO:290042",
+            "COCO:1941618",
+            "COCO:1942808",
+            "COCO:1957286",
+            "COCO:106071",
+            "COCO:1604365",
+            "COCO:2223075"
+          ],
+          "photos": 15,
+          "low_score75": 5,
+          "groups": 14
+        },
+        "0.10": {
+          "direct_loss50": 2,
+          "direct_loss75": 22,
+          "same_object": [
+            "OpenImages:f080fce1eae3ab1c6c91",
+            "OpenImages:16f3ddc04b3c2508f09e",
+            "OpenImages:116e38ff5a95e74fa046",
+            "COCO:108833",
+            "COCO:1933550",
+            "COCO:110534",
+            "COCO:1604369",
+            "COCO:1599116",
+            "COCO:1604952",
+            "LVIS:247156",
+            "COCO:114433",
+            "COCO:317565",
+            "COCO:318802",
+            "COCO:1934921",
+            "COCO:290042",
+            "COCO:1941618",
+            "COCO:1942808",
+            "COCO:1957286",
+            "COCO:106071",
+            "COCO:1604365",
+            "COCO:2223075"
+          ],
+          "photos": 14,
+          "low_score75": 4,
+          "groups": 13
+        },
+        "0.05": {
+          "direct_loss50": 2,
+          "direct_loss75": 24,
+          "same_object": [
+            "OpenImages:f080fce1eae3ab1c6c91",
+            "OpenImages:16f3ddc04b3c2508f09e",
+            "OpenImages:116e38ff5a95e74fa046",
+            "COCO:108833",
+            "COCO:1933550",
+            "COCO:2122769",
+            "COCO:110534",
+            "COCO:1604369",
+            "COCO:1599116",
+            "COCO:1591988",
+            "COCO:1604952",
+            "LVIS:247156",
+            "COCO:114433",
+            "COCO:317565",
+            "COCO:318802",
+            "COCO:1934921",
+            "COCO:290042",
+            "COCO:1941618",
+            "COCO:1942808",
+            "COCO:1957286",
+            "COCO:106071",
+            "COCO:1604365",
+            "COCO:2223075"
+          ],
+          "photos": 15,
+          "low_score75": 2,
+          "groups": 14
+        }
+      }
+    }
+  },
+  "private_sha256": {
+    "native-import.json": "4aa261d7cc018efd20cb79eecf98a334c462f09e2f00532b84945cedd170d9aa",
+    "coverage.json": "2c2d876d863032dd0830d4d8f76a54745187f33228bade175698a23164b6df0c",
+    "decisions.json": "fd1d9b7c1baae884b6eef8f074c7796ce96815c57d7c5d42c7aa3593441d0fbe"
+  }
+}

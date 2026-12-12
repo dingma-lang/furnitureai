@@ -1,0 +1,110 @@
+1	B	set	Glass table is real but the box follows the dining set including chair backs and left chair.
+2	A	occluded,truncated	Restaurant table has a distinct square top and pedestal visible through chairs. Foot reaches frame edge.
+3	B	truncated	Right edge cuts through second restaurant table and its base.
+4	C	fragment	Pillow leaves only a narrow bedside edge.
+5	C	fragment	Sewing supplies cover a top without identifiable support.
+6	C	fragment	Dark surface under lamp lacks a visible support.
+7	C	part	Under-bed drawers belong to the bed frame.
+8	A	clear	White bedside table has its own drawer, basket space and long legs.
+9	B	occluded	Chair hides the distant table support and lower extent.
+10	B	bank	Multiple connected drawer and base units beneath a continuous counter.
+11	C	part	Drawer pair under oven lacks a separate enclosure.
+12	C	fragment	One leg and corner do not establish the unit.
+13	C	alias10	Same base bank as 10 with no reliable unit split.
+14	B	bank	Glare near sink obscures separations between high cupboards.
+15	C	bank	Oven and refrigerator wall includes appliances and several cabinets.
+16	C	bank	Kitchen-wide span crosses a passage and appliances.
+17	C	alias21	Closet outline repeats the freestanding wardrobe.
+18	C	alias21	Filing subtype conflicts with visible wardrobe doors and repeats its box.
+19	C	alias21	Cabinetry label repeats the wardrobe extent.
+20	C	alias21	Cupboard covers the same pair of doors and enclosure.
+21	A	clear	Single freestanding enclosed wardrobe with crown, both sides, two doors and base fully visible.
+22	B	purpose	Mirror-side hotel surface behind chair could be vanity or writing desk.
+23	C	alias22	Same ambiguous vanity surface.
+24	C	group	Native group flag on upper array prevents identifying one enclosure.
+25	C	group	Native group flag on storage behind stools.
+26	B	occluded	Bedside top and drawer visible but lower boundary lost in shadow beside chair.
+27	C	alias26	Duplicate of the dark bedside unit.
+28	C	fragment	Lamp table top behind chairs lacks identifiable support.
+29	B	bank	Over-microwave door pair has unclear separation from adjacent upper panels.
+30	C	part	Single upper panel next to appliance without enclosing unit.
+31	C	fragment	Small sliver below kitchenette worktop.
+32	C	part	Narrow overhead front without independent surround.
+33	B	occluded	Tall stool hides extent of base storage under counter.
+34	C	alias36	Drawer label repeats the open shelf bedside table on the right.
+35	B	occluded	Left bedside support obscured by bed and pillow.
+36	A	occluded	Right bedside table has a top, drawer, open lower shelf and visible leg frame.
+37	C	alias35	Left bedside surface repeats the hidden unit.
+38	C	alias36	Generic label repeats right bedside table.
+39	C	fragment	Top in front of red chair has no visible support.
+40	C	alias39	Same unsupported top.
+41	C	integrated	Lamp shelf at headboard has no independent table structure visible.
+42	C	fragment	Only cloth arc and fruit bowl at near edge.
+43	A	clear	Low square table has distinct front rail and legs between wooden chairs.
+45	C	fragment	Rear circular top mask omits the support below.
+46	A	occluded,truncated	Dining table surrounded by chairs has separate legs and apron despite laptop use. Foreleg reaches border.
+47	B	truncated	Tablecloth and near leg at left edge leave the full unit uncertain.
+49	B	bank	Adjoins restaurant surface 48 with no separable support visible.
+52	C	fragment	Thin discontinuous patches among laptop and dishes.
+55	C	alias53	Same clipped under-desk drawer block as 146564.
+56	B	occluded	White office block behind screens shows a side but no verifiable enclosed extent.
+57	C	alias54	Same obscured rear block as 146565.
+58	C	fragment	Balcony mask covers only a thin horizontal top.
+59	B	purpose	Hotel wall surface above chair could be desk or ledge. No distinct support.
+60	A	occluded	Slatted low coffee table with visible metal supports around foreground sofa.
+61	A	clear	Round balcony table and curved metal pedestal visible between chairs.
+62	B	occluded	Dining top behind chairs lacks clear support within the mask.
+63	A	clear	Woven coffee table has a full leg frame and lower shelf beside couch.
+64	C	fragment	Tiny balcony strip omits support.
+65	A	occluded	Glass coffee table has distinct transparent top and vertical supports behind near bedding.
+66	B	truncated	Dining surface runs outside left and lower frame with uncertain extent.
+67	A	clear	Low rectangular table with visible legs in front of red seating.
+68	B	integrated	Narrow work surface near kitchenette may connect to fittings. Support outside mask.
+69	C	fragment	Thin strip behind meeting participants.
+70	B	occluded	Distant blurred cloth and thin post between people cannot establish object limits.
+71	C	fragment	Isolated foreground patches among laptop and place settings.
+72	C	fragment	Left-edge cloth or papers only.
+73	B	occluded	Diner and food block the table extent and base.
+74	B	occluded	Booth surface partly blocked and difficult to separate from adjacent surface.
+75	C	fragment	Upper surface near 74 lacks distinct separable structure.
+76	C	fragment	Tiny sliver near diner face.
+81	B	truncated	Near edge cuts off table with drinks and leaves continuity with 82 unclear.
+82	B	occluded	Intervening chair obscures whether dark surface continues from 81.
+83	B	tiny	Small balcony target partly behind door frame and chairs with unclear support extent.
+84	C	fragment	Hotel surface sliver lacks table support and may belong to desk.
+85	C	alias87	Same white block as coffee table 87.
+86	C	fragment	Distant horizontal surface behind couch without support.
+87	B	truncated	Near frame cuts off white block base. Cannot verify table versus ottoman from top.
+88	C	fragment	Tiny dark background patch contains no identifiable table structure.
+89	C	alias91	Same wooden coffee table as 91 with a less specific subtype.
+90	A	occluded	Pink play table against wall has its own top and thin legs, partly crossed by folding chair.
+91	A	occluded,truncated	Low wooden coffee table has apron, shelf and legs beside children. Shoe obscures side and near leg meets edge.
+92	C	alias93	Same large restaurant surface shared by diners.
+93	B	truncated	Dining surface extends out of frame beneath arms and glassware. No clear support.
+94	B	occluded	Chair and desktop hide cabinet base and front boundary beside adjacent storage.
+96	C	part	Only upper drawers of narrow filing unit visible over chair.
+98	A	occluded	Round wooden side table beside couch has a distinct scalloped rim and support, partially hidden by arm.
+99	B	truncated	Partial vertical frame and slats coincide with chair, tabletop extent unclear.
+100	C	alias103	Foreground cafe surface repeats 103.
+101	C	alias105	Round cafe table top omits pedestal captured by 105.
+102	C	alias104	Same rear cafe surface as 104.
+103	C	fragment	Foreground cafe top runs below frame with support entirely missing.
+104	C	fragment	Blurred rear strip above couch without legs in mask.
+105	A	occluded	Round cafe table with visible central pedestal between patterned chairs, lower extent partly occluded.
+106	B	tiny	Very small rear cafe patch behind sofa cannot be separated confidently from seating.
+107	A	clear	Freestanding low spool used as a table has distinct round top, central support and circular base.
+108	B	purpose	Small round laptop surface has a thin post but its support and attachment are unclear.
+109	A	occluded	Small separate kitchen table through doorway has distinct top and straight legs behind chair.
+110	C	fragment	Bed hides lower structure below lamp surface.
+111	B	truncated	Chairs dominate lower outline and restaurant pedestal disappears below frame.
+112	B	bank	Left base storage partly hidden behind dining table spans several drawers.
+113	B	bank	Right base doors and drawers extend behind stove and unit split is unclear.
+114	B	occluded	Cloth-covered surface between kitchen chairs has no visible support in target.
+115	C	alias112	Same left lower storage bank.
+116	B	bank	Three overhead doors share one frame. Cannot establish one cabinet versus adjoining units.
+117	C	alias113	Same stove-side storage bank.
+118	B	bank	Right upper run has multiple panels and reaches image edge with ambiguous unit limits.
+119	C	alias112	Cupboard repeats hidden left base bank.
+120	C	alias116	Cupboard repeats upper left bank.
+121	C	alias118	Cupboard repeats upper right bank.
+122	C	alias113	Cupboard repeats stove-side lower bank.
