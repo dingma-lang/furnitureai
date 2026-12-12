@@ -1,0 +1,23 @@
+{
+  "phase":"phase12g-v1",
+  "parent":"9f48289d00b68fde816f48105f0cbdb87e839814",
+  "pilot_sha256":"e754ef6aeabf5972282df209d4dea4a614306a88c3fe662cd0702359eb7f1d8e",
+  "score":0.15,
+  "nms":0.50,
+  "floor":0.001,
+  "cap":300,
+  "bound":1.0,
+  "focus":["chair","sofa","desk"],
+  "evidence":"Before implementing a policy require at least three distinct optimization groups that could increase 11B one-to-one matches at IoU 0.50 by allowing a second class on full-frame Chair, Sofa or Desk winners. For this necessary upper bound allow any alternative with its own score >=0.15, even without margin, boundary, duplicate or count constraints. Include existing retained predictions, with one capacity per raw query.",
+  "min_groups":3,
+  "conditional_policy":{
+    "views":"full only",
+    "candidate":"runner-up among the seven classes, on a Chair, Sofa or Desk winner",
+    "max_logit_gap":0.25,
+    "guard":"exclude clipped edges within 0.5% of the photo, same-class overlap >=0.35 or containment >=0.70, competing-class overlap >=0.55",
+    "max_additions":2,
+    "order":"runner-up confidence descending then query index ascending"
+  },
+  "conditional_gate":{"min_groups":3,"max_lost":0,"max_new_scoped_negative":0,"max_new_known_duplicates":0,"max_output_growth":0.05},
+  "max_private_bytes":268435456
+}

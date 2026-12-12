@@ -1,0 +1,489 @@
+{
+  "before": {
+    "baseline": "75e3d0da2f56264d2fb9f25fd386483ea2946f3faa91d75d2e943d93f4b1fe79",
+    "pilot": "e754ef6aeabf5972282df209d4dea4a614306a88c3fe662cd0702359eb7f1d8e",
+    "model": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+    "adapter": "aed0112cf7fbacc61dbf45c629a6985e114ed1d1bfb18626ca22f2dcc2aa6897",
+    "complete": "93f251d6e489a5ef317e3130f2a49a280fea05b627b70b34a7a1ca1b4637ebca",
+    "split": "3bcb0853063aa342e997b67d9e4608a5d399a2f83bdb2ae177e0be3f214763b5",
+    "prior": "88540b9f41b5991d81a9601d3500d0c815c5c499903fc0c8eac64dce2ad680ca"
+  },
+  "code": {
+    "plan.json": "20688d5fda25b2d6845d1c61e0b6595ce6ec6a0b53867a577a287461043c084f",
+    "cache_g.py": "03d4a86ac3ef4a19ab2bde0e71c0671e1243ccf137ad59ccaa10494ba8b1b8bb",
+    "audit_g.py": "f3523c6ad25e508289e6e72552323fe136b25c3f349d3768535304cf8c28bff5",
+    "match_g.py": "b3dcb152f0eb0f7c78c36b37dda26a8ff18466cd7ab1d1d70cb04bb055dc08c0",
+    "ceilings_g.py": "904e3a58ae0d663d4a51601ab956fc13aadd4429b1c68264a1b8bcf954af0b4a"
+  },
+  "baseline": {
+    "tp": 45,
+    "fp": 25,
+    "fn": 16,
+    "precision": 0.6428571428571429,
+    "recall": 0.7377049180327869,
+    "ap50": 0.7931012032030762,
+    "ap75": 0.6066952977844067
+  },
+  "targets": {
+    "chair": 88,
+    "bed": 24,
+    "table": 8,
+    "sofa": 30,
+    "cabinet": 1,
+    "desk": 5,
+    "lamp": 2
+  },
+  "classes": [
+    "sofa",
+    "chair",
+    "table",
+    "bed",
+    "desk",
+    "cabinet",
+    "lamp"
+  ],
+  "cohorts": {
+    "50": {
+      "original": {
+        "targets": 158,
+        "unscored": 498,
+        "pilot_targets": 99,
+        "causes": {
+          "confidence": 18,
+          "nms": 1,
+          "competition": 5,
+          "geometry": 2
+        },
+        "full": {
+          "winner": 133,
+          "fixed_winner": 133,
+          "winner_no_cut": 154,
+          "B": 138,
+          "fixed_B": 138,
+          "C": 156,
+          "fixed_C": 156,
+          "bounded": 145,
+          "fixed_bounded": 145,
+          "interior_B": 138,
+          "interior_D": 156,
+          "A": 132,
+          "focus": 137,
+          "fixed_focus": 137,
+          "any_second": 137,
+          "fixed_any_second": 137,
+          "D": 156,
+          "observed": 132
+        },
+        "crop": {
+          "winner": 68,
+          "winner_no_cut": 83,
+          "B": 72,
+          "C": 85,
+          "bounded": 75,
+          "interior_B": 46,
+          "interior_D": 74,
+          "D": 85
+        },
+        "union": {
+          "winner": 136,
+          "fixed_winner": 136,
+          "winner_no_cut": 155,
+          "B": 142,
+          "fixed_B": 142,
+          "C": 156,
+          "fixed_C": 156,
+          "bounded": 148,
+          "fixed_bounded": 148,
+          "interior_B": 140,
+          "interior_D": 156,
+          "D": 156
+        },
+        "pilot_full": {
+          "winner": 82,
+          "fixed_winner": 82,
+          "winner_no_cut": 96,
+          "B": 86,
+          "fixed_B": 86,
+          "C": 97,
+          "fixed_C": 97,
+          "bounded": 91,
+          "fixed_bounded": 91,
+          "interior_B": 86,
+          "interior_D": 97,
+          "A": 82,
+          "focus": 86,
+          "fixed_focus": 86,
+          "any_second": 86,
+          "fixed_any_second": 86,
+          "D": 97,
+          "observed": 82
+        },
+        "pilot_union": {
+          "winner": 85,
+          "fixed_winner": 85,
+          "winner_no_cut": 97,
+          "B": 90,
+          "fixed_B": 90,
+          "C": 97,
+          "fixed_C": 97,
+          "bounded": 94,
+          "fixed_bounded": 94,
+          "interior_B": 88,
+          "interior_D": 97,
+          "D": 97
+        },
+        "hits": {
+          "chair": 70,
+          "bed": 23,
+          "table": 6,
+          "sofa": 25,
+          "cabinet": 1,
+          "desk": 5,
+          "lamp": 2
+        }
+      },
+      "11B": {
+        "targets": 158,
+        "unscored": 530,
+        "pilot_targets": 99,
+        "kept12F": 85,
+        "lost12F": 0,
+        "causes": {
+          "confidence": 14,
+          "nms": 2,
+          "competition": 4,
+          "geometry": 2
+        },
+        "full": {
+          "winner": 138,
+          "fixed_winner": 138,
+          "winner_no_cut": 155,
+          "B": 142,
+          "fixed_B": 142,
+          "C": 156,
+          "fixed_C": 156,
+          "bounded": 145,
+          "fixed_bounded": 145,
+          "interior_B": 142,
+          "interior_D": 156,
+          "A": 136,
+          "focus": 140,
+          "fixed_focus": 140,
+          "any_second": 140,
+          "fixed_any_second": 140,
+          "D": 156,
+          "observed": 136
+        },
+        "crop": {
+          "winner": 70,
+          "winner_no_cut": 83,
+          "B": 74,
+          "C": 85,
+          "bounded": 75,
+          "interior_B": 49,
+          "interior_D": 74,
+          "D": 85
+        },
+        "union": {
+          "winner": 140,
+          "fixed_winner": 140,
+          "winner_no_cut": 155,
+          "B": 145,
+          "fixed_B": 145,
+          "C": 156,
+          "fixed_C": 156,
+          "bounded": 148,
+          "fixed_bounded": 148,
+          "interior_B": 143,
+          "interior_D": 156,
+          "D": 156
+        },
+        "pilot_full": {
+          "winner": 86,
+          "fixed_winner": 86,
+          "winner_no_cut": 97,
+          "B": 89,
+          "fixed_B": 89,
+          "C": 97,
+          "fixed_C": 97,
+          "bounded": 91,
+          "fixed_bounded": 91,
+          "interior_B": 89,
+          "interior_D": 97,
+          "A": 85,
+          "focus": 88,
+          "fixed_focus": 88,
+          "any_second": 88,
+          "fixed_any_second": 88,
+          "D": 97,
+          "observed": 85
+        },
+        "pilot_union": {
+          "winner": 88,
+          "fixed_winner": 88,
+          "winner_no_cut": 97,
+          "B": 92,
+          "fixed_B": 92,
+          "C": 97,
+          "fixed_C": 97,
+          "bounded": 94,
+          "fixed_bounded": 94,
+          "interior_B": 90,
+          "interior_D": 97,
+          "D": 97
+        },
+        "hits": {
+          "chair": 74,
+          "bed": 23,
+          "table": 6,
+          "sofa": 25,
+          "cabinet": 1,
+          "desk": 5,
+          "lamp": 2
+        }
+      }
+    },
+    "75": {
+      "original": {
+        "targets": 158,
+        "unscored": 529,
+        "pilot_targets": 99,
+        "causes": {
+          "nms": 7,
+          "confidence": 38,
+          "competition": 4,
+          "geometry": 8
+        },
+        "full": {
+          "winner": 108,
+          "fixed_winner": 108,
+          "winner_no_cut": 145,
+          "B": 112,
+          "fixed_B": 112,
+          "C": 150,
+          "fixed_C": 150,
+          "bounded": 121,
+          "fixed_bounded": 121,
+          "interior_B": 112,
+          "interior_D": 150,
+          "A": 101,
+          "focus": 105,
+          "fixed_focus": 105,
+          "any_second": 105,
+          "fixed_any_second": 105,
+          "D": 150,
+          "observed": 101
+        },
+        "crop": {
+          "winner": 45,
+          "winner_no_cut": 67,
+          "B": 49,
+          "C": 69,
+          "bounded": 55,
+          "interior_B": 36,
+          "interior_D": 56,
+          "D": 69
+        },
+        "union": {
+          "winner": 116,
+          "fixed_winner": 116,
+          "winner_no_cut": 151,
+          "B": 121,
+          "fixed_B": 121,
+          "C": 155,
+          "fixed_C": 155,
+          "bounded": 129,
+          "fixed_bounded": 129,
+          "interior_B": 118,
+          "interior_D": 153,
+          "D": 155
+        },
+        "pilot_full": {
+          "winner": 65,
+          "fixed_winner": 65,
+          "winner_no_cut": 89,
+          "B": 68,
+          "fixed_B": 68,
+          "C": 91,
+          "fixed_C": 91,
+          "bounded": 74,
+          "fixed_bounded": 74,
+          "interior_B": 68,
+          "interior_D": 91,
+          "A": 61,
+          "focus": 64,
+          "fixed_focus": 64,
+          "any_second": 64,
+          "fixed_any_second": 64,
+          "D": 91,
+          "observed": 61
+        },
+        "pilot_union": {
+          "winner": 73,
+          "fixed_winner": 73,
+          "winner_no_cut": 95,
+          "B": 77,
+          "fixed_B": 77,
+          "C": 96,
+          "fixed_C": 96,
+          "bounded": 82,
+          "fixed_bounded": 82,
+          "interior_B": 74,
+          "interior_D": 94,
+          "D": 96
+        },
+        "hits": {
+          "chair": 53,
+          "bed": 17,
+          "table": 4,
+          "sofa": 20,
+          "cabinet": 1,
+          "desk": 4,
+          "lamp": 2
+        }
+      },
+      "11B": {
+        "targets": 158,
+        "unscored": 559,
+        "pilot_targets": 99,
+        "kept12F": 65,
+        "lost12F": 0,
+        "causes": {
+          "nms": 9,
+          "confidence": 31,
+          "competition": 3,
+          "geometry": 8
+        },
+        "full": {
+          "winner": 116,
+          "fixed_winner": 116,
+          "winner_no_cut": 144,
+          "B": 119,
+          "fixed_B": 119,
+          "C": 150,
+          "fixed_C": 150,
+          "bounded": 121,
+          "fixed_bounded": 121,
+          "interior_B": 119,
+          "interior_D": 150,
+          "A": 107,
+          "focus": 110,
+          "fixed_focus": 110,
+          "any_second": 110,
+          "fixed_any_second": 110,
+          "D": 150,
+          "observed": 107
+        },
+        "crop": {
+          "winner": 48,
+          "winner_no_cut": 67,
+          "B": 52,
+          "C": 69,
+          "bounded": 55,
+          "interior_B": 38,
+          "interior_D": 56,
+          "D": 69
+        },
+        "union": {
+          "winner": 121,
+          "fixed_winner": 121,
+          "winner_no_cut": 151,
+          "B": 126,
+          "fixed_B": 126,
+          "C": 155,
+          "fixed_C": 155,
+          "bounded": 129,
+          "fixed_bounded": 129,
+          "interior_B": 123,
+          "interior_D": 153,
+          "D": 155
+        },
+        "pilot_full": {
+          "winner": 71,
+          "fixed_winner": 71,
+          "winner_no_cut": 88,
+          "B": 73,
+          "fixed_B": 73,
+          "C": 91,
+          "fixed_C": 91,
+          "bounded": 74,
+          "fixed_bounded": 74,
+          "interior_B": 73,
+          "interior_D": 91,
+          "A": 65,
+          "focus": 67,
+          "fixed_focus": 67,
+          "any_second": 67,
+          "fixed_any_second": 67,
+          "D": 91,
+          "observed": 65
+        },
+        "pilot_union": {
+          "winner": 76,
+          "fixed_winner": 76,
+          "winner_no_cut": 95,
+          "B": 80,
+          "fixed_B": 80,
+          "C": 96,
+          "fixed_C": 96,
+          "bounded": 82,
+          "fixed_bounded": 82,
+          "interior_B": 77,
+          "interior_D": 94,
+          "D": 96
+        },
+        "hits": {
+          "chair": 59,
+          "bed": 17,
+          "table": 4,
+          "sofa": 20,
+          "cabinet": 1,
+          "desk": 4,
+          "lamp": 2
+        }
+      }
+    }
+  },
+  "evidence": {
+    "groups": {
+      "A": [],
+      "any_second": [
+        "3880504aea6c83d7",
+        "60b2760f25442bcb",
+        "68ca9eb1d8457453",
+        "ac6b20ef1801fefe"
+      ],
+      "focus": [
+        "3880504aea6c83d7",
+        "60b2760f25442bcb",
+        "68ca9eb1d8457453",
+        "ac6b20ef1801fefe"
+      ],
+      "fixed_focus": [
+        "3880504aea6c83d7",
+        "60b2760f25442bcb",
+        "68ca9eb1d8457453",
+        "ac6b20ef1801fefe"
+      ],
+      "B": [
+        "377cd13219466958",
+        "3880504aea6c83d7",
+        "5a15199634864d38",
+        "60b2760f25442bcb",
+        "68ca9eb1d8457453",
+        "ac6b20ef1801fefe"
+      ]
+    },
+    "eligible": true,
+    "required": 3,
+    "additional": {
+      "A": 0,
+      "any_second": 4,
+      "focus": 4,
+      "fixed_focus": 4,
+      "B": 6
+    }
+  },
+  "private": "af0fc3050274357bb10c99b0bfd499c9cfd1adcb76b8c01a11d1886d42274add",
+  "inventory": "2a5f6f41493140737fe144d530889fcae6c8f18deb1e07372d35f23eeb9c3e5e"
+}
