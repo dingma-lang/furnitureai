@@ -1,0 +1,629 @@
+{
+  "schema": "11e.1",
+  "candidates": 750,
+  "distinct_source_photo_ids": 750,
+  "author_crosswalk_excluded": 3,
+  "verified_photo_rights": 0,
+  "verified_independent_groups": 0,
+  "inventory_sha256": "29b72b39d53cfc03337bf42983e3f2425a7d52859813b00b09bbf64a225446f2",
+  "queue_sha256": "00519a8ae452fc3a38312568a3fb441a1bfa21e5e588c95f7982d3e2ac1dbb86",
+  "raster_sha256": "021dbaaa39b398a87a526794913996adc39b0dfb82163f47e13042826cd3c894",
+  "sources": {
+    "data/lvis/metadata/phase7-v1/furniture-index.sqlite": "fd0fa4b605ba44277ff2e7cf1fa9c1db4a7695a0cbe59c4947614b4e36a98e84",
+    "data/coco/metadata/phase6b-v1/candidate-inventory.jsonl": "efa36660364637f10a9af4b98e5f864e1c08d860abefa569f7263eaea7ac55f8",
+    "data/coco/metadata/phase6b-v1/extracted/annotations/instances_train2017.json": "610fce4944abdeb15354cc765333805529359d12d88f2f711393ca586901d01d",
+    "data/lvis/metadata/phase7-v1/lvis_v1_train.json.zip": "334a4caa374030a7817cf050364525e910f7960f9b6968cef47cffbf3893f8ba",
+    "data/coco/rights-audits/phase10e8-v1/historical-exclusion-registry.json": "aef47c15c89ecac4d0f4befbbd27b3d488eccea6b9bdd7a872392659211e6697",
+    "reports/phase10e9-v1/rights-by-ID.json": "7d120fa0cc99a6fff010005034935dfc14a0263e9659717f3a4dff560ce9e159",
+    "data/coco/metadata/phase6b-v1/category-and-license-definitions.json": "67c1b68e02d7032e8a0ab8ad2082d78f91c691b64e6817deb3e473c33a76d046",
+    "data/lvis/metadata/phase7-v1/licensing-and-attribution-ledger.json": "2c8dcdf57d7776650650edbf5a56910b1d575ba74223fca50ea2a8561f29937d",
+    "data/open-images/metadata/phase5-v1/oidv7-class-descriptions-boxable.csv": "1839e0e7e84130ae281f7f67413768601b031581c0c42e7fc17527b8e2a99aa9",
+    "data/open-images/metadata/phase5-v1/validation-images-with-rotation.csv": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+    "data/open-images/metadata/phase5-v1/test-images-with-rotation.csv": "de55c6b8cbda32a79f4a20f28572d54e9c49d527a4006725675764074a51a36d"
+  },
+  "masks": {
+    "photos": {
+      "lvis_validation": 89,
+      "oi_external": 3,
+      "partition_filter_pass": 659,
+      "strict_chair_photos": 746,
+      "strict_chair_after_partition": 655,
+      "any_seating_polygon_photos": 750,
+      "any_multipart": 289,
+      "crowd_present": 33,
+      "any_border_contact": 446,
+      "any_multiseat_same_publisher": 465,
+      "any_stool": 5,
+      "any_lvis_nonexhaustive_target": 50,
+      "LVIS_strict_chair_photos": 222,
+      "COCO_strict_chair_photos": 727,
+      "size_geometry_partition_pass_photos": 418,
+      "any_selection_bin_photos": 313
+    },
+    "polygon_rows_by_publisher": {
+      "COCO:62:chair": 2405,
+      "LVIS:232:chair": 2185,
+      "LVIS:19:armchair": 76,
+      "LVIS:464:folding_chair": 64,
+      "LVIS:889:rocking_chair": 7,
+      "LVIS:1018:stool": 17
+    },
+    "seat_row_flags": {
+      "edge": 928,
+      "small": 3186,
+      "crowd_ignore_or_no_polygon": 33,
+      "seating_purpose_unconfirmed": 17
+    },
+    "unknown_per_photo": [
+      "occlusion",
+      "truncation",
+      "group_of",
+      "depiction",
+      "whole_object",
+      "complete_annotation"
+    ]
+  },
+  "history": {
+    "checked_digests": 30,
+    "split": "3bcb0853063aa342e997b67d9e4608a5d399a2f83bdb2ae177e0be3f214763b5",
+    "adapter": "aed0112cf7fbacc61dbf45c629a6985e114ed1d1bfb18626ca22f2dcc2aa6897",
+    "masks": "56da7a7e9a902f46381831885a48380510b1fe8be9e16087815fba5ecb43b3aa",
+    "original": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+    "admitted": {
+      "photos": 68,
+      "groups": 65,
+      "boxes": 204,
+      "masks": 160,
+      "classes": {
+        "chair": 115,
+        "bed": 28,
+        "table": 11,
+        "sofa": 40,
+        "cabinet": 1,
+        "desk": 6,
+        "lamp": 3
+      },
+      "negatives": 41
+    },
+    "independent_protocol": "26b6cc96ce3cec4fec6423563c2ef355683fbb822f1b36e65c12d58ffaf6f937"
+  },
+  "discovery": {
+    "requests": [
+      {
+        "bytes": 76552,
+        "charge": 92936,
+        "content_type": "text/html",
+        "etag": "\"a84196d98a81075c06924f5b82beac64\"",
+        "file": "download_v7.html",
+        "generation": "1687454811042844",
+        "hash": "crc32c=3uXPfg==, md5=qEGW2YqBB1wGkk9bgr6sZA==",
+        "key": "b3b2cfc6dd5285817d20cc896530a3d22c031129bae4f461356775e2e4491317",
+        "length": 76552,
+        "method": "GET",
+        "sha256": "6d71544e85e5205878573bf489736927e9cc2c552e56878b5c8ff3a24803954a",
+        "status": 200,
+        "url": "https://storage.googleapis.com/openimages/web/download_v7.html",
+        "utc": "2026-12-12T08:19:57.856176+00:00"
+      },
+      {
+        "bytes": 3351,
+        "charge": 19735,
+        "content_type": "text/plain",
+        "etag": "\"654b8f6b0d7714d8d4f6ffbb095c66b2\"",
+        "file": "classes.txt",
+        "generation": "1663898240481238",
+        "hash": "crc32c=SLop4Q==, md5=ZUuPaw13FNjU9v+7CVxmsg==",
+        "key": "433b703d1cef78a77781175bf33e3f29b1fc47190cce3ff52a58930b70b0a000",
+        "length": 3351,
+        "method": "GET",
+        "sha256": "b428e0f82d31d52b709ab1726e4b3840219d71bb5b568a5c33bacf13ce3edd25",
+        "status": 200,
+        "url": "https://storage.googleapis.com/openimages/v7/oidv7-classes-segmentation.txt",
+        "utc": "2026-12-12T08:20:05.024075+00:00"
+      },
+      {
+        "bytes": 0,
+        "charge": 16384,
+        "content_type": "text/csv",
+        "etag": "\"a4ac0bcedb5c2df4d1b1230dc6b41b8f\"",
+        "generation": "1526567626302755",
+        "hash": "crc32c=FrUT4g==, md5=pKwLzttcLfTRsSMNxrQbjw==",
+        "key": "f62cbd35b0eee180fcdeb882a60e618d93eef0db62c829f39aa28ca0f9b02ed5",
+        "length": 638407721,
+        "method": "HEAD",
+        "status": 200,
+        "url": "https://storage.googleapis.com/openimages/2018_04/train/train-images-boxable-with-rotation.csv",
+        "utc": "2026-12-12T08:20:05.332521+00:00"
+      },
+      {
+        "bytes": 0,
+        "charge": 16384,
+        "content_type": "application/zip",
+        "etag": "\"2a979e678c8cd3c36f212195604010ef\"",
+        "generation": "1557307740023294",
+        "hash": "crc32c=eaAX8g==, md5=KpeeZ4yM08NvISGVYEAQ7w==",
+        "key": "8f97e8f422f7c44e79ef8b2afa24679fb541167fc1c505d3b9a6de5bd4a834c4",
+        "length": 11123614,
+        "method": "HEAD",
+        "status": 200,
+        "url": "https://storage.googleapis.com/openimages/v5/test-masks/test-masks-0.zip",
+        "utc": "2026-12-12T08:20:05.511548+00:00"
+      },
+      {
+        "bytes": 0,
+        "charge": 16384,
+        "content_type": "text/csv",
+        "etag": "\"fa69369843fcf6e294d9195aeed1f2c6\"",
+        "generation": "1560498587015895",
+        "hash": "crc32c=OKTSEA==, md5=+mk2mEP89uKU2Rla7tHyxg==",
+        "key": "b9dd7b90ad810a000dd8123309490b19ff91e92579865c8cb944cae30bdbc11a",
+        "length": 806943628,
+        "method": "HEAD",
+        "status": 200,
+        "url": "https://storage.googleapis.com/openimages/v5/train-annotations-object-segmentation.csv",
+        "utc": "2026-12-12T08:20:05.688270+00:00"
+      },
+      {
+        "bytes": 0,
+        "charge": 16384,
+        "content_type": "application/zip",
+        "etag": "\"a11ef5a650a3eedaffbfebf6b0513922\"",
+        "generation": "1557307665692140",
+        "hash": "crc32c=d2W0TQ==, md5=oR71plCj7tr/v+v2sFE5Ig==",
+        "key": "32607da05744f528d15ea0554e47275f1e862b67b2717137fd832fa6875462f2",
+        "length": 385547550,
+        "method": "HEAD",
+        "status": 200,
+        "url": "https://storage.googleapis.com/openimages/v5/train-masks/train-masks-0.zip",
+        "utc": "2026-12-12T08:20:05.848793+00:00"
+      },
+      {
+        "bytes": 0,
+        "charge": 16384,
+        "content_type": "text/csv",
+        "etag": "\"dbfa09320082b635e8b96989c971128d\"",
+        "generation": "1557324794432694",
+        "hash": "crc32c=Bz4UKw==, md5=2/oJMgCCtjXouWmJyXESjQ==",
+        "key": "75082aa1699a82a14d1acb5a2b7e59e49b81f008ffd2d27de355c3a1c111fde7",
+        "length": 2920821,
+        "method": "HEAD",
+        "status": 200,
+        "url": "https://storage.googleapis.com/openimages/v5/validation-annotations-object-segmentation.csv",
+        "utc": "2026-12-12T08:20:06.003282+00:00"
+      },
+      {
+        "bytes": 0,
+        "charge": 16384,
+        "content_type": "application/zip",
+        "etag": "\"7ec6295df5d984b49e7003034325cd49\"",
+        "generation": "1557307733346729",
+        "hash": "crc32c=zU0S9w==, md5=fsYpXfXZhLSecAMDQyXNSQ==",
+        "key": "ad0ce68c6f641a8d1977ef40f09b1cd9298cd109402d00f0bfbb460aefd1063f",
+        "length": 3746207,
+        "method": "HEAD",
+        "status": 200,
+        "url": "https://storage.googleapis.com/openimages/v5/validation-masks/validation-masks-0.zip",
+        "utc": "2026-12-12T08:20:06.151156+00:00"
+      },
+      {
+        "bytes": 0,
+        "charge": 16384,
+        "content_type": "text/csv",
+        "etag": "\"3c3e70cfaba5757ea5c2604b19cac3b2\"",
+        "generation": "1580742949706099",
+        "hash": "crc32c=fw7RlA==, md5=PD5wz6uldX6lwmBLGcrDsg==",
+        "key": "802d332b1295623da602182d1b358e60ed6a2fc9d00c0cee7fd243802c7f08b9",
+        "length": 2258447590,
+        "method": "HEAD",
+        "status": 200,
+        "url": "https://storage.googleapis.com/openimages/v6/oidv6-train-annotations-bbox.csv",
+        "utc": "2026-12-12T08:20:06.307872+00:00"
+      }
+    ],
+    "body_bytes": 79903,
+    "reserved_including_header_allowances": 227359,
+    "mask_categories": 350,
+    "native_masks": {
+      "Chair": {
+        "mid": "/m/01mzpv",
+        "present": false
+      },
+      "Stool": {
+        "mid": "/m/0fqt361",
+        "present": false
+      },
+      "Couch": {
+        "mid": "/m/02crq1",
+        "present": true
+      },
+      "Loveseat": {
+        "mid": "/m/0703r8",
+        "present": true
+      },
+      "Studio couch": {
+        "mid": "/m/026qbn5",
+        "present": true
+      },
+      "Sofa bed": {
+        "mid": "/m/03m3pdh",
+        "present": true
+      },
+      "Wheelchair": {
+        "mid": "/m/0qmmr",
+        "present": false
+      }
+    }
+  },
+  "rights_review_only": {
+    "counts": {
+      "armchair": 10,
+      "dining_office_stool": 10,
+      "separated": 15,
+      "challenge": 5
+    },
+    "estimate_bytes_each": 139287,
+    "conditional_total_bytes": 5571480,
+    "records": [
+      {
+        "train2017": 555797,
+        "instance": "LVIS:387159",
+        "label": "armchair",
+        "purpose": "armchair",
+        "visible_pixels": 22914,
+        "cross_source_seat_overlap": true,
+        "sofa_context": true
+      },
+      {
+        "train2017": 70230,
+        "instance": "LVIS:567667",
+        "label": "armchair",
+        "purpose": "armchair",
+        "visible_pixels": 12421,
+        "cross_source_seat_overlap": true,
+        "sofa_context": true
+      },
+      {
+        "train2017": 366702,
+        "instance": "LVIS:526173",
+        "label": "armchair",
+        "purpose": "armchair",
+        "visible_pixels": 13344,
+        "cross_source_seat_overlap": true,
+        "sofa_context": true
+      },
+      {
+        "train2017": 272658,
+        "instance": "LVIS:532865",
+        "label": "armchair",
+        "purpose": "armchair",
+        "visible_pixels": 12968,
+        "cross_source_seat_overlap": true,
+        "sofa_context": true
+      },
+      {
+        "train2017": 75412,
+        "instance": "LVIS:170590",
+        "label": "armchair",
+        "purpose": "armchair",
+        "visible_pixels": 13903,
+        "cross_source_seat_overlap": true,
+        "sofa_context": true
+      },
+      {
+        "train2017": 396548,
+        "instance": "LVIS:763831",
+        "label": "armchair",
+        "purpose": "armchair",
+        "visible_pixels": 7274,
+        "cross_source_seat_overlap": true,
+        "sofa_context": true
+      },
+      {
+        "train2017": 409097,
+        "instance": "LVIS:546961",
+        "label": "armchair",
+        "purpose": "armchair",
+        "visible_pixels": 5279,
+        "cross_source_seat_overlap": true,
+        "sofa_context": true
+      },
+      {
+        "train2017": 371890,
+        "instance": "LVIS:220526",
+        "label": "armchair",
+        "purpose": "armchair",
+        "visible_pixels": 30807,
+        "cross_source_seat_overlap": true,
+        "sofa_context": false
+      },
+      {
+        "train2017": 544703,
+        "instance": "LVIS:905724",
+        "label": "armchair",
+        "purpose": "armchair",
+        "visible_pixels": 19428,
+        "cross_source_seat_overlap": true,
+        "sofa_context": false
+      },
+      {
+        "train2017": 444941,
+        "instance": "LVIS:323279",
+        "label": "armchair",
+        "purpose": "armchair",
+        "visible_pixels": 15045,
+        "cross_source_seat_overlap": true,
+        "sofa_context": false
+      },
+      {
+        "train2017": 265412,
+        "instance": "COCO:378424",
+        "label": "chair",
+        "purpose": "dining_office_stool",
+        "visible_pixels": 102010,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 334732,
+        "instance": "COCO:289664",
+        "label": "chair",
+        "purpose": "dining_office_stool",
+        "visible_pixels": 60266,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 275795,
+        "instance": "COCO:109378",
+        "label": "chair",
+        "purpose": "dining_office_stool",
+        "visible_pixels": 52517,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 396688,
+        "instance": "COCO:1583651",
+        "label": "chair",
+        "purpose": "dining_office_stool",
+        "visible_pixels": 25946,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 285357,
+        "instance": "COCO:100737",
+        "label": "chair",
+        "purpose": "dining_office_stool",
+        "visible_pixels": 41991,
+        "cross_source_seat_overlap": false,
+        "sofa_context": true
+      },
+      {
+        "train2017": 121613,
+        "instance": "COCO:101246",
+        "label": "chair",
+        "purpose": "dining_office_stool",
+        "visible_pixels": 43020,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 126389,
+        "instance": "COCO:105976",
+        "label": "chair",
+        "purpose": "dining_office_stool",
+        "visible_pixels": 29811,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 132529,
+        "instance": "COCO:101528",
+        "label": "chair",
+        "purpose": "dining_office_stool",
+        "visible_pixels": 32953,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 390184,
+        "instance": "COCO:1937638",
+        "label": "chair",
+        "purpose": "dining_office_stool",
+        "visible_pixels": 28034,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 74820,
+        "instance": "COCO:374575",
+        "label": "chair",
+        "purpose": "dining_office_stool",
+        "visible_pixels": 36000,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 103940,
+        "instance": "COCO:101882",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 126390,
+        "cross_source_seat_overlap": false,
+        "sofa_context": true
+      },
+      {
+        "train2017": 417846,
+        "instance": "COCO:108733",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 22898,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 242427,
+        "instance": "COCO:1579200",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 26094,
+        "cross_source_seat_overlap": false,
+        "sofa_context": true
+      },
+      {
+        "train2017": 392642,
+        "instance": "COCO:2122488",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 15687,
+        "cross_source_seat_overlap": false,
+        "sofa_context": true
+      },
+      {
+        "train2017": 294238,
+        "instance": "COCO:376764",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 20891,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 12943,
+        "instance": "COCO:378348",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 19865,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 86426,
+        "instance": "COCO:101835",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 22143,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 68422,
+        "instance": "COCO:375457",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 15557,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 87574,
+        "instance": "COCO:385691",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 20773,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 234022,
+        "instance": "COCO:376419",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 12967,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 370928,
+        "instance": "COCO:1590241",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 16256,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 200010,
+        "instance": "COCO:102284",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 14073,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 166003,
+        "instance": "COCO:1931454",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 13255,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 387685,
+        "instance": "COCO:107892",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 11454,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 164348,
+        "instance": "COCO:1582777",
+        "label": "chair",
+        "purpose": "separated",
+        "visible_pixels": 9932,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 250929,
+        "instance": "COCO:107809",
+        "label": "chair",
+        "purpose": "challenge",
+        "visible_pixels": 13864,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 139887,
+        "instance": "COCO:102010",
+        "label": "chair",
+        "purpose": "challenge",
+        "visible_pixels": 24087,
+        "cross_source_seat_overlap": false,
+        "sofa_context": true
+      },
+      {
+        "train2017": 347754,
+        "instance": "COCO:106257",
+        "label": "chair",
+        "purpose": "challenge",
+        "visible_pixels": 21024,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 94487,
+        "instance": "COCO:108898",
+        "label": "chair",
+        "purpose": "challenge",
+        "visible_pixels": 16980,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      },
+      {
+        "train2017": 302038,
+        "instance": "COCO:110239",
+        "label": "chair",
+        "purpose": "challenge",
+        "visible_pixels": 18241,
+        "cross_source_seat_overlap": false,
+        "sofa_context": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "phase": "11E",
+  "authorized": false,
+  "recommended": "Request a metadata-only sample from a rights-holding provider that can supply licensed room photographs with original instance annotations. No purchases, uploads of project data or outreach approved.",
+  "possible_provider": "https://huggingface.co/datasets/Dataseeds/DataSeeds.AI-Sample-Dataset-DSD/blob/main/README.md",
+  "provider_limitation": "The card describes semantic segmentation and custom sourcing. It does not prove that the required per-chair masks, rights or seven-class coverage exist.",
+  "separate_consent_requested": {
+    "action": "One nonbinding inquiry to DataSeeds.AI for existing licensed real-room training data and metadata-only intake from that provider",
+    "candidate_records": 50,
+    "network_bytes_including_failures": 16000000,
+    "local_bytes": 67108864,
+    "photo_bytes": 0,
+    "mask_binary_bytes": 0,
+    "fees_or_contracts": false,
+    "flickr": false,
+    "model_execution": false,
+    "preferred_counts": {"separated_whole":15,"armchair_sofa":10,"dining_office_or_seating_stool":10,"occluded":5,"optional_distractors":10},
+    "required": [
+      "Provider authority, per-photograph source, creator, attribution, license version and dated documentary evidence for commercial ML use, retention, modifications, annotation rights and releases",
+      "Permitted object URL, byte size, SHA-256, oriented dimensions, capture, creator, shoot and property or room group identifiers",
+      "Native per-object IDs, class definitions, whole boxes, visible-instance polygon coordinates or mask references, occlusion, truncation, group, depiction, uncertainty, ignore and completeness records",
+      "No machine-only boxes, semantic class maps alone, renders or unknown creator groups. No source shared with exposed or reserved data."
+    ]
+  },
+  "alternative_existing_queue": {
+    "scope": "Only if independent itemized documentation becomes available through a permitted channel, match the 40 train2017 IDs in screening.json rights_review_only.records. Never use blocked Flickr or a workaround.",
+    "permits_photographs": false,
+    "review_ledger_sha256": "00519a8ae452fc3a38312568a3fb441a1bfa21e5e588c95f7982d3e2ac1dbb86"
+  },
+  "optional_index_only_if_sofa_context_is_authorized_separately": {
+    "recommended_for_chair": false,
+    "file": "https://storage.googleapis.com/openimages/v5/train-annotations-object-segmentation.csv",
+    "expected_bytes": 806943628,
+    "one_attempt_transfer_cap_bytes": 810000000,
+    "max_new_local_bytes": 1073741824,
+    "destination": "data/open-images/preparation/phase11e-optional-sofa-index-v1/",
+    "checks": "Match length, GCS generation and hash in screening.json before and after. Stream to a single temporary file and rename. No photograph, mask object, additional index or automatic retry."
+  },
+  "future_inference_requires_separate_approval_after_exact_image_manifest_and_screening": {
+    "max_eligible_training_photos": 40,
+    "max_forwards_per_photo": 1,
+    "max_forwards": 40,
+    "max_gpu_seconds": 180,
+    "max_allocated_vram_bytes": 6979321856,
+    "max_output_bytes": 268435456,
+    "training_updates": 0,
+    "retries": 0,
+    "protocol": "Frozen original OWLv2 with the unchanged 11B adapter and its nine alias descriptions in the original seven-class forward. FP32, original processor, 0.001 floor, 0.15 confidence, 0.50 class-aware NMS, cap 300. Save aligned query IDs, boxes, scores and transforms atomically. Stop on drift or limits.",
+    "gate": "../phase11c-v1/phase11d-disabled.json",
+    "training_authorized": false
+  }
+}
