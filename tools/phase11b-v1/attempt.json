@@ -1,0 +1,47 @@
+{
+  "outcome": "blocked_before_first_detector_forward",
+  "exit": {
+    "forwards": 0,
+    "completed": 0,
+    "updates": 0,
+    "epochs": 0,
+    "seconds": 2.197998360999918,
+    "allocated": 660623872,
+    "reserved": 708837376,
+    "private_bytes": 45056
+  },
+  "status": {
+    "code": 1
+  },
+  "private_allocated_bytes": 53248,
+  "launched_files": {
+    "launch_b.py": "5e7371e874d6b04ce002e5ab281a3574df2d98194b440a9cd231acbf7d301c06",
+    "common_b.py": "442b54de70685979a613c8a97261dc0f2d262b24bd427619a86a3ca903a32eae",
+    "chair_b.py": "6b5d69192df05e1c580ed65c042bcd6e83cf41905d4ecd6b01f6afdce9a796af",
+    "capture_b.py": "e265ae6721206b700c57e0188e45b943e746c624f615aac3afd8873c08c9e9e9",
+    "test_b.py": "7e6521c18be38049c3042655d925524df8047b3409b24fe1957ee2e868b81a1b",
+    "train_b.py": "6f1b61c733e04a0eabc4ce28a7fd3277270f38f4bd0606a36854f5f960bb1eef"
+  },
+  "original_state": {
+    "parameters": {
+      "count": 418,
+      "sha256": "79ea9ac4be2eacfb5e70acd50f0c2913aeced04618372097eac41d502d53b1cc"
+    },
+    "buffers": {
+      "count": 2,
+      "sha256": "8173be7ae6a0db49ae3ad5a17ba6f2184809c4d18866697c3bfaf31599e414e6"
+    },
+    "derived": {
+      "count": 1,
+      "sha256": "c5135038a1763fbe1b8bfcd4c79ae74a6ed06512a5a11ec37a209f374a3d6528"
+    }
+  },
+  "private_hashes": {
+    "exit.json": "6663ea237b585e4634a33b288748b1cee196a3a551a4f0564d51056b9c93e47a",
+    "launch.json": "c51f5799ac08a8a1aa06596775273d9d748eb4d8328c5108acaa69d27b863224",
+    "masks.json": "56da7a7e9a902f46381831885a48380510b1fe8be9e16087815fba5ecb43b3aa",
+    "model.json": "ce0b2acca40ede475c344afc50f1a7e80f0be6665bdb4acbf17e7b5629f239b9",
+    "started.json": "4ef8fbc60e7052831644f62aa6d3d0c5fc4ad5dab347bc5ddfa7172d6c98ae6b",
+    "status.json": "6959a4b2e01a413aad4268dca1845b63840196689c0a25e99fef5a3895e7dccb"
+  }
+}
