@@ -1,0 +1,20 @@
+{
+  "method": "Visual observations on the twelve existing optimization photos at original resolution with source and query coordinates. Automated assistant observations only. No human review or new labels.",
+  "rows": [
+    [104986, 1232, "occluded_overlap", "Right portion of the occupied wooden chair. A person obscures the middle and another chair crosses the lower region."],
+    [104986, 1165, "occluded_overlap", "Left visible portion of the same occupied chair. Disconnected mask components and the foreground chair prevent clean attribution."],
+    [100718, 790, "ambiguous_visible_extent", "Right portion of a slatted dining-chair back. Table and papers hide the seat. The assigned whole box crosses the restricted table and the smaller box is almost at 0.50 IoU."],
+    [110534, 1098, "possible_distinct_chair", "A separate back is visible behind the sofa. The broad COCO box spans two LVIS chair extents. Whole query votes Table. Protect a potentially distinct seat."],
+    [109780, 1497, "partial_back", "Upper rocking-chair area includes open rails and background. Possible cross-source armchair alias, with sofa overlap."],
+    [373860, 1280, "occluded_back", "Back of a slatted chair between bed and table. Bed hides its lower extent. The box also contains gaps between slats."],
+    [373860, 1466, "occluded_seat", "Seat cushion of the same chair beside the bed. The visible extent is interrupted by bedding."],
+    [2120643, 1239, "conflicting_seating", "Booth cushion with a separate overlapping Couch label. A seated person and table obscure the seat."],
+    [2120643, 689, "conflicting_seating", "Booth divider or back. Unclear Chair versus connected bench identity, table overlap and a competing Couch annotation."],
+    [839538, 2043, "visible_extent", "Small seat below a dressing table, obscured by bed and desk. The smaller query covers almost all visible instance pixels. COCO and LVIS extents differ."],
+    [290154, 988, "occluded_back", "Small chair near a dressing table. Bed and desk obscure the outline. Thin back and legs give limited support."],
+    [103919, 1220, "tiny_visible_extent", "Very narrow chair-back strip behind a sofa beside the dining table. The source box is about 12 pixels high. Protect the visible portion."],
+    [290042, 818, "adjacent_seating", "Dark dining chair behind smaller seating. Adjacent Chair and table boxes cross the query. Most visible target pixels are already covered."],
+    [381583, 1744, "occluded_back", "Left narrow chair back at the desk. Bag obscures the lower section and another chair is nearby. The visible back may be legitimate."],
+    [101031, 1431, "occluded_seat", "Dim back-room chair below the table. The query includes open space between legs and the desk or table area."]
+  ]
+}
