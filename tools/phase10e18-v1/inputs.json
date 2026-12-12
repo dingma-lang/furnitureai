@@ -1,0 +1,19 @@
+{
+  "data/open-images/preparation/phase10c21-v1/full-local-native-inventory.json": "48dd3ef451d03ca48ec19d6cae57ee9af149eea5f0cb0ece149de39b002993d6",
+  "data/open-images/preparation/phase10b-v1/eligibility-manifest.json": "ec55e01d968b584819c790de2c2a843bd87d9af960642601d65187807800b937",
+  "data/lvis/image-pilots/phase8b-v1/combined-training-readiness.json": "63790c304664421b8d223d2a7c482c7502d6ccf4551a1837e3bd63a5ef1a9e4c",
+  "data/open-images/preparation/phase10c4-v1/registry.json": "1aece1a2495b8813bd17e4f80dc53fd4fa4e39e2422f6e7c41921aec06cb398c",
+  "data/open-images/preparation/phase10c6-v1/training-evidence-manifest.json": "7c5b1849905f1a01600e1ea25ad8e3fbd0026c662af7393a680f0911cfcc3db5",
+  "reports/phase8a-v1/existing33-registration-v2.json": "95f6c27a49b15029bffb2d253ee404fab3fd11cfb55aa5cbd3d0cd1385fa1906",
+  "data/open-images/experiments/phase10e6-training-query-cache-v1/binding.json": "2a4956fdd23b51e85a2dfe050521b26fd4de9960d2c64c45a5cfb192f0e06aad",
+  "data/open-images/experiments/phase10e6-training-query-cache-v1/raw-complete.json": "2f73d3dbfbc67d5e7ddb1f5a57a36e79429829319df3d7ccb3e4fc549ab35758",
+  "data/open-images/metadata/phase5-v1/pilot-proposal-v4/proposed-image-acquisition.json": "b07ee0e045a7d005d26778b8c27e76bbaa78129dd05e113540efe28094e3e131",
+  "data/open-images/image-pilots/phase5-v1/screening-final-v1/screening.json": "83684c5244677c70f3ff6db155c7be03b08583c9dd082e7048db279cd64dca68",
+  "reports/phase10e9-v1/LVIS-annotations-by-ID.json": "830fb7ef1afc4604dc98b85323a6a682ffcaeb058f844a96abd1749411c661f4",
+  "reports/phase10e9-v1/candidate-annotation-inventory.json": "7afac5721e2254c6184f831aa2d702ae1091ec1de7107b658ed987b5cbd8e95a",
+  "reports/phase10e9-v1/rights-by-ID.json": "7d120fa0cc99a6fff010005034935dfc14a0263e9659717f3a4dff560ce9e159",
+  "data/open-images/preparation/phase6a-v1/acquisition-manifest-v2.json": "c6937c1486909e2b665a8740222c313a61a1c8cf6dba07ee29a610be5046f7a8",
+  "data/coco/rights-audits/phase6c-v1/proposed-image-acquisition-v1.json": "bc6722b2b603e88e437961c2a8c7b8f6d5dfe16cd07141ee8b478d5ef8390725",
+  "data/lvis/image-pilots/phase7-v1/approved-manifest.json": "7afd2e7649db75cf7663481f2f0447c944c003ff26eafaa7e549251df23aaa81",
+  "data/lvis/image-pilots/phase8b-v1/approved-manifest.json": "b92ca092b47e025b477892a7fc69358b54ab30b520ae3af15a3bf1e2af3ad46b"
+}

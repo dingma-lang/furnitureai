@@ -1,0 +1,110 @@
+{
+  "method": "Assistant inspection of local original-photo context with original masks and boxes plotted. No model execution or user annotation.",
+  "human_reviewed": false,
+  "records": [
+    {
+      "image_id": "coco2017:000000015524",
+      "image_sha256": "2d018d3f0802f124d5a1540c33f9d9a54a9f0402b00d9a1e38e3ce34a0c84d68",
+      "annotation_key": "LVIS:560482",
+      "native_sha256": "24ce0006e064e4a6e9b48c6bee4477c588825a1bb9033c46d55edb8e61311886",
+      "disposition": "withhold",
+      "observation": "Only the top/front strip of the under-desk filing unit enters the bottom of the image. Whole-unit boundaries are unresolved."
+    },
+    {
+      "image_id": "coco2017:000000022890",
+      "image_sha256": "d9315451ee3fe5663a33d712d07ff70da3eefeb13a686baa98d0e7f65ba10a5a",
+      "annotation_key": "COCO:380176",
+      "native_sha256": "7497bf574c7f3a5fa07aaa51c29347dafd5b2239f9f1dc4e8b48283ce72f530f",
+      "disposition": "withhold",
+      "observation": "The dark shape at the bedroom edge shows a back-like panel; seating surface and frame are ambiguous. Protect it as possible seating."
+    },
+    {
+      "image_id": "coco2017:000000208995",
+      "image_sha256": "48032e56a97de7f83bb3dfc0ed26d94dfc39cfe28a11e7948678b2eb767149a1",
+      "annotation_key": "COCO:109578",
+      "native_sha256": "85ed119f243a9fa6037c068f33204c6a780d7e4cd23f230865c3e6c06c4ca00a",
+      "disposition": "retain_native",
+      "observation": "A wooden chair back, seat and legs are visible at a residential work surface. The seated person occludes part of it. Use the source visible mask."
+    },
+    {
+      "image_id": "coco2017:000000479935",
+      "image_sha256": "b47559edc7d7199c46ea3879da4b9c4801a536800f05b53f9d02f5042d376b2f",
+      "annotation_key": "LVIS:408237",
+      "native_sha256": "ee99e897ee1966f08e3ed9998e422676f52da4aa31ac84d0dd1e6ec49027ff45",
+      "disposition": "withhold",
+      "observation": "The bottom-left edge of the office view shows a sliver of dark storage under the desk. The full unit cannot be identified."
+    },
+    {
+      "image_id": "coco2017:000000489700",
+      "image_sha256": "3b75022e115367543dae574a95df3a65014ab20cd65beb44112fde57c1765d87",
+      "annotation_key": "LVIS:1202542",
+      "native_sha256": "4ff88d8b14f8c8655d8efab7f70732bde4e9719ba78bb76e2282482b64333e91",
+      "disposition": "retain_native",
+      "observation": "The low central coffee table is visible between the sofas. The image crops the near end. Retain only the published visible extent."
+    },
+    {
+      "image_id": "coco2017:000000097844",
+      "image_sha256": "e6226c46539e7973f63f84cd4f7f2325a2553021de81192b9943ea97f0ace21a",
+      "annotation_key": "LVIS:310169",
+      "native_sha256": "b6ffa70affe1201693f65c9852301b99d4efee58c27d91a3361e2fe85b7b7120",
+      "disposition": "keep_masked",
+      "observation": "A glass folding work surface supports a computer. Dedicated desk versus repurposed table remains ambiguous."
+    },
+    {
+      "image_id": "coco2017:000000254745",
+      "image_sha256": "58e88723662849b726e900bf04f64e1c252257b0bdb0c3abc06a7e49b1e89850",
+      "annotation_key": "LVIS:156540",
+      "native_sha256": "2eb23d399f42e4cf6ff78344f5fa8a81fd0e6425d9051ba63cd8d709e540b270",
+      "disposition": "keep_masked",
+      "observation": "A dedicated pedestal desk and knee space are visible under the monitors. Strong example for a future desk policy; historical mask retained."
+    },
+    {
+      "image_id": "coco2017:000000306822",
+      "image_sha256": "36f14c698cbde4c4d4d3952704e2e2e051bce594d682cf925646c3023885f17d",
+      "annotation_key": "LVIS:999899",
+      "native_sha256": "77b578803ab6298f8bef460f6088ff2f6af0774813c901a409ac46f1b2279278",
+      "disposition": "keep_masked",
+      "observation": "Visible upright stand and shade behind the laptop suggest a standalone lamp. Other bright fixtures are separate; historical mask retained."
+    },
+    {
+      "image_id": "coco2017:000000192403",
+      "image_sha256": "c8e450995e2dce35c419c91211b93b113538947ec1038e501b5d40680d2627dc",
+      "annotation_key": "LVIS:247143",
+      "native_sha256": "a5664185e61ec6c73f4520aec4a490af3bb5999d5516cfea6297f87a8ee5702e",
+      "disposition": "keep_masked",
+      "observation": "Narrow vertical feature beside the hotel bed is partly hidden. The fixture mounting and base are unclear."
+    },
+    {
+      "image_id": "coco2017:000000166565",
+      "image_sha256": "07b5cf3f6ee427dc9b3a3bd6c9959e19570223dfcb068ffce50126f20352ba94",
+      "annotation_key": "LVIS:146564",
+      "native_sha256": "cd43a5efa481a98c5b5f18d0e3c6870636086fdc70ea86d9ddca909bb06eeb77",
+      "disposition": "keep_masked",
+      "observation": "Light drawer unit beneath an office surface, partly cut off by the desk and bottom edge. Unit boundaries need separate evidence."
+    },
+    {
+      "image_id": "coco2017:000000302240",
+      "image_sha256": "190329424cb6ed676045e23ec678fcbc2e07b900e0f63a74fa45c44c46fd054c",
+      "annotation_key": "LVIS:952119",
+      "native_sha256": "9e882c6b701622f36f61dd4526e0568fbaf5a04bf72b5d5502f650f52341b017",
+      "disposition": "keep_masked",
+      "observation": "The target follows one overhead kitchen door/front behind a person; whole cabinet extent is unresolved."
+    },
+    {
+      "image_id": "coco2017:000000121824",
+      "image_sha256": "3a33d92ce1a003df839e8019c74a7111db3a1e95f31baf00fcebdb26a35a5e7b",
+      "annotation_key": "COCO:119775",
+      "native_sha256": "01aa55f7f77beeeb439ad32ce55f193cb33f8f19d8d929fdb229ea56bab426ef",
+      "disposition": "keep_masked",
+      "observation": "A holiday dining table is obscured by diners, a tablecloth and place settings. Native dining-table geometry stays scoped."
+    },
+    {
+      "image_id": "coco2017:000000108375",
+      "image_sha256": "f81372558c6b3db24a97a43b6003b81b4ddf4ed33bad7310c55b3413889b5fad",
+      "annotation_key": "COCO:118406",
+      "native_sha256": "75b07b02fea5500840a408a694f4cf7d610494833000c943fa799d6a84c90a5b",
+      "disposition": "keep_masked",
+      "observation": "A restaurant dining surface extends beyond this target amid adjacent tables and diners. Boundaries between units are uncertain."
+    }
+  ]
+}
