@@ -1,5 +1,6 @@
 """Read-only bindings to 11A and exclusive private 11B publication."""
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -9,13 +10,16 @@ sys.path.insert(0,str(A))
 from setup11 import (CLASSES,ROOT,RUN as PRIOR,PREP,check,read,sha,digest,inputs,dataset,split,
                      baseline_gate,atomic_json,predictions,metric,quantiles)
 
-RUN=PRIOR.parent/'phase11b-v1'
+INTERRUPTED=PRIOR.parent/'phase11b-v1'
+RECOVERY=PRIOR.parent/'phase11b-recovery-v1'
+RUN=RECOVERY if os.environ.get('FURNITURE_11B_RECOVERY')=='1' else INTERRUPTED
 C=read(HERE/'config.json')
 OTHER=[0,2,3,4,5,6]
 
 
 def usage():
-    return sum(p.stat().st_blocks*512 for p in [RUN,*RUN.rglob('*')] if p.exists())
+    return sum(p.stat().st_blocks*512 for folder in (INTERRUPTED,RECOVERY)
+               for p in [folder,*folder.rglob('*')] if p.exists())
 
 
 def emit(name,value):

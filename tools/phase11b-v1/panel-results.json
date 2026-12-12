@@ -1,0 +1,1053 @@
+{
+  "original": {
+    "headline": {
+      "precision": 0.6268656716417911,
+      "recall": 0.6885245901639344,
+      "ap50": 0.7498814303618803,
+      "ap75": 0.5527764298889658,
+      "tp": 42,
+      "fp": 25,
+      "fn": 19
+    },
+    "classes": {
+      "sofa": {
+        "tp": 11,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9166666666666666,
+        "recall": 0.8461538461538461,
+        "ap50": 0.900990099009901,
+        "ap75": 0.693069306930693,
+        "duplicate_fp": 0,
+        "mean_matched_iou": 0.8606409239958919,
+        "unknown_unmatched": 264
+      },
+      "chair": {
+        "tp": 24,
+        "fp": 19,
+        "fn": 15,
+        "precision": 0.5581395348837209,
+        "recall": 0.6153846153846154,
+        "ap50": 0.554594786135146,
+        "ap75": 0.3174523448295566,
+        "duplicate_fp": 1,
+        "mean_matched_iou": 0.81292981134276,
+        "unknown_unmatched": 634
+      },
+      "table": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 477
+      },
+      "bed": {
+        "tp": 7,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.5833333333333334,
+        "recall": 0.7777777777777778,
+        "ap50": 0.794059405940594,
+        "ap75": 0.6478076379066479,
+        "duplicate_fp": 0,
+        "mean_matched_iou": 0.8786225566742453,
+        "unknown_unmatched": 59
+      },
+      "desk": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 934
+      },
+      "cabinet": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 851
+      },
+      "lamp": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 1505
+      }
+    },
+    "matched": {
+      "threshold": 0.16735556721687317,
+      "precision": 0.6885245901639344,
+      "recall": 0.6885245901639344,
+      "tp": 42,
+      "fp": 19
+    },
+    "unknown": {
+      "sofa": 29,
+      "chair": 14,
+      "table": 33,
+      "bed": 4,
+      "desk": 22,
+      "cabinet": 59,
+      "lamp": 56
+    },
+    "diagnostics": {
+      "mixed_object_candidates": 15,
+      "fragmentation_candidates": 4,
+      "category_disagreement_candidates": 14
+    },
+    "post_count": 284,
+    "post_class": {
+      "sofa": 41,
+      "chair": 57,
+      "table": 33,
+      "bed": 16,
+      "desk": 22,
+      "cabinet": 59,
+      "lamp": 56
+    },
+    "raw_top_count": 323,
+    "post_scores": {
+      "0": 0.1507471352815628,
+      "0.5": 0.24370313435792923,
+      "0.9": 0.420766818523407,
+      "0.99": 0.5949788153171548,
+      "1": 0.6723718643188477
+    },
+    "tp_scores": {
+      "0": 0.16735556721687317,
+      "0.5": 0.36996257305145264,
+      "0.9": 0.5415701687335968,
+      "0.99": 0.6656080877780913,
+      "1": 0.6723718643188477
+    },
+    "fp_scores": {
+      "0": 0.15423175692558289,
+      "0.5": 0.19731147587299347,
+      "0.9": 0.30806211829185487,
+      "0.99": 0.3726802468299866,
+      "1": 0.3740100860595703
+    },
+    "raw_scores": {
+      "sofa": {
+        "0": 2.5062589806728808e-18,
+        "0.5": 5.29382148124272e-06,
+        "0.9": 0.000506763125080157,
+        "0.99": 0.011341248355012701,
+        "1": 0.5418968880339906
+      },
+      "chair": {
+        "0": 4.5420763052850165e-18,
+        "0.5": 1.3602036346686396e-05,
+        "0.9": 0.0015450852066294096,
+        "0.99": 0.02390669366366878,
+        "1": 0.5353265237197463
+      },
+      "table": {
+        "0": 3.4708332002607796e-18,
+        "0.5": 1.5330463424438076e-05,
+        "0.9": 0.0013477703320297534,
+        "0.99": 0.019188873868981306,
+        "1": 0.4801205527630552
+      },
+      "bed": {
+        "0": 2.0227821658119206e-18,
+        "0.5": 6.749985708333007e-06,
+        "0.9": 0.0005097089070851165,
+        "0.99": 0.008360349277462492,
+        "1": 0.672371852545472
+      },
+      "desk": {
+        "0": 5.182328710428711e-18,
+        "0.5": 1.8562561166576856e-05,
+        "0.9": 0.0015640006817093976,
+        "0.99": 0.020140378791929682,
+        "1": 0.5784872395014091
+      },
+      "cabinet": {
+        "0": 3.276093177264751e-18,
+        "0.5": 1.7100934923022872e-05,
+        "0.9": 0.0013915885753453333,
+        "0.99": 0.018143490218728738,
+        "1": 0.32786591365281076
+      },
+      "lamp": {
+        "0": 4.485975433311348e-18,
+        "0.5": 1.2754176524577711e-05,
+        "0.9": 0.0014208608384661929,
+        "0.99": 0.02189873733348309,
+        "1": 0.5856735462172101
+      }
+    },
+    "raw_chair": 69
+  },
+  "11A": {
+    "headline": {
+      "precision": 0.6268656716417911,
+      "recall": 0.6885245901639344,
+      "ap50": 0.7499258321317552,
+      "ap75": 0.5527140204364415,
+      "tp": 42,
+      "fp": 25,
+      "fn": 19
+    },
+    "classes": {
+      "sofa": {
+        "tp": 11,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9166666666666666,
+        "recall": 0.8461538461538461,
+        "ap50": 0.900990099009901,
+        "ap75": 0.693069306930693,
+        "duplicate_fp": 0,
+        "mean_matched_iou": 0.8606409239958919,
+        "unknown_unmatched": 267
+      },
+      "chair": {
+        "tp": 24,
+        "fp": 19,
+        "fn": 15,
+        "precision": 0.5581395348837209,
+        "recall": 0.6153846153846154,
+        "ap50": 0.5547279914447709,
+        "ap75": 0.3172651164719835,
+        "duplicate_fp": 1,
+        "mean_matched_iou": 0.81292981134276,
+        "unknown_unmatched": 665
+      },
+      "table": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 455
+      },
+      "bed": {
+        "tp": 7,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.5833333333333334,
+        "recall": 0.7777777777777778,
+        "ap50": 0.794059405940594,
+        "ap75": 0.6478076379066479,
+        "duplicate_fp": 0,
+        "mean_matched_iou": 0.8786225566742453,
+        "unknown_unmatched": 61
+      },
+      "desk": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 935
+      },
+      "cabinet": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 833
+      },
+      "lamp": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 1490
+      }
+    },
+    "matched": {
+      "threshold": 0.1700601428747177,
+      "precision": 0.7,
+      "recall": 0.6885245901639344,
+      "tp": 42,
+      "fp": 18
+    },
+    "unknown": {
+      "sofa": 29,
+      "chair": 14,
+      "table": 33,
+      "bed": 4,
+      "desk": 22,
+      "cabinet": 57,
+      "lamp": 56
+    },
+    "diagnostics": {
+      "mixed_object_candidates": 15,
+      "fragmentation_candidates": 4,
+      "category_disagreement_candidates": 14
+    },
+    "post_count": 282,
+    "post_class": {
+      "sofa": 41,
+      "chair": 57,
+      "table": 33,
+      "bed": 16,
+      "desk": 22,
+      "cabinet": 57,
+      "lamp": 56
+    },
+    "raw_top_count": 322,
+    "post_scores": {
+      "0": 0.15008506178855896,
+      "0.5": 0.2456599622964859,
+      "0.9": 0.4212213218212128,
+      "0.99": 0.5952988737821577,
+      "1": 0.6754494905471802
+    },
+    "tp_scores": {
+      "0": 0.1700601428747177,
+      "0.5": 0.3733484745025635,
+      "0.9": 0.54469313621521,
+      "0.99": 0.6688069260120392,
+      "1": 0.6754494905471802
+    },
+    "fp_scores": {
+      "0": 0.1559780389070511,
+      "0.5": 0.1997956782579422,
+      "0.9": 0.31137174963951114,
+      "0.99": 0.3761827528476715,
+      "1": 0.3775804340839386
+    },
+    "raw_scores": {
+      "sofa": {
+        "0": 2.556353540401601e-18,
+        "0.5": 5.388259212308539e-06,
+        "0.9": 0.0005146016229003304,
+        "0.99": 0.011469393809799073,
+        "1": 0.5450148437588225
+      },
+      "chair": {
+        "0": 4.6724233377274006e-18,
+        "0.5": 1.3950879530060602e-05,
+        "0.9": 0.001577577813887069,
+        "0.99": 0.02439975274010213,
+        "1": 0.5392723063725307
+      },
+      "table": {
+        "0": 3.4051817173434556e-18,
+        "0.5": 1.5053662721505462e-05,
+        "0.9": 0.001328570626189166,
+        "0.99": 0.018949059782484408,
+        "1": 0.47733250721186427
+      },
+      "bed": {
+        "0": 2.0654180227448323e-18,
+        "0.5": 6.879300305280257e-06,
+        "0.9": 0.0005180781938380014,
+        "0.99": 0.008470478961911236,
+        "1": 0.6754495194824712
+      },
+      "desk": {
+        "0": 5.115489524062742e-18,
+        "0.5": 1.834879811124572e-05,
+        "0.9": 0.0015486468158603462,
+        "0.99": 0.020026719133979572,
+        "1": 0.5779047175858848
+      },
+      "cabinet": {
+        "0": 3.200483352361037e-18,
+        "0.5": 1.6742685017807977e-05,
+        "0.9": 0.0013679800889964612,
+        "0.99": 0.01788266301476428,
+        "1": 0.32521240740995894
+      },
+      "lamp": {
+        "0": 4.4257701214676166e-18,
+        "0.5": 1.2603003388785388e-05,
+        "0.9": 0.0014068953099792426,
+        "0.99": 0.021697325570698717,
+        "1": 0.5838297641535082
+      }
+    },
+    "raw_chair": 70
+  },
+  "11B": {
+    "headline": {
+      "precision": 0.6428571428571429,
+      "recall": 0.7377049180327869,
+      "ap50": 0.7931012032030762,
+      "ap75": 0.6066952977844067,
+      "tp": 45,
+      "fp": 25,
+      "fn": 16
+    },
+    "classes": {
+      "sofa": {
+        "tp": 11,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9166666666666666,
+        "recall": 0.8461538461538461,
+        "ap50": 0.900990099009901,
+        "ap75": 0.7623762376237624,
+        "duplicate_fp": 0,
+        "mean_matched_iou": 0.88139708033555,
+        "unknown_unmatched": 266
+      },
+      "chair": {
+        "tp": 27,
+        "fp": 19,
+        "fn": 12,
+        "precision": 0.5869565217391305,
+        "recall": 0.6923076923076923,
+        "ap50": 0.6842541046587338,
+        "ap75": 0.40990201782281,
+        "duplicate_fp": 1,
+        "mean_matched_iou": 0.8290884808273719,
+        "unknown_unmatched": 570
+      },
+      "table": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 499
+      },
+      "bed": {
+        "tp": 7,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.5833333333333334,
+        "recall": 0.7777777777777778,
+        "ap50": 0.794059405940594,
+        "ap75": 0.6478076379066479,
+        "duplicate_fp": 0,
+        "mean_matched_iou": 0.8786225566742453,
+        "unknown_unmatched": 60
+      },
+      "desk": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 990
+      },
+      "cabinet": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 863
+      },
+      "lamp": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "ap50": null,
+        "ap75": null,
+        "duplicate_fp": 0,
+        "mean_matched_iou": null,
+        "unknown_unmatched": 1562
+      }
+    },
+    "matched": {
+      "threshold": 0.2504015564918518,
+      "precision": 0.8113207547169812,
+      "recall": 0.7049180327868853,
+      "tp": 43,
+      "fp": 10
+    },
+    "unknown": {
+      "sofa": 27,
+      "chair": 24,
+      "table": 32,
+      "bed": 4,
+      "desk": 22,
+      "cabinet": 59,
+      "lamp": 56
+    },
+    "diagnostics": {
+      "mixed_object_candidates": 16,
+      "fragmentation_candidates": 5,
+      "category_disagreement_candidates": 13
+    },
+    "post_count": 294,
+    "post_class": {
+      "sofa": 39,
+      "chair": 70,
+      "table": 32,
+      "bed": 16,
+      "desk": 22,
+      "cabinet": 59,
+      "lamp": 56
+    },
+    "raw_top_count": 339,
+    "post_scores": {
+      "0": 0.1505708396434784,
+      "0.5": 0.25139686465263367,
+      "0.9": 0.5020103394985198,
+      "0.99": 0.6854121196269986,
+      "1": 0.7452988028526306
+    },
+    "tp_scores": {
+      "0": 0.17763568460941315,
+      "0.5": 0.5057106614112854,
+      "0.9": 0.6657730579376221,
+      "0.99": 0.7433715033531189,
+      "1": 0.7452988028526306
+    },
+    "fp_scores": {
+      "0": 0.1505708396434784,
+      "0.5": 0.19528831541538239,
+      "0.9": 0.43277810215950013,
+      "0.99": 0.5995435619354248,
+      "1": 0.603669285774231
+    },
+    "raw_scores": {
+      "sofa": {
+        "0": 2.5062589806728808e-18,
+        "0.5": 5.29382148124272e-06,
+        "0.9": 0.000506763125080157,
+        "0.99": 0.011341248355012701,
+        "1": 0.5418968880339906
+      },
+      "chair": {
+        "0": 3.60146253794977e-18,
+        "0.5": 1.3179836507157385e-05,
+        "0.9": 0.0012693035042086471,
+        "0.99": 0.02089378789589467,
+        "1": 0.7452988210195269
+      },
+      "table": {
+        "0": 3.4708332002607796e-18,
+        "0.5": 1.5330463424438076e-05,
+        "0.9": 0.0013477703320297534,
+        "0.99": 0.019188873868981306,
+        "1": 0.4801205527630552
+      },
+      "bed": {
+        "0": 2.0227821658119206e-18,
+        "0.5": 6.749985708333007e-06,
+        "0.9": 0.0005097089070851165,
+        "0.99": 0.008360349277462492,
+        "1": 0.672371852545472
+      },
+      "desk": {
+        "0": 5.182328710428711e-18,
+        "0.5": 1.8562561166576856e-05,
+        "0.9": 0.0015640006817093976,
+        "0.99": 0.020140378791929682,
+        "1": 0.5784872395014091
+      },
+      "cabinet": {
+        "0": 3.276093177264751e-18,
+        "0.5": 1.7100934923022872e-05,
+        "0.9": 0.0013915885753453333,
+        "0.99": 0.018143490218728738,
+        "1": 0.32786591365281076
+      },
+      "lamp": {
+        "0": 4.485975433311348e-18,
+        "0.5": 1.2754176524577711e-05,
+        "0.9": 0.0014208608384661929,
+        "0.99": 0.02189873733348309,
+        "1": 0.5856735462172101
+      }
+    },
+    "raw_chair": 91
+  },
+  "changes": {
+    "original": {
+      "recovered": [
+        {
+          "photo": "a96f962c147d1e5f",
+          "category": "chair",
+          "score": 0.4483032822608948,
+          "gt": 0,
+          "iou": 0.8459080769431854,
+          "box": null
+        },
+        {
+          "photo": "a96f962c147d1e5f",
+          "category": "chair",
+          "score": 0.4022773802280426,
+          "gt": 8,
+          "iou": 0.8452942206044447,
+          "box": null
+        },
+        {
+          "photo": "a96f962c147d1e5f",
+          "category": "chair",
+          "score": 0.3737236261367798,
+          "gt": 9,
+          "iou": 0.7740629000706128,
+          "box": null
+        }
+      ],
+      "lost": [],
+      "new_fp": [
+        {
+          "photo": "6b8ea9e11a8e775c",
+          "category": "chair",
+          "score": 0.16090406477451324,
+          "duplicate": false
+        },
+        {
+          "photo": "19d1729908d577f6",
+          "category": "chair",
+          "score": 0.18037503957748413,
+          "duplicate": false
+        },
+        {
+          "photo": "19d1729908d577f6",
+          "category": "chair",
+          "score": 0.17220480740070343,
+          "duplicate": false
+        },
+        {
+          "photo": "0d4668a71b41c8f1",
+          "category": "chair",
+          "score": 0.16384583711624146,
+          "duplicate": false
+        }
+      ],
+      "removed_fp": [
+        {
+          "photo": "6b8ea9e11a8e775c",
+          "category": "chair",
+          "score": 0.15678155422210693,
+          "duplicate": false
+        },
+        {
+          "photo": "6b8ea9e11a8e775c",
+          "category": "chair",
+          "score": 0.1905956268310547,
+          "duplicate": false
+        },
+        {
+          "photo": "6b8ea9e11a8e775c",
+          "category": "chair",
+          "score": 0.1638440638780594,
+          "duplicate": false
+        },
+        {
+          "photo": "0d4668a71b41c8f1",
+          "category": "chair",
+          "score": 0.1551121026277542,
+          "duplicate": false
+        }
+      ],
+      "common": 42,
+      "switched": 2,
+      "up75": 2,
+      "down75": 0
+    },
+    "11A": {
+      "recovered": [
+        {
+          "photo": "a96f962c147d1e5f",
+          "category": "chair",
+          "score": 0.4483032822608948,
+          "gt": 0,
+          "iou": 0.8459080769431854,
+          "box": null
+        },
+        {
+          "photo": "a96f962c147d1e5f",
+          "category": "chair",
+          "score": 0.4022773802280426,
+          "gt": 8,
+          "iou": 0.8452942206044447,
+          "box": null
+        },
+        {
+          "photo": "a96f962c147d1e5f",
+          "category": "chair",
+          "score": 0.3737236261367798,
+          "gt": 9,
+          "iou": 0.7740629000706128,
+          "box": null
+        }
+      ],
+      "lost": [],
+      "new_fp": [
+        {
+          "photo": "6b8ea9e11a8e775c",
+          "category": "chair",
+          "score": 0.16090406477451324,
+          "duplicate": false
+        },
+        {
+          "photo": "19d1729908d577f6",
+          "category": "chair",
+          "score": 0.18037503957748413,
+          "duplicate": false
+        },
+        {
+          "photo": "19d1729908d577f6",
+          "category": "chair",
+          "score": 0.17220480740070343,
+          "duplicate": false
+        },
+        {
+          "photo": "0d4668a71b41c8f1",
+          "category": "chair",
+          "score": 0.16384583711624146,
+          "duplicate": false
+        }
+      ],
+      "removed_fp": [
+        {
+          "photo": "6b8ea9e11a8e775c",
+          "category": "chair",
+          "score": 0.15838895738124847,
+          "duplicate": false
+        },
+        {
+          "photo": "6b8ea9e11a8e775c",
+          "category": "chair",
+          "score": 0.19263797998428345,
+          "duplicate": false
+        },
+        {
+          "photo": "6b8ea9e11a8e775c",
+          "category": "chair",
+          "score": 0.16562598943710327,
+          "duplicate": false
+        },
+        {
+          "photo": "0d4668a71b41c8f1",
+          "category": "chair",
+          "score": 0.15720850229263306,
+          "duplicate": false
+        }
+      ],
+      "common": 42,
+      "switched": 2,
+      "up75": 2,
+      "down75": 0
+    }
+  },
+  "chair_misses": [
+    {
+      "photo": "9f140b6c6ef8e309",
+      "gt": 5,
+      "queries": 77,
+      "original": {
+        "outcome": "competition",
+        "peak": 0.1778213786260127
+      },
+      "outside_score_bound": false,
+      "11A": {
+        "outcome": "competition",
+        "peak": 0.18012366962395673
+      },
+      "11B": {
+        "outcome": "competition",
+        "peak": 0.2139988321481296
+      }
+    },
+    {
+      "photo": "9f140b6c6ef8e309",
+      "gt": 6,
+      "queries": 1,
+      "original": {
+        "outcome": "below_threshold",
+        "peak": 0.07130286715874119
+      },
+      "outside_score_bound": false,
+      "11A": {
+        "outcome": "below_threshold",
+        "peak": 0.07235884514941604
+      },
+      "11B": {
+        "outcome": "below_threshold",
+        "peak": 0.09754106658793696
+      }
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "gt": 0,
+      "queries": 33,
+      "original": {
+        "outcome": "competition",
+        "peak": 0.2696179560637822
+      },
+      "outside_score_bound": false,
+      "11A": {
+        "outcome": "competition",
+        "peak": 0.27233871609664645
+      },
+      "11B": {
+        "outcome": "hit",
+        "peak": 0.44830325926922665
+      }
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "gt": 1,
+      "queries": 5,
+      "original": {
+        "outcome": "below_threshold",
+        "peak": 0.025462562615941778
+      },
+      "outside_score_bound": true,
+      "11A": {
+        "outcome": "below_threshold",
+        "peak": 0.02586153871874424
+      },
+      "11B": {
+        "outcome": "below_threshold",
+        "peak": 0.02908081929081273
+      }
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "gt": 2,
+      "queries": 19,
+      "original": {
+        "outcome": "below_threshold",
+        "peak": 0.1042578044202761
+      },
+      "outside_score_bound": false,
+      "11A": {
+        "outcome": "below_threshold",
+        "peak": 0.10586008468166833
+      },
+      "11B": {
+        "outcome": "below_threshold",
+        "peak": 0.13713191067505848
+      }
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "gt": 3,
+      "queries": 11,
+      "original": {
+        "outcome": "below_threshold",
+        "peak": 0.10545019833851269
+      },
+      "outside_score_bound": false,
+      "11A": {
+        "outcome": "below_threshold",
+        "peak": 0.1070540717155773
+      },
+      "11B": {
+        "outcome": "below_threshold",
+        "peak": 0.13137933696472465
+      }
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "gt": 4,
+      "queries": 2,
+      "original": {
+        "outcome": "below_threshold",
+        "peak": 0.004846244380802635
+      },
+      "outside_score_bound": true,
+      "11A": {
+        "outcome": "below_threshold",
+        "peak": 0.004948910959959754
+      },
+      "11B": {
+        "outcome": "below_threshold",
+        "peak": 0.008383901535655847
+      }
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "gt": 5,
+      "queries": 1,
+      "original": {
+        "outcome": "below_threshold",
+        "peak": 0.039525562432299516
+      },
+      "outside_score_bound": true,
+      "11A": {
+        "outcome": "below_threshold",
+        "peak": 0.04017237235823753
+      },
+      "11B": {
+        "outcome": "below_threshold",
+        "peak": 0.0231442511885408
+      }
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "gt": 6,
+      "queries": 4,
+      "original": {
+        "outcome": "below_threshold",
+        "peak": 0.0023324647054209875
+      },
+      "outside_score_bound": true,
+      "11A": {
+        "outcome": "below_threshold",
+        "peak": 0.0023812367718343418
+      },
+      "11B": {
+        "outcome": "below_threshold",
+        "peak": 0.0029556409488828953
+      }
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "gt": 7,
+      "queries": 83,
+      "original": {
+        "outcome": "competition",
+        "peak": 0.1550129886963906
+      },
+      "outside_score_bound": false,
+      "11A": {
+        "outcome": "competition",
+        "peak": 0.15682810076101664
+      },
+      "11B": {
+        "outcome": "competition",
+        "peak": 0.2238527402745549
+      }
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "gt": 8,
+      "queries": 121,
+      "original": {
+        "outcome": "competition",
+        "peak": 0.24589180843565475
+      },
+      "outside_score_bound": false,
+      "11A": {
+        "outcome": "competition",
+        "peak": 0.24902010604184333
+      },
+      "11B": {
+        "outcome": "hit",
+        "peak": 0.40227735177539153
+      }
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "gt": 9,
+      "queries": 35,
+      "original": {
+        "outcome": "competition",
+        "peak": 0.23040126796015484
+      },
+      "outside_score_bound": false,
+      "11A": {
+        "outcome": "competition",
+        "peak": 0.23358210783282787
+      },
+      "11B": {
+        "outcome": "hit",
+        "peak": 0.3737236358045396
+      }
+    },
+    {
+      "photo": "a96f962c147d1e5f",
+      "gt": 10,
+      "queries": 9,
+      "original": {
+        "outcome": "competition",
+        "peak": 0.16827114783383038
+      },
+      "outside_score_bound": false,
+      "11A": {
+        "outcome": "competition",
+        "peak": 0.17051111901771285
+      },
+      "11B": {
+        "outcome": "competition",
+        "peak": 0.22295711769951024
+      }
+    },
+    {
+      "photo": "39765d302281a4b5",
+      "gt": 0,
+      "queries": 14,
+      "original": {
+        "outcome": "below_threshold",
+        "peak": 0.06588235546467254
+      },
+      "outside_score_bound": false,
+      "11A": {
+        "outcome": "below_threshold",
+        "peak": 0.06702837068240283
+      },
+      "11B": {
+        "outcome": "below_threshold",
+        "peak": 0.06132483415013367
+      }
+    },
+    {
+      "photo": "08ed526045badd53",
+      "gt": 3,
+      "queries": 4,
+      "original": {
+        "outcome": "below_threshold",
+        "peak": 0.031878613785041476
+      },
+      "outside_score_bound": true,
+      "11A": {
+        "outcome": "below_threshold",
+        "peak": 0.0324973700386021
+      },
+      "11B": {
+        "outcome": "below_threshold",
+        "peak": 0.05440819805146577
+      }
+    }
+  ],
+  "checkpoint": "aed0112cf7fbacc61dbf45c629a6985e114ed1d1bfb18626ca22f2dcc2aa6897"
+}
