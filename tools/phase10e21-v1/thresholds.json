@@ -1,0 +1,479 @@
+{
+  "764252": {
+    "0.30": {
+      "best": {
+        "query": 1583,
+        "iou": 0.9056457143533959,
+        "score": 0.4841189682483673,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    },
+    "0.50": {
+      "best": {
+        "query": 1583,
+        "iou": 0.9056457143533959,
+        "score": 0.4841189682483673,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    },
+    "0.75": {
+      "best": {
+        "query": 1583,
+        "iou": 0.9056457143533959,
+        "score": 0.4841189682483673,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    }
+  },
+  "814271": {
+    "0.30": {
+      "best": {
+        "query": 2175,
+        "iou": 0.8721628692013406,
+        "score": 0.5007137656211853,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "hit"
+      }
+    },
+    "0.50": {
+      "best": {
+        "query": 2175,
+        "iou": 0.8721628692013406,
+        "score": 0.5007137656211853,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "hit"
+      }
+    },
+    "0.75": {
+      "best": {
+        "query": 2175,
+        "iou": 0.8721628692013406,
+        "score": 0.5007137656211853,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "hit"
+      }
+    }
+  },
+  "156540": {
+    "0.30": {
+      "best": {
+        "query": 1956,
+        "iou": 0.7454216150301353,
+        "score": 0.5123458504676819,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "hit"
+      }
+    },
+    "0.50": {
+      "best": {
+        "query": 1956,
+        "iou": 0.7454216150301353,
+        "score": 0.5123458504676819,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "hit"
+      }
+    },
+    "0.75": {
+      "best": {
+        "query": 1704,
+        "iou": 0.7779316627649496,
+        "score": 0.10357685387134552,
+        "kept": false,
+        "suppressed_by": 1956,
+        "suppression_iou": 0.5644519889344917
+      },
+      "mechanisms": {
+        "0.05": "D",
+        "0.10": "D",
+        "0.15": "B",
+        "0.30": "B",
+        "0.50": "B"
+      }
+    }
+  },
+  "999899": {
+    "0.30": {
+      "best": {
+        "query": 1104,
+        "iou": 0.9210732347042372,
+        "score": 0.325969398021698,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    },
+    "0.50": {
+      "best": {
+        "query": 1104,
+        "iou": 0.9210732347042372,
+        "score": 0.325969398021698,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    },
+    "0.75": {
+      "best": {
+        "query": 1104,
+        "iou": 0.9210732347042372,
+        "score": 0.325969398021698,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    }
+  },
+  "999901": {
+    "0.30": {
+      "best": {
+        "query": 1221,
+        "iou": 0.941402251737222,
+        "score": 0.3232753276824951,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    },
+    "0.50": {
+      "best": {
+        "query": 1221,
+        "iou": 0.941402251737222,
+        "score": 0.3232753276824951,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    },
+    "0.75": {
+      "best": {
+        "query": 1221,
+        "iou": 0.941402251737222,
+        "score": 0.3232753276824951,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    }
+  },
+  "351748": {
+    "0.30": {
+      "best": {
+        "query": 1897,
+        "iou": 0.9542916353521477,
+        "score": 0.5950548052787781,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "hit"
+      }
+    },
+    "0.50": {
+      "best": {
+        "query": 1897,
+        "iou": 0.9542916353521477,
+        "score": 0.5950548052787781,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "hit"
+      }
+    },
+    "0.75": {
+      "best": {
+        "query": 1897,
+        "iou": 0.9542916353521477,
+        "score": 0.5950548052787781,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "hit"
+      }
+    }
+  },
+  "854743": {
+    "0.30": {
+      "best": {
+        "query": 1468,
+        "iou": 0.9514361719185892,
+        "score": 0.5646060109138489,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "hit"
+      }
+    },
+    "0.50": {
+      "best": {
+        "query": 1468,
+        "iou": 0.9514361719185892,
+        "score": 0.5646060109138489,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "hit"
+      }
+    },
+    "0.75": {
+      "best": {
+        "query": 1468,
+        "iou": 0.9514361719185892,
+        "score": 0.5646060109138489,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "hit"
+      }
+    }
+  },
+  "37748": {
+    "0.30": {
+      "best": {
+        "query": 1817,
+        "iou": 0.9782607143416365,
+        "score": 0.4943488836288452,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    },
+    "0.50": {
+      "best": {
+        "query": 1817,
+        "iou": 0.9782607143416365,
+        "score": 0.4943488836288452,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    },
+    "0.75": {
+      "best": {
+        "query": 1817,
+        "iou": 0.9782607143416365,
+        "score": 0.4943488836288452,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    }
+  },
+  "952952": {
+    "0.30": {
+      "best": {
+        "query": 407,
+        "iou": 0.9434701451107147,
+        "score": 0.4613255262374878,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    },
+    "0.50": {
+      "best": {
+        "query": 407,
+        "iou": 0.9434701451107147,
+        "score": 0.4613255262374878,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    },
+    "0.75": {
+      "best": {
+        "query": 407,
+        "iou": 0.9434701451107147,
+        "score": 0.4613255262374878,
+        "kept": true,
+        "suppressed_by": null,
+        "suppression_iou": null
+      },
+      "mechanisms": {
+        "0.05": "hit",
+        "0.10": "hit",
+        "0.15": "hit",
+        "0.30": "hit",
+        "0.50": "B"
+      }
+    }
+  }
+}
