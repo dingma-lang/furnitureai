@@ -1,0 +1,30 @@
+{
+  "parent": "e34d8d71165c64fb3d7f93c8e27682d8c927ad0a",
+  "detector": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+  "adapter": "aed0112cf7fbacc61dbf45c629a6985e114ed1d1bfb18626ca22f2dcc2aa6897",
+  "masks": "56da7a7e9a902f46381831885a48380510b1fe8be9e16087815fba5ecb43b3aa",
+  "min_groups_per_direction": 3,
+  "margin": 0.25,
+  "scope": "Phase 11B optimization photos only. Compare original and frozen 11B on the identical query. One term per positive object, equal group weight per direction.",
+  "identity": "Use active native boxes. Require 11B competition geometry: IoU >=0.75, all other targets below 0.25, no ignored or ambiguous IoU >=0.30. Do not suppress Chair on any overlap with restricted or potential seating, including other Chairs or stools. Exclude conflicting query assignments.",
+  "chair": "11B Sofa winner at 0.15 or above on a Chair, including pre-NMS errors. Report original and weak raw votes separately.",
+  "sofa": "11B Chair winner at 0.15 or above on a Sofa, or original Sofa winner at 0.15 or above with margin erosion >=0.25 logits or erosion into the 0.25 margin.",
+  "configuration": {
+    "initial": "Zero 512-vector inside the existing 11B Chair tanh. Immutable pretrained detector, geometry, remaining logits and 11B weights.",
+    "objective": "Existing group-balanced 11B loss plus 0.5 times the mean of the two group-balanced softplus(0.25 - correct class margin) terms plus 0.5 times mean squared Chair-logit drift from 11B.",
+    "optimizer": "AdamW",
+    "lr": 0.0001,
+    "betas": [0.9, 0.999],
+    "eps": 1e-8,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "seed": 120301,
+    "epochs": 5,
+    "updates_per_epoch": 1,
+    "endpoint": 5
+  },
+  "max_gpu_seconds": 180,
+  "max_gpu_allocated": 6979321856,
+  "max_private_bytes": 134217728,
+  "max_detector_forwards": 0
+}

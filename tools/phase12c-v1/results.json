@@ -1,0 +1,589 @@
+{
+  "history": {
+    "phase12b_files": 525,
+    "phase12b": "f1f76b3ca44d0284991faba8e557de56ff45cbfd62b6509ad52ff62a328bc2e6",
+    "phase12a": "c33c3c87cd7e8b96ca1f8f15f576b25ba19c3ad6f43ed97cbd1a108b6666619e",
+    "masks": "56da7a7e9a902f46381831885a48380510b1fe8be9e16087815fba5ecb43b3aa",
+    "checkpoint": "aed0112cf7fbacc61dbf45c629a6985e114ed1d1bfb18626ca22f2dcc2aa6897",
+    "split": "3bcb0853063aa342e997b67d9e4608a5d399a2f83bdb2ae177e0be3f214763b5",
+    "original": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+    "semantic": "93f251d6e489a5ef317e3130f2a49a280fea05b627b70b34a7a1ca1b4637ebca"
+  },
+  "plan": "4fdd67667ab03b5b18ab8763f63bac5118f2bf299f1e0076f411ec08f1d9235b",
+  "evidence_code": "058d48b9d1a3926f06c0e47e9945733818aef95746a5af667e22222fa7ed73be",
+  "audit_sha256": "44d7bcb788ec106f7584e8f743631c45154b84d7016b8ebc566873ee3111cc4a",
+  "max_cpu_difference": 3.814697265625e-06,
+  "summary": {
+    "chair": {
+      "native": [
+        88,
+        33,
+        31
+      ],
+      "precise": [
+        81,
+        33,
+        31
+      ],
+      "original": {
+        "raw": [
+          8,
+          7,
+          7
+        ],
+        "active": [
+          7,
+          6,
+          6
+        ],
+        "kept": [
+          7,
+          6,
+          6
+        ],
+        "correct": [
+          70,
+          31,
+          29
+        ],
+        "only_wrong": [
+          5,
+          5,
+          5
+        ]
+      },
+      "adapter": {
+        "raw": [
+          7,
+          5,
+          5
+        ],
+        "active": [
+          4,
+          4,
+          4
+        ],
+        "kept": [
+          4,
+          4,
+          4
+        ],
+        "correct": [
+          74,
+          32,
+          30
+        ],
+        "only_wrong": [
+          3,
+          3,
+          3
+        ]
+      },
+      "wrong": [
+        4,
+        4,
+        4
+      ],
+      "qualified_wrong": [
+        1,
+        1,
+        1
+      ],
+      "eroded": [
+        0,
+        0,
+        0
+      ],
+      "qualified_eroded": [
+        0,
+        0,
+        0
+      ],
+      "informative": [
+        1,
+        1,
+        1
+      ],
+      "blockers": {
+        "other_sofa": 1,
+        "iou": 2,
+        "multiple_targets": 1
+      }
+    },
+    "sofa": {
+      "native": [
+        30,
+        25,
+        23
+      ],
+      "precise": [
+        30,
+        25,
+        23
+      ],
+      "original": {
+        "raw": [
+          23,
+          19,
+          17
+        ],
+        "active": [
+          2,
+          2,
+          2
+        ],
+        "kept": [
+          2,
+          2,
+          2
+        ],
+        "correct": [
+          25,
+          22,
+          21
+        ],
+        "only_wrong": [
+          1,
+          1,
+          1
+        ]
+      },
+      "adapter": {
+        "raw": [
+          25,
+          20,
+          18
+        ],
+        "active": [
+          3,
+          3,
+          3
+        ],
+        "kept": [
+          3,
+          3,
+          3
+        ],
+        "correct": [
+          25,
+          22,
+          21
+        ],
+        "only_wrong": [
+          1,
+          1,
+          1
+        ]
+      },
+      "wrong": [
+        3,
+        3,
+        3
+      ],
+      "qualified_wrong": [
+        0,
+        0,
+        0
+      ],
+      "eroded": [
+        8,
+        8,
+        8
+      ],
+      "qualified_eroded": [
+        0,
+        0,
+        0
+      ],
+      "informative": [
+        0,
+        0,
+        0
+      ],
+      "blockers": {
+        "restricted": 5,
+        "ambiguous": 1,
+        "iou": 5
+      }
+    }
+  },
+  "cases": [
+    {
+      "photo": "a17b6bd52738b35d",
+      "group": "e4cd048e2d58832a",
+      "target": "eb476b81cf526e52",
+      "label": "sofa",
+      "mask": false,
+      "selected": false,
+      "best_possible_margin": 3.068603515625,
+      "q": 2825,
+      "iou": 0.915212344465378,
+      "old": "sofa",
+      "new": "sofa",
+      "before": 2.068603515625,
+      "after": 1.6000372171401978,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "eroded",
+      "blocked": "restricted"
+    },
+    {
+      "photo": "585de0100afbb70f",
+      "group": "68ca9eb1d8457453",
+      "target": "726f3b24b531e9c4",
+      "label": "chair",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 0.541015625,
+      "q": 1160,
+      "iou": 0.8242746217058625,
+      "old": "sofa",
+      "new": "sofa",
+      "before": -0.458984375,
+      "after": -0.047284841537475586,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "wrong",
+      "blocked": "other_sofa"
+    },
+    {
+      "photo": "585de0100afbb70f",
+      "group": "68ca9eb1d8457453",
+      "target": "65ed04b71beccc59",
+      "label": "sofa",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 1.28515625,
+      "q": 1688,
+      "iou": 0.9002081496787633,
+      "old": "sofa",
+      "new": "sofa",
+      "before": 0.28515625,
+      "after": 0.15023350715637207,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "eroded",
+      "blocked": "restricted"
+    },
+    {
+      "photo": "7b20c64bb1df79b9",
+      "group": "11314dcf60805ae4",
+      "target": "9ec0f5c677f5c4d3",
+      "label": "sofa",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 4.474609375,
+      "q": 1943,
+      "iou": 0.9526827109200535,
+      "old": "sofa",
+      "new": "sofa",
+      "before": 3.474609375,
+      "after": 3.2211451530456543,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "eroded",
+      "blocked": "ambiguous"
+    },
+    {
+      "photo": "45b8c5399a2e6b1b",
+      "group": "b1a3245ead5a5137",
+      "target": "231e9e4ab24c24f5",
+      "label": "sofa",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 2.26708984375,
+      "q": 2381,
+      "iou": 0.5381664644915111,
+      "old": "sofa",
+      "new": "sofa",
+      "before": 1.26708984375,
+      "after": 0.9288402795791626,
+      "original_kept": false,
+      "kept": false,
+      "evidence": "eroded",
+      "blocked": "iou"
+    },
+    {
+      "photo": "45b8c5399a2e6b1b",
+      "group": "b1a3245ead5a5137",
+      "target": "2fbce724ef14da53",
+      "label": "chair",
+      "mask": true,
+      "selected": true,
+      "best_possible_margin": -0.93603515625,
+      "q": 1358,
+      "iou": 0.8697612696673389,
+      "old": "sofa",
+      "new": "sofa",
+      "before": -1.93603515625,
+      "after": -1.6557142734527588,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "wrong",
+      "blocked": null
+    },
+    {
+      "photo": "92384a84085e58c4",
+      "group": "3880504aea6c83d7",
+      "target": "ae9a42f6faaa478d",
+      "label": "sofa",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 0.69482421875,
+      "q": 1435,
+      "iou": 0.5130027532536237,
+      "old": "chair",
+      "new": "chair",
+      "before": -0.30517578125,
+      "after": -0.8162727355957031,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "wrong",
+      "blocked": "iou"
+    },
+    {
+      "photo": "92384a84085e58c4",
+      "group": "3880504aea6c83d7",
+      "target": "a35c37dbe0c1baf5",
+      "label": "chair",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 0.6279296875,
+      "q": 1189,
+      "iou": 0.5830115815441689,
+      "old": "sofa",
+      "new": "sofa",
+      "before": -0.3720703125,
+      "after": -0.8231973648071289,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "wrong",
+      "blocked": "iou"
+    },
+    {
+      "photo": "dbfbb8e8b7ec007a",
+      "group": "a9aae10dba626f9c",
+      "target": "a5d449a325d1c9e0",
+      "label": "sofa",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 1.228515625,
+      "q": 1647,
+      "iou": 0.5432751261963912,
+      "old": null,
+      "new": "chair",
+      "before": 0.228515625,
+      "after": -0.273284912109375,
+      "original_kept": false,
+      "kept": true,
+      "evidence": "wrong",
+      "blocked": "iou"
+    },
+    {
+      "photo": "4808a622d11e08e9",
+      "group": "f65e3efabe42fe69",
+      "target": "ebc8e730f722093d",
+      "label": "sofa",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 1.98828125,
+      "q": 1346,
+      "iou": 0.6756878095535673,
+      "old": "sofa",
+      "new": "sofa",
+      "before": 0.98828125,
+      "after": 0.3881685733795166,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "eroded",
+      "blocked": "iou"
+    },
+    {
+      "photo": "ef2d275e083233d2",
+      "group": "945c5896e906904d",
+      "target": "3bb6260f558739a3",
+      "label": "sofa",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": -0.5810546875,
+      "q": 1239,
+      "iou": 0.8963791173888874,
+      "old": "chair",
+      "new": "chair",
+      "before": -1.5810546875,
+      "after": -2.4260525703430176,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "wrong",
+      "blocked": "restricted"
+    },
+    {
+      "photo": "c3e5652070c6b8bc",
+      "group": "0c13081b61f3778d",
+      "target": "38e4146fea5e1a58",
+      "label": "sofa",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 2.458984375,
+      "q": 1673,
+      "iou": 0.9587944465226769,
+      "old": "sofa",
+      "new": "sofa",
+      "before": 1.458984375,
+      "after": 0.8566641807556152,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "eroded",
+      "blocked": "restricted"
+    },
+    {
+      "photo": "c3e5652070c6b8bc",
+      "group": "0c13081b61f3778d",
+      "target": "5d84fbaabcf40f87",
+      "label": "chair",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 0.9912109375,
+      "q": 1240,
+      "iou": 0.9200892182046171,
+      "old": "sofa",
+      "new": "chair",
+      "before": -0.0087890625,
+      "after": 0.8929154276847839,
+      "original_kept": true,
+      "kept": true,
+      "evidence": null,
+      "blocked": "ambiguous"
+    },
+    {
+      "photo": "b4a917e3f33be7f3",
+      "group": "60b2760f25442bcb",
+      "target": "c0eb7a0e9f66fb96",
+      "label": "chair",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 0.388671875,
+      "q": 663,
+      "iou": 0.7900545681719864,
+      "old": "sofa",
+      "new": "sofa",
+      "before": -0.611328125,
+      "after": -0.6101870536804199,
+      "original_kept": false,
+      "kept": false,
+      "evidence": "wrong",
+      "blocked": "multiple_targets"
+    },
+    {
+      "photo": "b4a917e3f33be7f3",
+      "group": "60b2760f25442bcb",
+      "target": "c0eb7a0e9f66fb96",
+      "label": "chair",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 0.3955078125,
+      "q": 725,
+      "iou": 0.6420746246281608,
+      "old": "sofa",
+      "new": "sofa",
+      "before": -0.6044921875,
+      "after": -0.3107948303222656,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "wrong",
+      "blocked": "iou"
+    },
+    {
+      "photo": "b4a917e3f33be7f3",
+      "group": "60b2760f25442bcb",
+      "target": "2809151b5bdd6eb5",
+      "label": "chair",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 0.76171875,
+      "q": 927,
+      "iou": 0.6639121750185424,
+      "old": "sofa",
+      "new": "chair",
+      "before": -0.23828125,
+      "after": 0.3636043071746826,
+      "original_kept": true,
+      "kept": false,
+      "evidence": null,
+      "blocked": "iou"
+    },
+    {
+      "photo": "6d1e76aad8c4fbed",
+      "group": "7613c9f12f330faf",
+      "target": "60881b8cbc8c8d94",
+      "label": "chair",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 0.478515625,
+      "q": 1292,
+      "iou": 0.9388476536781816,
+      "old": "sofa",
+      "new": "chair",
+      "before": -0.521484375,
+      "after": 0.2591148614883423,
+      "original_kept": true,
+      "kept": true,
+      "evidence": null,
+      "blocked": null
+    },
+    {
+      "photo": "1c23c30f08dbe919",
+      "group": "c53e286edae1a97e",
+      "target": "737272bc0d86889b",
+      "label": "sofa",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 1.43359375,
+      "q": 1243,
+      "iou": 0.8668379657680029,
+      "old": "sofa",
+      "new": "sofa",
+      "before": 0.43359375,
+      "after": 0.2084897756576538,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "eroded",
+      "blocked": "restricted"
+    },
+    {
+      "photo": "e39c1306d55ad4df",
+      "group": "3ddb976f3efb0e96",
+      "target": "f1d2e1c035a059f0",
+      "label": "sofa",
+      "mask": true,
+      "selected": false,
+      "best_possible_margin": 2.6871490478515625,
+      "q": 2016,
+      "iou": 0.6464840573671736,
+      "old": "sofa",
+      "new": "sofa",
+      "before": 1.6871490478515625,
+      "after": 1.4098098278045654,
+      "original_kept": true,
+      "kept": true,
+      "evidence": "eroded",
+      "blocked": "iou"
+    }
+  ],
+  "original_retained_sofa": {
+    "overlaps": 25,
+    "retained": 25,
+    "degraded": 12,
+    "material": 7
+  },
+  "masks": {
+    "chair": 66,
+    "sofa": 28
+  },
+  "decision": "insufficient_groups",
+  "epochs": 0,
+  "updates": 0,
+  "gpu_seconds": 0,
+  "forwards": 0,
+  "private_bytes": 135168
+}
