@@ -1,0 +1,532 @@
+{
+  "schema": "phase10e19-offline-evidence-v1",
+  "proposal_sha256": "1cce1b629c911f62d5c93beb7548ffa3fd7e649ae77b0c9312da2d50e6fae0b7",
+  "limits": {
+    "max_ids": 3,
+    "photo_bodies": 0,
+    "max_transfer_bytes": 2000000,
+    "max_storage_bytes": 8388608,
+    "maximum_evidence_requests_per_id": 1,
+    "stop_on_restriction": true
+  },
+  "access": {
+    "policy_url": "https://www.flickr.com/robots.txt",
+    "policy_checked": "2026-11-23T08:54:38.669053+00:00",
+    "policy_body_sha256": "596abe673cd61794959827e668ec2f1577bc8aafad8753867a41dfed710e1e8c",
+    "source_page_route": "closed",
+    "api_documentation": "https://raw.githubusercontent.com/flickr/flickr-sdk/main/README.md",
+    "api_documentation_retrieved": "2026-11-24T03:18:42.816810+00:00",
+    "api_documentation_sha256": "9c6dd9f5ae734a74f8198eefb9969ecee355ec86647c63861c192f9d71edab6c",
+    "api_key_required": true,
+    "credentials_inspected": false,
+    "intended_use_permission_documented": false,
+    "remote_requests": 0,
+    "reason": "No documented permitted API access or independently supplied grant for this scope."
+  },
+  "provider_transfer_bytes": 0,
+  "photo_bodies": 0,
+  "model_calls": 0,
+  "training_updates": 0,
+  "annotation_licence": "CC BY 4.0",
+  "annotation_frame": "original pixel XYWH boxes and XY polygon vertices",
+  "coco_source": {
+    "path": "data/coco/metadata/phase6b-v1/extracted/annotations/instances_train2017.json",
+    "sha256": "610fce4944abdeb15354cc765333805529359d12d88f2f711393ca586901d01d"
+  },
+  "lvis_source": {
+    "path": "data/lvis/metadata/phase7-v1/lvis_v1_train.json.zip",
+    "sha256": "334a4caa374030a7817cf050364525e910f7960f9b6968cef47cffbf3893f8ba"
+  },
+  "registry_token_counts": {
+    "inner_development": 38,
+    "optimization": 118,
+    "combined_train": 240,
+    "combined_development": 72,
+    "phase5_frozen_evaluation": 120,
+    "phase5_train": 120,
+    "phase5_development": 60,
+    "image_ids": 691,
+    "source_photo_ids": 286,
+    "previous_attempted_or_paused_ids": 844
+  },
+  "records": [
+    {
+      "coco_image_id": 141346,
+      "source_photo_id": "flickr-photo:5272477146",
+      "source_page_unrequested": "https://www.flickr.com/photo.gne?id=5272477146",
+      "object_url_unrequested": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000141346.jpg",
+      "native_image": {
+        "license": 4,
+        "file_name": "000000141346.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000141346.jpg",
+        "height": 427,
+        "width": 640,
+        "date_captured": "2013-11-21 23:50:03",
+        "flickr_url": "http://farm6.staticflickr.com/5242/5272477146_9a19b5353f_z.jpg",
+        "id": 141346
+      },
+      "metadata_licence_claim": {
+        "url": "http://creativecommons.org/licenses/by/2.0/",
+        "id": 4,
+        "name": "Attribution License"
+      },
+      "rights": {
+        "status": "B",
+        "reason": "COCO metadata claim only. No creator attribution or independent photo licence evidence.",
+        "prior_audit_utc": "2026-11-23T08:56:51.901964+00:00",
+        "photo_evidence_url": null,
+        "photo_evidence_retrieved_utc": null,
+        "creator_or_rights_holder": null,
+        "verified_licence": null,
+        "allowed_training_use": "unestablished",
+        "attribution": "Unfulfilled. Obtain creator credit, source, licence and notices, and record modifications.",
+        "known_id_matches": [],
+        "creator_and_capture_independence": "unknown",
+        "image_content_checked": false,
+        "visual_suitability": "unknown",
+        "acquisition_eligible": false,
+        "training_admitted": false
+      },
+      "native_name": "table_lamp",
+      "native_category_id": 1051,
+      "target_instances": [
+        {
+          "id": 511361,
+          "bbox_xywh": [
+            390.53,
+            161.32,
+            30.97,
+            69.01
+          ],
+          "mask_sha256": "7debe93dfe149ab309aa90eb26a13c3a955573940e224ddae0742298d709b91a",
+          "polygon_count": 1,
+          "annotation_sha256": "3be532fb26a60a36181f9d72d4a76d62c5329fe1e0c3ea47947fea02c6ed2fae",
+          "extent_discrepancy_pixels": 0.0
+        },
+        {
+          "id": 511362,
+          "bbox_xywh": [
+            94.41,
+            194.97,
+            22.24,
+            39.15
+          ],
+          "mask_sha256": "f1bb31109282d79981ede9061aec3034e629054725e18d4b626f40f075cca912",
+          "polygon_count": 1,
+          "annotation_sha256": "40e135faa8c2efd36c10526386df0fcf9ba1986f3fcb2d38e57baaa839d9175f",
+          "extent_discrepancy_pixels": 0.0
+        },
+        {
+          "id": 511363,
+          "bbox_xywh": [
+            138.27,
+            157.21,
+            33.94,
+            78.03
+          ],
+          "mask_sha256": "ddb58ca986ceb159beeac0d927837060e9e3bd7e275a24d90fb15e75f93b18ef",
+          "polygon_count": 1,
+          "annotation_sha256": "d5a7f9c2a0685c8d1c03cc4a013dcfac8fd395f290b558d09a4626023b44d07c",
+          "extent_discrepancy_pixels": 0.0
+        }
+      ],
+      "within_target_pairs": [
+        {
+          "ids": [
+            511361,
+            511362
+          ],
+          "bbox_iou": 0.0
+        },
+        {
+          "ids": [
+            511361,
+            511363
+          ],
+          "bbox_iou": 0.0
+        },
+        {
+          "ids": [
+            511362,
+            511363
+          ],
+          "bbox_iou": 0.0
+        }
+      ],
+      "cross_dataset_iou_ge_half": [],
+      "lvis_not_exhaustive_category_ids": [
+        351
+      ],
+      "lvis_neg_category_ids": [
+        965,
+        830,
+        1187,
+        28,
+        109,
+        36,
+        87,
+        802
+      ],
+      "native_target_nonexhaustive": false,
+      "physical_objects_distinct": null,
+      "full_project_completeness": "unknown",
+      "active": false,
+      "all_coco_instances_reconciled": 6,
+      "coco_furniture_ids": [
+        113266,
+        1933678,
+        1957262,
+        2224282,
+        2225047
+      ],
+      "lvis_shortlist_ids": [
+        511361,
+        511362,
+        511363,
+        511372,
+        511373,
+        511374,
+        511375
+      ]
+    },
+    {
+      "coco_image_id": 28281,
+      "source_photo_id": "flickr-photo:5187802452",
+      "source_page_unrequested": "https://www.flickr.com/photo.gne?id=5187802452",
+      "object_url_unrequested": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000028281.jpg",
+      "native_image": {
+        "license": 4,
+        "file_name": "000000028281.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000028281.jpg",
+        "height": 640,
+        "width": 480,
+        "date_captured": "2013-11-15 18:01:23",
+        "flickr_url": "http://farm2.staticflickr.com/1018/5187802452_0c721ddc6c_z.jpg",
+        "id": 28281
+      },
+      "metadata_licence_claim": {
+        "url": "http://creativecommons.org/licenses/by/2.0/",
+        "id": 4,
+        "name": "Attribution License"
+      },
+      "rights": {
+        "status": "B",
+        "reason": "COCO metadata claim only. No creator attribution or independent photo licence evidence.",
+        "prior_audit_utc": "2026-11-23T08:56:51.770949+00:00",
+        "photo_evidence_url": null,
+        "photo_evidence_retrieved_utc": null,
+        "creator_or_rights_holder": null,
+        "verified_licence": null,
+        "allowed_training_use": "unestablished",
+        "attribution": "Unfulfilled. Obtain creator credit, source, licence and notices, and record modifications.",
+        "known_id_matches": [],
+        "creator_and_capture_independence": "unknown",
+        "image_content_checked": false,
+        "visual_suitability": "unknown",
+        "acquisition_eligible": false,
+        "training_admitted": false
+      },
+      "native_name": "desk",
+      "native_category_id": 361,
+      "target_instances": [
+        {
+          "id": 718875,
+          "bbox_xywh": [
+            383.77,
+            263.83,
+            11.53,
+            73.0
+          ],
+          "mask_sha256": "2f93fe1c76333329178debe52803bc5686da223a24a528713a8e78b5de17b11b",
+          "polygon_count": 1,
+          "annotation_sha256": "4fb6ed53b698eab165cc3b4186f4000988c9da29e36830824723442f80383a0d",
+          "extent_discrepancy_pixels": 0.0
+        },
+        {
+          "id": 718876,
+          "bbox_xywh": [
+            0.25,
+            300.03,
+            329.46,
+            339.44
+          ],
+          "mask_sha256": "1997c14861b01bc35f9ded37f2ae9c4bb8e891ae3754bab1e9b152af5a644d3d",
+          "polygon_count": 15,
+          "annotation_sha256": "68cce3e2b678898c972d822160ba03d12cf2c6ba13ea95202393774404f73626",
+          "extent_discrepancy_pixels": 0.0
+        }
+      ],
+      "within_target_pairs": [
+        {
+          "ids": [
+            718875,
+            718876
+          ],
+          "bbox_iou": 0.0
+        }
+      ],
+      "cross_dataset_iou_ge_half": [
+        {
+          "lvis_id": 718876,
+          "coco_id": 393480,
+          "category": "dining table",
+          "bbox_iou": 0.953719
+        }
+      ],
+      "lvis_not_exhaustive_category_ids": [
+        194
+      ],
+      "lvis_neg_category_ids": [
+        192,
+        436,
+        1055,
+        1131,
+        1110,
+        1011,
+        251,
+        875
+      ],
+      "native_target_nonexhaustive": false,
+      "physical_objects_distinct": null,
+      "full_project_completeness": "unknown",
+      "active": false,
+      "all_coco_instances_reconciled": 7,
+      "coco_furniture_ids": [
+        384631,
+        393480,
+        2192172
+      ],
+      "lvis_shortlist_ids": [
+        718875,
+        718876,
+        718877,
+        718878
+      ]
+    },
+    {
+      "coco_image_id": 42492,
+      "source_photo_id": "flickr-photo:7375922896",
+      "source_page_unrequested": "https://www.flickr.com/photo.gne?id=7375922896",
+      "object_url_unrequested": "https://s3.amazonaws.com/images.cocodataset.org/train2017/000000042492.jpg",
+      "native_image": {
+        "license": 4,
+        "file_name": "000000042492.jpg",
+        "coco_url": "http://images.cocodataset.org/train2017/000000042492.jpg",
+        "height": 480,
+        "width": 640,
+        "date_captured": "2013-11-14 21:40:07",
+        "flickr_url": "http://farm8.staticflickr.com/7072/7375922896_3269245993_z.jpg",
+        "id": 42492
+      },
+      "metadata_licence_claim": {
+        "url": "http://creativecommons.org/licenses/by/2.0/",
+        "id": 4,
+        "name": "Attribution License"
+      },
+      "rights": {
+        "status": "B",
+        "reason": "COCO metadata claim only. No creator attribution or independent photo licence evidence.",
+        "prior_audit_utc": "2026-11-23T08:56:51.888274+00:00",
+        "photo_evidence_url": null,
+        "photo_evidence_retrieved_utc": null,
+        "creator_or_rights_holder": null,
+        "verified_licence": null,
+        "allowed_training_use": "unestablished",
+        "attribution": "Unfulfilled. Obtain creator credit, source, licence and notices, and record modifications.",
+        "known_id_matches": [],
+        "creator_and_capture_independence": "unknown",
+        "image_content_checked": false,
+        "visual_suitability": "unknown",
+        "acquisition_eligible": false,
+        "training_admitted": false
+      },
+      "native_name": "cabinet",
+      "native_category_id": 181,
+      "target_instances": [
+        {
+          "id": 253001,
+          "bbox_xywh": [
+            441.82,
+            34.32,
+            49.01,
+            125.44
+          ],
+          "mask_sha256": "0cb6fefb22b9bcc310fda6725ddf68b059231d514066212e1be866346476e546",
+          "polygon_count": 1,
+          "annotation_sha256": "872ce4f80ffbb5ac4939e504b3e1f265773bdc68eeb83dbe2ec656359324288a",
+          "extent_discrepancy_pixels": 0.0
+        },
+        {
+          "id": 253002,
+          "bbox_xywh": [
+            367.28,
+            94.41,
+            22.18,
+            37.05
+          ],
+          "mask_sha256": "01518a64454569354467515269aac445007d512c8067916c093e6888560496a4",
+          "polygon_count": 1,
+          "annotation_sha256": "2360b8958da1c60414a2f21363e22741dad8103c6d729d4a32864d34c012169a",
+          "extent_discrepancy_pixels": 0.0
+        },
+        {
+          "id": 253003,
+          "bbox_xywh": [
+            390.33,
+            36.75,
+            26.03,
+            95.75
+          ],
+          "mask_sha256": "a8dfc1a3019f5bd5eb07f944c75dfacf8e9c41d082f0fd64e900d99a33fafcae",
+          "polygon_count": 2,
+          "annotation_sha256": "3a3d149b685e9f78267a39777c41ccb6c08159ba22ee87683f6368db6f581e0e",
+          "extent_discrepancy_pixels": 0.0
+        },
+        {
+          "id": 253004,
+          "bbox_xywh": [
+            407.64,
+            231.72,
+            33.15,
+            25.66
+          ],
+          "mask_sha256": "89b20b8a7f5fc93c517935b55959b6668717e08bc232b57c04b08bfd63c5f1c0",
+          "polygon_count": 1,
+          "annotation_sha256": "8e87eec30cbde50170130e7f02ddad309a71cf7266daead8236b7b17b824c508",
+          "extent_discrepancy_pixels": 0.0
+        },
+        {
+          "id": 253005,
+          "bbox_xywh": [
+            405.38,
+            250.26,
+            34.29,
+            47.15
+          ],
+          "mask_sha256": "06573d88bfc3865bc0e3aa57b154c06a647113d0cb44e48fd8deac5dd2ab55e8",
+          "polygon_count": 1,
+          "annotation_sha256": "e8f0ef6c3c09f0b227768b896433e14848392c241923d895a2b8920d14aecd69",
+          "extent_discrepancy_pixels": 0.0
+        }
+      ],
+      "within_target_pairs": [
+        {
+          "ids": [
+            253001,
+            253002
+          ],
+          "bbox_iou": 0.0
+        },
+        {
+          "ids": [
+            253001,
+            253003
+          ],
+          "bbox_iou": 0.0
+        },
+        {
+          "ids": [
+            253001,
+            253004
+          ],
+          "bbox_iou": 0.0
+        },
+        {
+          "ids": [
+            253001,
+            253005
+          ],
+          "bbox_iou": 0.0
+        },
+        {
+          "ids": [
+            253002,
+            253003
+          ],
+          "bbox_iou": 0.0
+        },
+        {
+          "ids": [
+            253002,
+            253004
+          ],
+          "bbox_iou": 0.0
+        },
+        {
+          "ids": [
+            253002,
+            253005
+          ],
+          "bbox_iou": 0.0
+        },
+        {
+          "ids": [
+            253003,
+            253004
+          ],
+          "bbox_iou": 0.0
+        },
+        {
+          "ids": [
+            253003,
+            253005
+          ],
+          "bbox_iou": 0.0
+        },
+        {
+          "ids": [
+            253004,
+            253005
+          ],
+          "bbox_iou": 0.101839
+        }
+      ],
+      "cross_dataset_iou_ge_half": [],
+      "lvis_not_exhaustive_category_ids": [
+        181,
+        385,
+        1021
+      ],
+      "lvis_neg_category_ids": [
+        537,
+        1068,
+        1185,
+        301,
+        31,
+        1107,
+        400,
+        1084,
+        138,
+        252,
+        319,
+        1067
+      ],
+      "native_target_nonexhaustive": true,
+      "physical_objects_distinct": null,
+      "full_project_completeness": "unknown",
+      "active": false,
+      "all_coco_instances_reconciled": 15,
+      "coco_furniture_ids": [
+        122744,
+        1933058,
+        1934061,
+        1945949,
+        2194106
+      ],
+      "lvis_shortlist_ids": [
+        252997,
+        252998,
+        253001,
+        253002,
+        253003,
+        253004,
+        253005,
+        253011,
+        253012,
+        253013
+      ]
+    }
+  ],
+  "acquisition_ready_ids": [],
+  "training_labels_added": 0
+}
