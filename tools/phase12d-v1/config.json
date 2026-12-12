@@ -1,0 +1,21 @@
+{
+  "parent": "509da47700c90fc788532ee6ff10969fd3862f24",
+  "name": "phase12d-v1",
+  "seed": 120401,
+  "features": "512 frozen visual x16, 4 normalized xyxy, width and height, tanh(7 original logits / 6), winning 11B confidence",
+  "architecture": "526 to 1 affine sigmoid with zero weights and bias",
+  "precision": "float32",
+  "optimizer": "AdamW",
+  "lr": 0.001, "betas": [0.9, 0.999], "eps": 1e-8, "weight_decay": 0.01, "clip": 1.0,
+  "loss": "Smooth L1 visible bounding-box IoU", "beta": 0.1,
+  "epochs": 5, "endpoint": 5, "max_batches_per_epoch": 14,
+  "batch": "Shuffle groups and split into at most 14 batches. Average within instance then source group. Fixed batch denominator preserves equal group weight per epoch.",
+  "min_iou": 0.4, "min_mask_coverage": 0.55, "high_iou": 0.75,
+  "dedup_iou": 0.95, "max_per_instance": 32,
+  "min_instances": 12, "min_groups": 8, "min_target_sd": 0.05,
+  "query_scope": "Raw 11B Chair and Sofa winners with a unique registered same-category visible instance. No score cutoff. Reject other protected or restricted contact and unresolved identity. No background or amodal targets.",
+  "adjustment": "After category selection and before AP floor, NMS and operating cut. min(1, score*(0.75+0.5*quality)) for Chair and Sofa only.",
+  "score": 0.15, "floor": 0.001, "nms": 0.5, "cap": 300,
+  "max_gpu_seconds": 180, "max_allocated": 6979321856, "max_private_bytes": 134217728,
+  "max_updates": 70, "max_detector_forwards": 0
+}
