@@ -1,0 +1,30 @@
+{
+  "phase":"phase12f-v1",
+  "parent":"b11f430bad0b10454860d671d606f60b76a2538d",
+  "seed":120601,
+  "inference":"Phase 12B FP32 960 OWLv2, original 7 prompts and 9 fixed 11B Chair aliases, fp16 visual feature cache and frozen CPU fp32 Chair correction centered separately per view.",
+  "base":"e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+  "adapter":"aed0112cf7fbacc61dbf45c629a6985e114ed1d1bfb18626ca22f2dcc2aa6897",
+  "score":0.15,"nms":0.5,"floor":0.001,"cap":300,
+  "select":{
+    "anchor_min":0.025,"anchor_max":0.45,"min_short":14,"min_long":28,"max_aspect":6,
+    "padding_factor":2.0,"min_side":240,"min_fraction":0.40,"max_fraction":0.78,
+    "region_nms":0.45,"per_photo":3,
+    "preference":"Weak votes with no active counterpart, Chair/Sofa, high subthreshold score, ambiguity and small size. Select photos by supported object count, varied crop opportunities and relative difficulty, one per source group. Annotations never select crop positions."
+  },
+  "merge":{
+    "edge_fraction":0.025,"edge_pixels":6,"discount":0.8,"support":0.015,"support_iou":0.40,
+    "same_iou":0.35,"containment":0.70,"cross_iou":0.55,
+    "refine_min":0.58,"refine_below":0.35,"blend":0.35,"max_added":2,
+    "rule":"Use an interior vote from another scale, never a score increase on an active full detection. Blend only an isolated weak, non-border match. Preserve every active full query. Suppress duplicate additions and reject same-object category conflict. Retain full AP tail subject to standard NMS and cap."
+  },
+  "gate":{
+    "improved_groups":3,"meaningful_gain":0.05,"cross75_gain":0.02,
+    "max_lost":0,"min_net_hits75":0,"max_mean_iou_drop":0.005,
+    "max_count_growth":0.10,"max_new_duplicate_candidates":1,"max_new_fragment_candidates":1,
+    "max_new_scoped_negatives":0,"max_artificial_boundary_uses":0,
+    "definition":"A group needs a new same-class target match at .50, a common match improving at least .05 IoU, or a .75 crossing improving at least .02. Require registration and retention and at least as many improved groups as groups with material common-object regressions. Duplicate proxy counts surplus same-label overlaps at .50. Fragment proxy counts added small same-class inner boxes. All are diagnostics on incomplete labels."
+  },
+  "max_seconds":600,"max_allocated":6979321856,"max_bytes":2147483648,"max_forwards":156,
+  "photos":{"train":20,"diagnostic":13,"exposed":19}
+}
