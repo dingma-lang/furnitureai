@@ -1,0 +1,15 @@
+{
+  "phase":"phase12i-v1",
+  "parent":"17c4e62ed8009b7dff57fa67e581dcca1075b5b8",
+  "control_report":"ea9c3edfdfff376f19a4d4a15f64a88c49c36cda8c9e7e4a93599e78bfca7174",
+  "control_lock":"266db49bd4dbee65cc5829c3edd87238147a20d4b642297881faeb0d3f51bbbe",
+  "primary":"11B", "secondary":"12H reference after strict token and single-category qualification and historical NMS",
+  "score":0.15, "native_threshold":0.25, "text_threshold":0.25, "nms":0.50, "limit":300,
+  "association":0.65, "same_iou":0.35, "containment":0.70, "cross_iou":0.55,
+  "boundary":0.005, "max_additions":2,
+  "refine":"Mutually highest same-category IoU among active detections. Reject if another same-label or competing match passes the conflict rule on either detector, if a box is within the edge guard, or if replacement collides. Keep primary label, score and query. Ties have a rival, so abstain.",
+  "recover":"Consider only unassociated interior reference outputs. Reject against originals, replacements and prior additions. Use unmodified native score as an uncalibrated ranking heuristic. For both stages use descending secondary confidence, then ascending DINO query ID. Preserve primary order on score ties.",
+  "gate":{"lost50":0,"new_groups50":2,"net_gain_groups75":3,"new_scoped_chairs":0,"systematic_groups":2,
+    "definition":"At least two groups with newly matched .50 targets or at least three groups with net .75 gains and no net .75 loss overall. Zero .50 target losses. Stop for any new scoped Chair violation or repeated new duplicate, fragment or cross-label risks on previously correct objects in at least two groups per risk type. Ignored or protected overlap without evidence of harm stays unresolved."},
+  "forwards":55,"gpu_seconds":180,"allocated":6979321856,"disk":536870912
+}

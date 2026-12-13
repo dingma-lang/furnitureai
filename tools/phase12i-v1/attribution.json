@@ -1,0 +1,277 @@
+{
+  "diagnostic": {
+    "first_actions": {
+      "refined": 27,
+      "boundary": 37,
+      "crowded": 19,
+      "duplicate": 19,
+      "added": 12,
+      "competing": 6,
+      "limit": 1
+    },
+    "scored_fp_fragment_categories": {},
+    "records": [
+      {
+        "photo": "e2e11ce4ead776af",
+        "category": "chair",
+        "instance": 1,
+        "flagged_partial": true,
+        "secondary_only": [],
+        "lost": [
+          "75"
+        ],
+        "options": [
+          {
+            "q": 3,
+            "iou": 0.7161383703081639,
+            "action": "refined"
+          }
+        ],
+        "matched_ious_at_50": [
+          0.8127610244969357,
+          0.7161383703081639,
+          0.7161383703081639
+        ]
+      },
+      {
+        "photo": "a88b18ca480695ef",
+        "category": "chair",
+        "instance": 2,
+        "flagged_partial": false,
+        "secondary_only": [
+          "50"
+        ],
+        "lost": [],
+        "options": [
+          {
+            "q": 0,
+            "iou": 0.7251886742640039,
+            "action": "duplicate"
+          }
+        ],
+        "matched_ious_at_50": [
+          null,
+          0.7251886742640039,
+          null
+        ]
+      },
+      {
+        "photo": "2fa05fb087c0ac9a",
+        "category": "chair",
+        "instance": 1,
+        "flagged_partial": false,
+        "secondary_only": [
+          "50"
+        ],
+        "lost": [],
+        "options": [
+          {
+            "q": 7,
+            "iou": 0.6268613792741334,
+            "action": "duplicate"
+          }
+        ],
+        "matched_ious_at_50": [
+          null,
+          0.6268613792741334,
+          null
+        ]
+      },
+      {
+        "photo": "3ddf4ed4e626ecb3",
+        "category": "bed",
+        "instance": 0,
+        "flagged_partial": false,
+        "secondary_only": [
+          "50",
+          "75"
+        ],
+        "lost": [],
+        "options": [
+          {
+            "q": 22,
+            "iou": 0.8249651975607329,
+            "action": "boundary"
+          }
+        ],
+        "matched_ious_at_50": [
+          null,
+          0.8249651975607329,
+          null
+        ]
+      },
+      {
+        "photo": "3ddf4ed4e626ecb3",
+        "category": "bed",
+        "instance": 1,
+        "flagged_partial": false,
+        "secondary_only": [
+          "75"
+        ],
+        "lost": [],
+        "options": [
+          {
+            "q": 4,
+            "iou": 0.7960282942507824,
+            "action": "boundary"
+          }
+        ],
+        "matched_ious_at_50": [
+          0.7145170966876195,
+          0.7960282942507824,
+          0.7145170966876195
+        ]
+      }
+    ]
+  },
+  "exposed": {
+    "first_actions": {
+      "boundary": 47,
+      "crowded": 37,
+      "refined": 30,
+      "competing": 10,
+      "duplicate": 14,
+      "added": 9,
+      "limit": 2
+    },
+    "scored_fp_fragment_categories": {
+      "bed": 5,
+      "chair": 9,
+      "sofa": 1
+    },
+    "records": [
+      {
+        "photo": "3bbe66ac1c67d151",
+        "category": "bed",
+        "instance": 0,
+        "flagged_partial": true,
+        "secondary_only": [
+          "75"
+        ],
+        "lost": [],
+        "options": [
+          {
+            "q": 5,
+            "iou": 0.9775833051109393,
+            "action": "boundary"
+          }
+        ],
+        "matched_ious_at_50": [
+          0.7334017257823496,
+          0.9775833051109393,
+          0.7334017257823496
+        ]
+      },
+      {
+        "photo": "6b8ea9e11a8e775c",
+        "category": "chair",
+        "instance": 0,
+        "flagged_partial": true,
+        "secondary_only": [
+          "75"
+        ],
+        "lost": [],
+        "options": [
+          {
+            "q": 41,
+            "iou": 0.8815860179974654,
+            "action": "crowded"
+          }
+        ],
+        "matched_ious_at_50": [
+          0.6895908185272469,
+          0.8815860179974654,
+          0.6895908185272469
+        ]
+      },
+      {
+        "photo": "6b8ea9e11a8e775c",
+        "category": "chair",
+        "instance": 2,
+        "flagged_partial": true,
+        "secondary_only": [
+          "75"
+        ],
+        "lost": [],
+        "options": [
+          {
+            "q": 82,
+            "iou": 0.9696242499679654,
+            "action": "duplicate"
+          }
+        ],
+        "matched_ious_at_50": [
+          0.6061804078440869,
+          0.9696242499679654,
+          0.6061804078440869
+        ]
+      },
+      {
+        "photo": "9f140b6c6ef8e309",
+        "category": "chair",
+        "instance": 4,
+        "flagged_partial": false,
+        "secondary_only": [
+          "75"
+        ],
+        "lost": [],
+        "options": [
+          {
+            "q": 18,
+            "iou": 0.8532040706692382,
+            "action": "crowded"
+          }
+        ],
+        "matched_ious_at_50": [
+          0.7174372194883889,
+          0.8532040706692382,
+          0.7174372194883889
+        ]
+      },
+      {
+        "photo": "835e6d9ad9640ddf",
+        "category": "chair",
+        "instance": 0,
+        "flagged_partial": false,
+        "secondary_only": [
+          "75"
+        ],
+        "lost": [],
+        "options": [
+          {
+            "q": 11,
+            "iou": 0.7503026239159103,
+            "action": "refined"
+          }
+        ],
+        "matched_ious_at_50": [
+          0.7183376610021784,
+          0.7503026239159103,
+          0.7503026239159103
+        ]
+      },
+      {
+        "photo": "19d1729908d577f6",
+        "category": "chair",
+        "instance": 0,
+        "flagged_partial": false,
+        "secondary_only": [
+          "75"
+        ],
+        "lost": [],
+        "options": [
+          {
+            "q": 9,
+            "iou": 0.9434113112414937,
+            "action": "duplicate"
+          }
+        ],
+        "matched_ious_at_50": [
+          0.6725141302678924,
+          0.9434113112414937,
+          0.6725141302678924
+        ]
+      }
+    ]
+  }
+}

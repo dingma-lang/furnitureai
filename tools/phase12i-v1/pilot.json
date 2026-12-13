@@ -1,0 +1,3725 @@
+{
+  "arms": {
+    "11B": {
+      "hits50": 136,
+      "hits75": 107,
+      "partial_hits": 24,
+      "known_hits": {
+        "sofa": 25,
+        "chair": 74,
+        "table": 6,
+        "bed": 23,
+        "desk": 5,
+        "cabinet": 1,
+        "lamp": 2
+      },
+      "known_hits75": {
+        "chair": 59,
+        "sofa": 20,
+        "bed": 17,
+        "cabinet": 1,
+        "table": 4,
+        "desk": 4,
+        "lamp": 2
+      },
+      "known_targets": {
+        "chair": 88,
+        "bed": 24,
+        "table": 8,
+        "sofa": 30,
+        "cabinet": 1,
+        "desk": 5,
+        "lamp": 2
+      },
+      "detections": 666,
+      "outputs": {
+        "bed": 47,
+        "table": 93,
+        "chair": 178,
+        "lamp": 159,
+        "desk": 67,
+        "cabinet": 75,
+        "sofa": 47
+      },
+      "unscored": 530,
+      "unscored_by_category": {
+        "table": 87,
+        "chair": 104,
+        "bed": 24,
+        "lamp": 157,
+        "desk": 62,
+        "cabinet": 74,
+        "sofa": 22
+      },
+      "refinements": 0,
+      "duplicate_candidates": 5,
+      "fragment_candidates": 52,
+      "mean_iou": 0.8419938936322734,
+      "additions": 0,
+      "scoped_chair": 0
+    },
+    "reference": {
+      "hits50": 105,
+      "hits75": 91,
+      "partial_hits": 22,
+      "known_hits": {
+        "sofa": 21,
+        "chair": 55,
+        "bed": 22,
+        "desk": 4,
+        "cabinet": 1,
+        "lamp": 2
+      },
+      "known_hits75": {
+        "chair": 47,
+        "bed": 19,
+        "sofa": 18,
+        "cabinet": 1,
+        "desk": 4,
+        "lamp": 2
+      },
+      "known_targets": {
+        "chair": 88,
+        "bed": 24,
+        "table": 8,
+        "sofa": 30,
+        "cabinet": 1,
+        "desk": 5,
+        "lamp": 2
+      },
+      "detections": 425,
+      "outputs": {
+        "lamp": 115,
+        "chair": 89,
+        "cabinet": 84,
+        "desk": 69,
+        "table": 1,
+        "bed": 29,
+        "sofa": 38
+      },
+      "unscored": 320,
+      "unscored_by_category": {
+        "lamp": 113,
+        "cabinet": 83,
+        "chair": 34,
+        "desk": 65,
+        "table": 1,
+        "sofa": 17,
+        "bed": 7
+      },
+      "refinements": 0,
+      "duplicate_candidates": 2,
+      "fragment_candidates": 7,
+      "mean_iou": 0.8915323930971911,
+      "additions": 0,
+      "scoped_chair": 0
+    },
+    "12I": {
+      "hits50": 137,
+      "hits75": 109,
+      "partial_hits": 24,
+      "known_hits": {
+        "sofa": 25,
+        "chair": 75,
+        "table": 6,
+        "bed": 23,
+        "desk": 5,
+        "cabinet": 1,
+        "lamp": 2
+      },
+      "known_hits75": {
+        "chair": 58,
+        "sofa": 22,
+        "bed": 18,
+        "cabinet": 1,
+        "table": 4,
+        "desk": 4,
+        "lamp": 2
+      },
+      "known_targets": {
+        "chair": 88,
+        "bed": 24,
+        "table": 8,
+        "sofa": 30,
+        "cabinet": 1,
+        "desk": 5,
+        "lamp": 2
+      },
+      "detections": 698,
+      "outputs": {
+        "bed": 47,
+        "table": 93,
+        "chair": 182,
+        "lamp": 163,
+        "desk": 73,
+        "cabinet": 90,
+        "sofa": 50
+      },
+      "unscored": 561,
+      "unscored_by_category": {
+        "table": 87,
+        "chair": 107,
+        "bed": 24,
+        "lamp": 161,
+        "desk": 68,
+        "cabinet": 89,
+        "sofa": 25
+      },
+      "refinements": 101,
+      "duplicate_candidates": 5,
+      "fragment_candidates": 52,
+      "mean_iou": 0.8505361468460029,
+      "additions": 32,
+      "scoped_chair": 0
+    }
+  },
+  "vs_11B": {
+    "changes": {
+      "retained": 136,
+      "new": {
+        "chair": 1
+      },
+      "lost": {},
+      "recovered_objects": [
+        {
+          "photo": "81c442ae6c04c9be",
+          "label": "chair",
+          "instance": 0,
+          "q": 3607,
+          "iou": 0.6644211735437666,
+          "refined": false
+        }
+      ],
+      "lost_objects": [],
+      "refinement_recoveries": 0,
+      "previously_partial_kept": {
+        "chair": 14,
+        "bed": 8,
+        "sofa": 2
+      },
+      "partial_lost": {},
+      "partial_new": {},
+      "retained75": 106,
+      "new75": {
+        "bed": 1,
+        "sofa": 2
+      },
+      "lost75": {
+        "chair": 1
+      },
+      "better_iou": 20,
+      "worse_iou": 8,
+      "mean_shared_iou_change": 0.009910745664481269,
+      "outputs_added": {
+        "lamp": 4,
+        "desk": 6,
+        "chair": 4,
+        "sofa": 3,
+        "cabinet": 15
+      },
+      "outputs_removed": {},
+      "unscored_added": {
+        "lamp": 4,
+        "desk": 6,
+        "chair": 3,
+        "sofa": 3,
+        "cabinet": 15
+      },
+      "unscored_removed": {},
+      "duplicate_candidates_added": {},
+      "duplicate_candidates_removed": {},
+      "fragment_candidates_added": {},
+      "fragment_candidates_removed": {},
+      "addition_recoveries": 1,
+      "retained_with_addition": 0,
+      "unscored_additions": {
+        "lamp": 4,
+        "desk": 6,
+        "chair": 3,
+        "sofa": 3,
+        "cabinet": 15
+      }
+    },
+    "frames": [
+      {
+        "photo": "79aedb5ad050a842",
+        "group": "3d1841f5116d9615",
+        "counts": [
+          [
+            4,
+            4,
+            6,
+            3,
+            0,
+            0,
+            2
+          ],
+          [
+            4,
+            4,
+            6,
+            3,
+            0,
+            0,
+            2
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "98bf2657925e910a",
+        "group": "95266f35538fdc70",
+        "counts": [
+          [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "da0c19b32f3e9b22",
+        "group": "1da0ca7766902c0f",
+        "counts": [
+          [
+            8,
+            5,
+            19,
+            4,
+            0,
+            3,
+            11
+          ],
+          [
+            8,
+            5,
+            20,
+            4,
+            0,
+            3,
+            12
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "7d5e26195169c9ee",
+        "group": "81e10d7d0d95087f",
+        "counts": [
+          [
+            1,
+            0,
+            18,
+            1,
+            0,
+            0,
+            17
+          ],
+          [
+            1,
+            0,
+            20,
+            1,
+            0,
+            0,
+            19
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "867830a57e829bd6",
+        "group": "377cd13219466958",
+        "counts": [
+          [
+            0,
+            0,
+            6,
+            0,
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0,
+            2,
+            6
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": null,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "91eb13a4bd927382",
+        "group": "92f4adcbeefff299",
+        "counts": [
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "f9f4d9725a288ebb",
+        "group": "34315ffe6b2c177c",
+        "counts": [
+          [
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "87e531efd3389f4c",
+        "group": "ecde471958d398d1",
+        "counts": [
+          [
+            1,
+            1,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            3,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "69913fd44cc371d8",
+        "group": "a44e2259f5804538",
+        "counts": [
+          [
+            1,
+            1,
+            9,
+            1,
+            0,
+            2,
+            8
+          ],
+          [
+            1,
+            1,
+            9,
+            1,
+            0,
+            2,
+            8
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "211dfadb5a345708",
+        "group": "7b663285736ab4ff",
+        "counts": [
+          [
+            3,
+            2,
+            25,
+            2,
+            0,
+            1,
+            22
+          ],
+          [
+            3,
+            2,
+            25,
+            2,
+            0,
+            1,
+            22
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "a17b6bd52738b35d",
+        "group": "e4cd048e2d58832a",
+        "counts": [
+          [
+            4,
+            3,
+            6,
+            3,
+            1,
+            0,
+            2
+          ],
+          [
+            4,
+            4,
+            6,
+            3,
+            1,
+            0,
+            2
+          ]
+        ],
+        "better_iou": 2,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.04740739007917308,
+        "new": {},
+        "lost": {},
+        "new75": {
+          "bed": 1
+        },
+        "lost75": {}
+      },
+      {
+        "photo": "bba6967526d91112",
+        "group": "c7749b5e8d9f6f54",
+        "counts": [
+          [
+            2,
+            2,
+            11,
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            2,
+            2,
+            11,
+            0,
+            0,
+            0,
+            9
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.01043330062786596,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "ca8d8609e5906e86",
+        "group": "ac6b20ef1801fefe",
+        "counts": [
+          [
+            1,
+            1,
+            8,
+            1,
+            0,
+            2,
+            7
+          ],
+          [
+            1,
+            1,
+            8,
+            1,
+            0,
+            2,
+            7
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "8e719711a7f87f2b",
+        "group": "deceffe76fb97418",
+        "counts": [
+          [
+            2,
+            2,
+            7,
+            2,
+            0,
+            0,
+            5
+          ],
+          [
+            2,
+            2,
+            8,
+            2,
+            0,
+            0,
+            6
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "585de0100afbb70f",
+        "group": "68ca9eb1d8457453",
+        "counts": [
+          [
+            7,
+            7,
+            21,
+            0,
+            0,
+            3,
+            14
+          ],
+          [
+            7,
+            7,
+            22,
+            0,
+            0,
+            3,
+            15
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "f9b413f7e6897943",
+        "group": "25721fecfcb93657",
+        "counts": [
+          [
+            2,
+            2,
+            20,
+            0,
+            0,
+            0,
+            18
+          ],
+          [
+            2,
+            2,
+            20,
+            0,
+            0,
+            0,
+            18
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.032188762608605315,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "7b20c64bb1df79b9",
+        "group": "11314dcf60805ae4",
+        "counts": [
+          [
+            3,
+            2,
+            17,
+            0,
+            0,
+            0,
+            14
+          ],
+          [
+            3,
+            1,
+            19,
+            0,
+            0,
+            0,
+            16
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 1,
+        "mean_shared_iou_change": -0.055529345563039754,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {
+          "chair": 1
+        }
+      },
+      {
+        "photo": "45b8c5399a2e6b1b",
+        "group": "b1a3245ead5a5137",
+        "counts": [
+          [
+            3,
+            3,
+            10,
+            0,
+            0,
+            1,
+            7
+          ],
+          [
+            3,
+            3,
+            11,
+            0,
+            0,
+            1,
+            8
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0560987404460234,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "92384a84085e58c4",
+        "group": "3880504aea6c83d7",
+        "counts": [
+          [
+            5,
+            5,
+            17,
+            0,
+            0,
+            2,
+            12
+          ],
+          [
+            5,
+            5,
+            17,
+            0,
+            0,
+            2,
+            12
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "1b706f58a049dd60",
+        "group": "56b002066ccd6f6d",
+        "counts": [
+          [
+            4,
+            3,
+            11,
+            0,
+            1,
+            2,
+            7
+          ],
+          [
+            4,
+            3,
+            12,
+            0,
+            1,
+            2,
+            8
+          ]
+        ],
+        "better_iou": 2,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.01032260967285395,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "0497c1f089721869",
+        "group": "7a3d8ac3921ed1c8",
+        "counts": [
+          [
+            1,
+            1,
+            9,
+            0,
+            0,
+            2,
+            8
+          ],
+          [
+            1,
+            1,
+            11,
+            0,
+            0,
+            2,
+            10
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "6159c26097b87ad9",
+        "group": "6ac02dc0dc5c8752",
+        "counts": [
+          [
+            1,
+            1,
+            3,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            3,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "81c442ae6c04c9be",
+        "group": "41e31a408a6c20a1",
+        "counts": [
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            1,
+            0,
+            5,
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": null,
+        "new": {
+          "chair": 1
+        },
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "58354716a0044f3f",
+        "group": "f65e3efabe42fe69",
+        "counts": [
+          [
+            1,
+            0,
+            7,
+            0,
+            0,
+            0,
+            6
+          ],
+          [
+            1,
+            0,
+            7,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "02696893c6a8fba9",
+        "group": "fcd3c5b359d66049",
+        "counts": [
+          [
+            1,
+            1,
+            5,
+            0,
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            1,
+            5,
+            0,
+            0,
+            2,
+            4
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "dbfbb8e8b7ec007a",
+        "group": "a9aae10dba626f9c",
+        "counts": [
+          [
+            2,
+            1,
+            12,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            2,
+            1,
+            12,
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "38aa85479ba87bb6",
+        "group": "0c13081b61f3778d",
+        "counts": [
+          [
+            2,
+            2,
+            8,
+            0,
+            0,
+            0,
+            6
+          ],
+          [
+            2,
+            2,
+            10,
+            0,
+            0,
+            0,
+            8
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.043023421972252895,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "7c6f472b3524679e",
+        "group": "bea3f8a9ae026bf4",
+        "counts": [
+          [
+            1,
+            0,
+            15,
+            0,
+            0,
+            0,
+            14
+          ],
+          [
+            1,
+            0,
+            16,
+            0,
+            0,
+            0,
+            15
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "54b50c9adea5849e",
+        "group": "dfbfbabd57b35740",
+        "counts": [
+          [
+            1,
+            0,
+            13,
+            0,
+            0,
+            0,
+            12
+          ],
+          [
+            1,
+            0,
+            13,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "77284f275668889a",
+        "group": "94a1a5b9bdff79f7",
+        "counts": [
+          [
+            3,
+            2,
+            7,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            3,
+            2,
+            7,
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.031228620002102286,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "4808a622d11e08e9",
+        "group": "f65e3efabe42fe69",
+        "counts": [
+          [
+            4,
+            2,
+            7,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            4,
+            3,
+            8,
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "better_iou": 3,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.1224346468571163,
+        "new": {},
+        "lost": {},
+        "new75": {
+          "sofa": 1
+        },
+        "lost75": {}
+      },
+      {
+        "photo": "59c4947c64b6b8bf",
+        "group": "1c09ca20adc8b7d8",
+        "counts": [
+          [
+            7,
+            7,
+            17,
+            0,
+            0,
+            1,
+            10
+          ],
+          [
+            7,
+            7,
+            19,
+            0,
+            0,
+            1,
+            12
+          ]
+        ],
+        "better_iou": 3,
+        "worse_iou": 1,
+        "mean_shared_iou_change": 0.019534789390787455,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "219681a6c6825251",
+        "group": "4c365fe23eceebdd",
+        "counts": [
+          [
+            1,
+            1,
+            10,
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            1,
+            1,
+            10,
+            0,
+            0,
+            0,
+            9
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.06326371699310895,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "7c75ed94c4e98d21",
+        "group": "f65e3efabe42fe69",
+        "counts": [
+          [
+            4,
+            1,
+            13,
+            0,
+            3,
+            0,
+            9
+          ],
+          [
+            4,
+            1,
+            13,
+            0,
+            3,
+            0,
+            9
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 1,
+        "mean_shared_iou_change": -0.0009895845557614802,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "d603da566a904f07",
+        "group": "961a814f2511257c",
+        "counts": [
+          [
+            3,
+            3,
+            25,
+            0,
+            0,
+            3,
+            22
+          ],
+          [
+            3,
+            3,
+            25,
+            0,
+            0,
+            3,
+            22
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "122968b5910973db",
+        "group": "95c394e2d9430a75",
+        "counts": [
+          [
+            1,
+            0,
+            4,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            4,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "0098ac6492a38e57",
+        "group": "f4d3fec0c3a0072e",
+        "counts": [
+          [
+            2,
+            1,
+            14,
+            0,
+            0,
+            0,
+            12
+          ],
+          [
+            2,
+            1,
+            15,
+            0,
+            0,
+            0,
+            13
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 1,
+        "mean_shared_iou_change": -0.010400621375085961,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "ef2d275e083233d2",
+        "group": "945c5896e906904d",
+        "counts": [
+          [
+            1,
+            1,
+            14,
+            0,
+            0,
+            2,
+            13
+          ],
+          [
+            1,
+            1,
+            15,
+            0,
+            0,
+            2,
+            14
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "9d4df90c4a400407",
+        "group": "2c0335cc542bbfc6",
+        "counts": [
+          [
+            2,
+            2,
+            5,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            2,
+            2,
+            5,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 2,
+        "mean_shared_iou_change": -0.018639055065756416,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "f02d7fb342ac98ae",
+        "group": "caefdc8ec13dd121",
+        "counts": [
+          [
+            2,
+            2,
+            11,
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            2,
+            2,
+            12,
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.016575584174696623,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "43d95efbb507c562",
+        "group": "f2379b26605a2c6d",
+        "counts": [
+          [
+            2,
+            2,
+            11,
+            0,
+            0,
+            4,
+            9
+          ],
+          [
+            2,
+            2,
+            11,
+            0,
+            0,
+            4,
+            9
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "c3e5652070c6b8bc",
+        "group": "0c13081b61f3778d",
+        "counts": [
+          [
+            6,
+            5,
+            22,
+            0,
+            0,
+            2,
+            16
+          ],
+          [
+            6,
+            5,
+            22,
+            0,
+            0,
+            2,
+            16
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "c7dee920e8689df8",
+        "group": "b33d6bc9956c5257",
+        "counts": [
+          [
+            3,
+            3,
+            24,
+            0,
+            0,
+            3,
+            21
+          ],
+          [
+            3,
+            3,
+            24,
+            0,
+            0,
+            3,
+            21
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "b4a917e3f33be7f3",
+        "group": "60b2760f25442bcb",
+        "counts": [
+          [
+            5,
+            2,
+            18,
+            0,
+            0,
+            2,
+            13
+          ],
+          [
+            5,
+            2,
+            18,
+            0,
+            0,
+            2,
+            13
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "a35b8fdf42314b4f",
+        "group": "e33107a3ddbc758c",
+        "counts": [
+          [
+            1,
+            1,
+            8,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            1,
+            1,
+            8,
+            0,
+            0,
+            0,
+            7
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "6d1e76aad8c4fbed",
+        "group": "7613c9f12f330faf",
+        "counts": [
+          [
+            3,
+            3,
+            11,
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            3,
+            3,
+            13,
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 1,
+        "mean_shared_iou_change": -0.0031159455956103477,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "1c23c30f08dbe919",
+        "group": "c53e286edae1a97e",
+        "counts": [
+          [
+            2,
+            2,
+            14,
+            0,
+            0,
+            0,
+            12
+          ],
+          [
+            2,
+            2,
+            14,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "85bd61234dda7a97",
+        "group": "00654c938f553ec6",
+        "counts": [
+          [
+            4,
+            4,
+            18,
+            0,
+            0,
+            0,
+            14
+          ],
+          [
+            4,
+            4,
+            18,
+            0,
+            0,
+            0,
+            14
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "387272c78c820ed1",
+        "group": "7214c3d1da5cff46",
+        "counts": [
+          [
+            1,
+            1,
+            6,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            1,
+            1,
+            6,
+            0,
+            0,
+            0,
+            5
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "911a576f2cf95e8a",
+        "group": "4a9befa0f4e71f4c",
+        "counts": [
+          [
+            3,
+            3,
+            15,
+            0,
+            0,
+            2,
+            12
+          ],
+          [
+            3,
+            3,
+            16,
+            0,
+            0,
+            2,
+            13
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "9a5236b15eb5953f",
+        "group": "702a46fdf5f743a2",
+        "counts": [
+          [
+            5,
+            2,
+            37,
+            0,
+            0,
+            0,
+            32
+          ],
+          [
+            5,
+            2,
+            39,
+            0,
+            0,
+            0,
+            34
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 1,
+        "mean_shared_iou_change": -0.0131685861710231,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "e39c1306d55ad4df",
+        "group": "3ddb976f3efb0e96",
+        "counts": [
+          [
+            2,
+            1,
+            18,
+            0,
+            0,
+            1,
+            16
+          ],
+          [
+            2,
+            2,
+            18,
+            0,
+            0,
+            1,
+            16
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.13229392826441805,
+        "new": {},
+        "lost": {},
+        "new75": {
+          "sofa": 1
+        },
+        "lost75": {}
+      },
+      {
+        "photo": "59736368370f4e55",
+        "group": "19bf37272e7b6b36",
+        "counts": [
+          [
+            1,
+            1,
+            9,
+            0,
+            0,
+            2,
+            8
+          ],
+          [
+            1,
+            1,
+            11,
+            0,
+            0,
+            2,
+            10
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "c1908b9127154fa9",
+        "group": "5a15199634864d38",
+        "counts": [
+          [
+            3,
+            2,
+            33,
+            3,
+            0,
+            7,
+            30
+          ],
+          [
+            3,
+            2,
+            35,
+            3,
+            0,
+            7,
+            32
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      {
+        "photo": "e12e409c05f90812",
+        "group": "f036d2e6e441d6ec",
+        "counts": [
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      }
+    ],
+    "groups": {
+      "00654c938f553ec6": {
+        "counts": [
+          [
+            4,
+            4,
+            18,
+            0,
+            0,
+            0,
+            14
+          ],
+          [
+            4,
+            4,
+            18,
+            0,
+            0,
+            0,
+            14
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "0c13081b61f3778d": {
+        "counts": [
+          [
+            8,
+            7,
+            30,
+            0,
+            0,
+            2,
+            22
+          ],
+          [
+            8,
+            7,
+            32,
+            0,
+            0,
+            2,
+            24
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.010755855493063224,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "11314dcf60805ae4": {
+        "counts": [
+          [
+            3,
+            2,
+            17,
+            0,
+            0,
+            0,
+            14
+          ],
+          [
+            3,
+            1,
+            19,
+            0,
+            0,
+            0,
+            16
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 1,
+        "mean_shared_iou_change": -0.055529345563039754,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {
+          "chair": 1
+        }
+      },
+      "19bf37272e7b6b36": {
+        "counts": [
+          [
+            1,
+            1,
+            9,
+            0,
+            0,
+            2,
+            8
+          ],
+          [
+            1,
+            1,
+            11,
+            0,
+            0,
+            2,
+            10
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "1c09ca20adc8b7d8": {
+        "counts": [
+          [
+            7,
+            7,
+            17,
+            0,
+            0,
+            1,
+            10
+          ],
+          [
+            7,
+            7,
+            19,
+            0,
+            0,
+            1,
+            12
+          ]
+        ],
+        "better_iou": 3,
+        "worse_iou": 1,
+        "mean_shared_iou_change": 0.019534789390787455,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "1da0ca7766902c0f": {
+        "counts": [
+          [
+            8,
+            5,
+            19,
+            4,
+            0,
+            3,
+            11
+          ],
+          [
+            8,
+            5,
+            20,
+            4,
+            0,
+            3,
+            12
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "25721fecfcb93657": {
+        "counts": [
+          [
+            2,
+            2,
+            20,
+            0,
+            0,
+            0,
+            18
+          ],
+          [
+            2,
+            2,
+            20,
+            0,
+            0,
+            0,
+            18
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.032188762608605315,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "2c0335cc542bbfc6": {
+        "counts": [
+          [
+            2,
+            2,
+            5,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            2,
+            2,
+            5,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 2,
+        "mean_shared_iou_change": -0.018639055065756416,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "34315ffe6b2c177c": {
+        "counts": [
+          [
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "377cd13219466958": {
+        "counts": [
+          [
+            0,
+            0,
+            6,
+            0,
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0,
+            2,
+            6
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": null,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "3880504aea6c83d7": {
+        "counts": [
+          [
+            5,
+            5,
+            17,
+            0,
+            0,
+            2,
+            12
+          ],
+          [
+            5,
+            5,
+            17,
+            0,
+            0,
+            2,
+            12
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "3d1841f5116d9615": {
+        "counts": [
+          [
+            4,
+            4,
+            6,
+            3,
+            0,
+            0,
+            2
+          ],
+          [
+            4,
+            4,
+            6,
+            3,
+            0,
+            0,
+            2
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "3ddb976f3efb0e96": {
+        "counts": [
+          [
+            2,
+            1,
+            18,
+            0,
+            0,
+            1,
+            16
+          ],
+          [
+            2,
+            2,
+            18,
+            0,
+            0,
+            1,
+            16
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.13229392826441805,
+        "new": {},
+        "lost": {},
+        "new75": {
+          "sofa": 1
+        },
+        "lost75": {}
+      },
+      "41e31a408a6c20a1": {
+        "counts": [
+          [
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            1,
+            0,
+            5,
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": null,
+        "new": {
+          "chair": 1
+        },
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "4a9befa0f4e71f4c": {
+        "counts": [
+          [
+            3,
+            3,
+            15,
+            0,
+            0,
+            2,
+            12
+          ],
+          [
+            3,
+            3,
+            16,
+            0,
+            0,
+            2,
+            13
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "4c365fe23eceebdd": {
+        "counts": [
+          [
+            1,
+            1,
+            10,
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            1,
+            1,
+            10,
+            0,
+            0,
+            0,
+            9
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.06326371699310895,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "56b002066ccd6f6d": {
+        "counts": [
+          [
+            4,
+            3,
+            11,
+            0,
+            1,
+            2,
+            7
+          ],
+          [
+            4,
+            3,
+            12,
+            0,
+            1,
+            2,
+            8
+          ]
+        ],
+        "better_iou": 2,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.01032260967285395,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "5a15199634864d38": {
+        "counts": [
+          [
+            3,
+            2,
+            33,
+            3,
+            0,
+            7,
+            30
+          ],
+          [
+            3,
+            2,
+            35,
+            3,
+            0,
+            7,
+            32
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "60b2760f25442bcb": {
+        "counts": [
+          [
+            5,
+            2,
+            18,
+            0,
+            0,
+            2,
+            13
+          ],
+          [
+            5,
+            2,
+            18,
+            0,
+            0,
+            2,
+            13
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "68ca9eb1d8457453": {
+        "counts": [
+          [
+            7,
+            7,
+            21,
+            0,
+            0,
+            3,
+            14
+          ],
+          [
+            7,
+            7,
+            22,
+            0,
+            0,
+            3,
+            15
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "6ac02dc0dc5c8752": {
+        "counts": [
+          [
+            1,
+            1,
+            3,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            3,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "702a46fdf5f743a2": {
+        "counts": [
+          [
+            5,
+            2,
+            37,
+            0,
+            0,
+            0,
+            32
+          ],
+          [
+            5,
+            2,
+            39,
+            0,
+            0,
+            0,
+            34
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 1,
+        "mean_shared_iou_change": -0.0131685861710231,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "7214c3d1da5cff46": {
+        "counts": [
+          [
+            1,
+            1,
+            6,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            1,
+            1,
+            6,
+            0,
+            0,
+            0,
+            5
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "7613c9f12f330faf": {
+        "counts": [
+          [
+            3,
+            3,
+            11,
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            3,
+            3,
+            13,
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 1,
+        "mean_shared_iou_change": -0.0031159455956103477,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "7a3d8ac3921ed1c8": {
+        "counts": [
+          [
+            1,
+            1,
+            9,
+            0,
+            0,
+            2,
+            8
+          ],
+          [
+            1,
+            1,
+            11,
+            0,
+            0,
+            2,
+            10
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "7b663285736ab4ff": {
+        "counts": [
+          [
+            3,
+            2,
+            25,
+            2,
+            0,
+            1,
+            22
+          ],
+          [
+            3,
+            2,
+            25,
+            2,
+            0,
+            1,
+            22
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "81e10d7d0d95087f": {
+        "counts": [
+          [
+            1,
+            0,
+            18,
+            1,
+            0,
+            0,
+            17
+          ],
+          [
+            1,
+            0,
+            20,
+            1,
+            0,
+            0,
+            19
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "92f4adcbeefff299": {
+        "counts": [
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "945c5896e906904d": {
+        "counts": [
+          [
+            1,
+            1,
+            14,
+            0,
+            0,
+            2,
+            13
+          ],
+          [
+            1,
+            1,
+            15,
+            0,
+            0,
+            2,
+            14
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "94a1a5b9bdff79f7": {
+        "counts": [
+          [
+            3,
+            2,
+            7,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            3,
+            2,
+            7,
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.031228620002102286,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "95266f35538fdc70": {
+        "counts": [
+          [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "95c394e2d9430a75": {
+        "counts": [
+          [
+            1,
+            0,
+            4,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            4,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "961a814f2511257c": {
+        "counts": [
+          [
+            3,
+            3,
+            25,
+            0,
+            0,
+            3,
+            22
+          ],
+          [
+            3,
+            3,
+            25,
+            0,
+            0,
+            3,
+            22
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "a44e2259f5804538": {
+        "counts": [
+          [
+            1,
+            1,
+            9,
+            1,
+            0,
+            2,
+            8
+          ],
+          [
+            1,
+            1,
+            9,
+            1,
+            0,
+            2,
+            8
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "a9aae10dba626f9c": {
+        "counts": [
+          [
+            2,
+            1,
+            12,
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            2,
+            1,
+            12,
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "ac6b20ef1801fefe": {
+        "counts": [
+          [
+            1,
+            1,
+            8,
+            1,
+            0,
+            2,
+            7
+          ],
+          [
+            1,
+            1,
+            8,
+            1,
+            0,
+            2,
+            7
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "b1a3245ead5a5137": {
+        "counts": [
+          [
+            3,
+            3,
+            10,
+            0,
+            0,
+            1,
+            7
+          ],
+          [
+            3,
+            3,
+            11,
+            0,
+            0,
+            1,
+            8
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0560987404460234,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "b33d6bc9956c5257": {
+        "counts": [
+          [
+            3,
+            3,
+            24,
+            0,
+            0,
+            3,
+            21
+          ],
+          [
+            3,
+            3,
+            24,
+            0,
+            0,
+            3,
+            21
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "bea3f8a9ae026bf4": {
+        "counts": [
+          [
+            1,
+            0,
+            15,
+            0,
+            0,
+            0,
+            14
+          ],
+          [
+            1,
+            0,
+            16,
+            0,
+            0,
+            0,
+            15
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "c53e286edae1a97e": {
+        "counts": [
+          [
+            2,
+            2,
+            14,
+            0,
+            0,
+            0,
+            12
+          ],
+          [
+            2,
+            2,
+            14,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "c7749b5e8d9f6f54": {
+        "counts": [
+          [
+            2,
+            2,
+            11,
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            2,
+            2,
+            11,
+            0,
+            0,
+            0,
+            9
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.01043330062786596,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "caefdc8ec13dd121": {
+        "counts": [
+          [
+            2,
+            2,
+            11,
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            2,
+            2,
+            12,
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "better_iou": 1,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.016575584174696623,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "deceffe76fb97418": {
+        "counts": [
+          [
+            2,
+            2,
+            7,
+            2,
+            0,
+            0,
+            5
+          ],
+          [
+            2,
+            2,
+            8,
+            2,
+            0,
+            0,
+            6
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "dfbfbabd57b35740": {
+        "counts": [
+          [
+            1,
+            0,
+            13,
+            0,
+            0,
+            0,
+            12
+          ],
+          [
+            1,
+            0,
+            13,
+            0,
+            0,
+            0,
+            12
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "e33107a3ddbc758c": {
+        "counts": [
+          [
+            1,
+            1,
+            8,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            1,
+            1,
+            8,
+            0,
+            0,
+            0,
+            7
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "e4cd048e2d58832a": {
+        "counts": [
+          [
+            4,
+            3,
+            6,
+            3,
+            1,
+            0,
+            2
+          ],
+          [
+            4,
+            4,
+            6,
+            3,
+            1,
+            0,
+            2
+          ]
+        ],
+        "better_iou": 2,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.04740739007917308,
+        "new": {},
+        "lost": {},
+        "new75": {
+          "bed": 1
+        },
+        "lost75": {}
+      },
+      "ecde471958d398d1": {
+        "counts": [
+          [
+            1,
+            1,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            3,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "f036d2e6e441d6ec": {
+        "counts": [
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "f2379b26605a2c6d": {
+        "counts": [
+          [
+            2,
+            2,
+            11,
+            0,
+            0,
+            4,
+            9
+          ],
+          [
+            2,
+            2,
+            11,
+            0,
+            0,
+            4,
+            9
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "f4d3fec0c3a0072e": {
+        "counts": [
+          [
+            2,
+            1,
+            14,
+            0,
+            0,
+            0,
+            12
+          ],
+          [
+            2,
+            1,
+            15,
+            0,
+            0,
+            0,
+            13
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 1,
+        "mean_shared_iou_change": -0.010400621375085961,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      },
+      "f65e3efabe42fe69": {
+        "counts": [
+          [
+            9,
+            3,
+            27,
+            0,
+            3,
+            0,
+            18
+          ],
+          [
+            9,
+            4,
+            28,
+            0,
+            3,
+            0,
+            19
+          ]
+        ],
+        "better_iou": 3,
+        "worse_iou": 1,
+        "mean_shared_iou_change": 0.05397558324504659,
+        "new": {},
+        "lost": {},
+        "new75": {
+          "sofa": 1
+        },
+        "lost75": {}
+      },
+      "fcd3c5b359d66049": {
+        "counts": [
+          [
+            1,
+            1,
+            5,
+            0,
+            0,
+            2,
+            4
+          ],
+          [
+            1,
+            1,
+            5,
+            0,
+            0,
+            2,
+            4
+          ]
+        ],
+        "better_iou": 0,
+        "worse_iou": 0,
+        "mean_shared_iou_change": 0.0,
+        "new": {},
+        "lost": {},
+        "new75": {},
+        "lost75": {}
+      }
+    }
+  },
+  "refinement": {
+    "retained": 136,
+    "new": {},
+    "lost": {},
+    "recovered_objects": [],
+    "lost_objects": [],
+    "refinement_recoveries": 0,
+    "previously_partial_kept": {
+      "chair": 14,
+      "bed": 8,
+      "sofa": 2
+    },
+    "partial_lost": {},
+    "partial_new": {},
+    "retained75": 106,
+    "new75": {
+      "bed": 1,
+      "sofa": 2
+    },
+    "lost75": {
+      "chair": 1
+    },
+    "better_iou": 20,
+    "worse_iou": 8,
+    "mean_shared_iou_change": 0.009910745664481269,
+    "outputs_added": {},
+    "outputs_removed": {},
+    "unscored_added": {},
+    "unscored_removed": {},
+    "duplicate_candidates_added": {},
+    "duplicate_candidates_removed": {},
+    "fragment_candidates_added": {},
+    "fragment_candidates_removed": {},
+    "addition_recoveries": 0,
+    "retained_with_addition": 0,
+    "unscored_additions": {}
+  },
+  "recovery": {
+    "retained": 136,
+    "new": {
+      "chair": 1
+    },
+    "lost": {},
+    "recovered_objects": [
+      {
+        "photo": "81c442ae6c04c9be",
+        "label": "chair",
+        "instance": 0,
+        "q": 3607,
+        "iou": 0.6644211735437666,
+        "refined": false
+      }
+    ],
+    "lost_objects": [],
+    "refinement_recoveries": 0,
+    "previously_partial_kept": {
+      "chair": 14,
+      "bed": 8,
+      "sofa": 2
+    },
+    "partial_lost": {},
+    "partial_new": {},
+    "retained75": 109,
+    "new75": {},
+    "lost75": {},
+    "better_iou": 0,
+    "worse_iou": 0,
+    "mean_shared_iou_change": 0.0,
+    "outputs_added": {
+      "lamp": 4,
+      "desk": 6,
+      "chair": 4,
+      "sofa": 3,
+      "cabinet": 15
+    },
+    "outputs_removed": {},
+    "unscored_added": {
+      "lamp": 4,
+      "desk": 6,
+      "chair": 3,
+      "sofa": 3,
+      "cabinet": 15
+    },
+    "unscored_removed": {},
+    "duplicate_candidates_added": {},
+    "duplicate_candidates_removed": {},
+    "fragment_candidates_added": {},
+    "fragment_candidates_removed": {},
+    "addition_recoveries": 1,
+    "retained_with_addition": 0,
+    "unscored_additions": {
+      "lamp": 4,
+      "desk": 6,
+      "chair": 3,
+      "sofa": 3,
+      "cabinet": 15
+    }
+  },
+  "new_unresolved_overlaps": {
+    "legacy": 2,
+    "ignored or restricted native region": 1
+  },
+  "gate": {
+    "passed": true,
+    "checks": {
+      "retention": true,
+      "benefit": true,
+      "additions": true,
+      "scoped": true,
+      "systematic": true
+    },
+    "new50_groups": 1,
+    "improved75_groups": 3,
+    "worse75_groups": 1,
+    "max_added": 2,
+    "risk_groups": {
+      "duplicate": 0,
+      "fragment": 0,
+      "scoped": 0,
+      "cross": 1
+    },
+    "risk_counts": {
+      "duplicate": 0,
+      "fragment": 0,
+      "scoped": 0,
+      "cross": 1
+    }
+  },
+  "active_oracle": {
+    "50": {
+      "11B": 136,
+      "reference": 105,
+      "union": 140
+    },
+    "75": {
+      "11B": 107,
+      "reference": 91,
+      "union": 119
+    }
+  },
+  "proof": {
+    "lock": "455345dce3566306da95e01400eaaf652b0e5df67f6c744522ac695b158bd108",
+    "intent": "0d8f3783ff75c599ffb88e3bcb08c5acc830d1cc2c0f0c6f5f34cb15e54c9fb6",
+    "done": "b26fca7c876a7bfd1703310342c84931d1d827264a63f0317c64e79ec3e0bed4",
+    "exit": "0dbdb4a95ac095ce4ebf670d0e97a01738fe19eaac735558209897410ce08257",
+    "policy": {
+      "plan.json": "5f2f852f1e759dc77e4d965b8f45fcd7684d4d0ca797f179e8e95f5c0216c4dd",
+      "fusion_i.py": "22f9988b591d34fcf546afcaa6c773b30fcbe357b56f0ebd512d0ca52237c83c",
+      "prepare_i.py": "33b84e3d49344cc42d5651f418fc401c743ae1fecf5bbee488c95bff52061e76",
+      "capture_i.py": "3733bec0624605c65b4396a65ddb819eb88d0793191cc8618d459642c1b92959",
+      "pilot_i.py": "0d1a36afa2418d961652741be46c4378fd8241c354d5f0f4c7ce0e8ff34fb1b6",
+      "final_i.py": "48e7b6402f807e6c30009463b9186f205d5e0f9d762117513afefbd130a76d1d"
+    }
+  },
+  "replay": {
+    "original": {
+      "precision": 0.6268656716417911,
+      "recall": 0.6885245901639344,
+      "tp": 42,
+      "fp": 25,
+      "fn": 19,
+      "ap50": 0.7498814303618803,
+      "ap75": 0.5527764298889658
+    },
+    "11B": {
+      "precision": 0.6428571428571429,
+      "recall": 0.7377049180327869,
+      "tp": 45,
+      "fp": 25,
+      "fn": 16,
+      "ap50": 0.7931012032030762,
+      "ap75": 0.6066952977844067
+    },
+    "12D": {
+      "precision": 0.6428571428571429,
+      "recall": 0.7377049180327869,
+      "tp": 45,
+      "fp": 25,
+      "fn": 16,
+      "ap50": 0.7946365055770345,
+      "ap75": 0.6077798936831953
+    },
+    "dino": {
+      "precision": 0.5833333333333334,
+      "recall": 0.6885245901639344,
+      "tp": 42,
+      "fp": 30,
+      "fn": 19,
+      "ap50": 0.777928092113942,
+      "ap75": 0.6688592419038573
+    },
+    "reference": {
+      "precision": 0.9047619047619048,
+      "recall": 0.6229508196721312,
+      "tp": 38,
+      "fp": 4,
+      "fn": 23
+    },
+    "reference_raw": {
+      "precision": 0.8478260869565217,
+      "recall": 0.639344262295082,
+      "tp": 39,
+      "fp": 7,
+      "fn": 22
+    }
+  },
+  "resources": {
+    "forwards": 55,
+    "completed": 55,
+    "seconds": 24.78115358100331,
+    "updates": 0,
+    "peak_allocated": 2187332096,
+    "peak_reserved": 4429185024
+  },
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "mean": {
+    "detector_s": 0.3289504288542296,
+    "preprocess_s": 0.03445490565420848,
+    "processing_s": 0.37329196181804447,
+    "fusion_s": 0.005714980472112075,
+    "historical_interforward_s": 0.6212180324074089,
+    "sequential_proxy_s": 1.0002249746975655
+  },
+  "actions": {
+    "competing": 26,
+    "crowded": 102,
+    "boundary": 123,
+    "refined": 101,
+    "duplicate": 26,
+    "added": 32,
+    "limit": 14,
+    "protected_edge": 1
+  },
+  "queries": {
+    "queries": 49500,
+    "unresolved_at_cut": 252,
+    "mapped_at_cut": 1350,
+    "reference_above": 882,
+    "reference_mapped": 498,
+    "card_above": 236,
+    "card_mapped": 201
+  },
+  "decisions": "7cc5212768283031d6fe2ad066310f8c6bd56c858fadb4fae9b4aac1e0abd6fc",
+  "max_pixel_error": 6.866455078125e-05
+}
