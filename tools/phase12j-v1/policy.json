@@ -1,0 +1,19 @@
+{
+  "parent": "b894a40ef3fe1b95f59bc0669bfe4017d7b6a972",
+  "inputs": {
+    "phase11c-v1/phase11d-disabled.json": "cb283c82ca38144799336176e77bb4b167ab8fb17849209a3bf5b83332de196d",
+    "phase11d-v1/qualification.json": "788f7d34c4513b36f7fee58fea8a3bb0f3377733b958f89dfb9a326386326a35",
+    "phase11d-v1/inspection.json": "fbd085c34d5031dcb8e7cf5d5170647475de8e8706480a27be2fee57a172af0b",
+    "phase12i-v1/pilot.json": "6d258b1bbffa5471498f9881870ae423f6c08f532dcfc7b850ccb682e2536d0f",
+    "phase12i-v1/results.json": "d1b9e03c584030c4ec74ee65341bb84c2706fa764161684e2b519fa508d72100",
+    "phase12i-v1/attribution.json": "8f2dc69acff5631e835b7bcaa635088d5588f3b643e2a9af28de78c7a177f4c6"
+  },
+  "pool": "Exactly the unmatched active Phase 11B fragment flags from Phase 12I optimization, keyed by photo, category and primary query. Include every possible source association. No additional search pool.",
+  "dino": "Analyze raw same-category mapped votes, native qualified candidates and post-NMS reference separately. Use only the unchanged 12H native post-NMS reference for support. Select highest IoU with the source, tie by native score then lower query. Require IoU >= 0.75, unique target at 0.50, one strict secondary, no source conflicts, coverage >= 85% of visible mask and containment >= 80% of the proposed part. Never replace the assigned 11B whole or a source mask.",
+  "previous": "Recheck every exact Phase 11D rejection. Additional detector evidence cannot remove native, identity, protection or visibility blockers. Exclude original 11B ranking pairs.",
+  "admission": "Only complete individual unoccluded Chairs with registered masks. Apply 11D assignment, polarity, mask purity, edge and conflict vetoes to both queries. Require distinct surviving 11B Chair queries, whole IoU >= 0.75, visible coverage >= 85%, part IoU < 0.50, area < 60%, >= 80% of part pixels inside the mask. Require confirmed same-instance part and 11B whole minus part logit < 0.25. No negatives.",
+  "dedup": "One pair per physical instance, highest part score then lowest query. Unknown identities, overlapping seating and potential aliases are excluded. Count groups once.",
+  "min_pairs": 6,
+  "min_groups": 3,
+  "private_bytes": 134217728
+}
