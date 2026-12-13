@@ -1,0 +1,75 @@
+{
+  "parent": "8648975c5bb6269847e7d467184e841447492b7f",
+  "model": "IDEA-Research/grounding-dino-tiny",
+  "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+  "precision": "fp32",
+  "batch": 1,
+  "seed": 120801,
+  "classes": [
+    "sofa",
+    "chair",
+    "table",
+    "bed",
+    "desk",
+    "cabinet",
+    "lamp"
+  ],
+  "aliases": [
+    [
+      "sofa",
+      "couch"
+    ],
+    [
+      "chair",
+      "armchair",
+      "seating stool",
+      "bar stool"
+    ],
+    [
+      "table"
+    ],
+    [
+      "bed"
+    ],
+    [
+      "desk"
+    ],
+    [
+      "cabinet"
+    ],
+    [
+      "lamp"
+    ]
+  ],
+  "exclude": [
+    "footstool",
+    "ottoman",
+    "step stool",
+    "cabinet door",
+    "drawer front",
+    "cabinet handle"
+  ],
+  "mapping": "Period-delimited lowercase BERT spans. Min token probability per phrase, max across aliases. Abstain on ties, competing complete positives over 0.25 or exclusion phrase above 0.25 or at least as strong as winner. Ignore special tokens and punctuation in category scores. Do not assign isolated component words.",
+  "reference": "Installed processor defaults, max token >0.25, token >0.25. Keep only complete affirmative spans from a single category, reject partial or exclusion hits. Record before NMS and with historical NMS.",
+  "text_threshold": 0.25,
+  "native_threshold": 0.25,
+  "score": 0.15,
+  "floor": 0.001,
+  "nms": 0.5,
+  "limit": 300,
+  "cohorts": {
+    "diagnostic": 13,
+    "exposed": 19
+  },
+  "forwards": 32,
+  "gpu_seconds": 600,
+  "allocated": 6979321856,
+  "disk": 2147483648,
+  "decision": "Standalone requires >73.77% precision at exactly 45/61, AP75 >=11B, cross-group gains and no net loss on flagged partial diagnostic furniture. Complementary evidence requires distinct active .50 gains in at least two source groups with increased one-to-one capacity. Descriptive only.",
+  "card_example": {
+    "threshold": 0.4,
+    "text_threshold": 0.3,
+    "description": "Additional published model-card example using the installed threshold keyword, no calibration."
+  }
+}

@@ -1,0 +1,161 @@
+cohort,photo,group,arm,matches50,matches75,detections,partial_hits,duplicate_candidates,fragment_candidates,unscored,scored_fp,added_vs_11B,lost_vs_11B
+diagnostic,e2e11ce4ead776af,733b59802fdb0680,original,5,5,31,4,0,0,26,,{},{}
+diagnostic,e2e11ce4ead776af,733b59802fdb0680,11B,5,5,31,4,0,0,26,,,
+diagnostic,e2e11ce4ead776af,733b59802fdb0680,12D,5,5,31,4,0,0,26,,{},{}
+diagnostic,e2e11ce4ead776af,733b59802fdb0680,dino,4,3,32,3,0,0,28,,{},"{""chair"": 1}"
+diagnostic,e2e11ce4ead776af,733b59802fdb0680,reference,4,3,17,3,0,0,13,,{},"{""chair"": 1}"
+diagnostic,ae50bb5886bd47b9,92ec19741417ff57,original,4,3,5,0,0,0,1,,{},{}
+diagnostic,ae50bb5886bd47b9,92ec19741417ff57,11B,4,3,5,0,0,0,1,,,
+diagnostic,ae50bb5886bd47b9,92ec19741417ff57,12D,4,3,5,0,0,0,1,,{},{}
+diagnostic,ae50bb5886bd47b9,92ec19741417ff57,dino,3,2,18,0,0,5,15,,{},"{""chair"": 1}"
+diagnostic,ae50bb5886bd47b9,92ec19741417ff57,reference,3,2,9,0,0,3,6,,{},"{""chair"": 1}"
+diagnostic,d2ea513001949c73,771f5006cf470099,original,1,1,8,0,0,0,7,,{},{}
+diagnostic,d2ea513001949c73,771f5006cf470099,11B,1,1,9,0,0,0,8,,,
+diagnostic,d2ea513001949c73,771f5006cf470099,12D,1,1,9,0,0,0,8,,{},{}
+diagnostic,d2ea513001949c73,771f5006cf470099,dino,1,1,9,0,0,0,8,,{},{}
+diagnostic,d2ea513001949c73,771f5006cf470099,reference,1,1,4,0,0,0,3,,{},{}
+diagnostic,a88b18ca480695ef,336a46e610d2bdad,original,4,3,21,0,0,0,17,,{},{}
+diagnostic,a88b18ca480695ef,336a46e610d2bdad,11B,4,3,22,0,0,0,18,,,
+diagnostic,a88b18ca480695ef,336a46e610d2bdad,12D,4,3,23,0,0,0,19,,{},{}
+diagnostic,a88b18ca480695ef,336a46e610d2bdad,dino,5,3,27,0,0,3,22,,"{""chair"": 2}","{""chair"": 1}"
+diagnostic,a88b18ca480695ef,336a46e610d2bdad,reference,3,1,9,0,0,1,6,,"{""chair"": 1}","{""chair"": 2}"
+diagnostic,63ede4747e7243bc,f948c19c1d51a2d9,original,6,6,20,0,0,0,14,,{},{}
+diagnostic,63ede4747e7243bc,f948c19c1d51a2d9,11B,6,6,20,0,0,0,14,,,
+diagnostic,63ede4747e7243bc,f948c19c1d51a2d9,12D,6,6,20,0,0,0,14,,{},{}
+diagnostic,63ede4747e7243bc,f948c19c1d51a2d9,dino,5,5,21,0,0,0,16,,{},"{""chair"": 1}"
+diagnostic,63ede4747e7243bc,f948c19c1d51a2d9,reference,5,5,14,0,0,0,9,,{},"{""chair"": 1}"
+diagnostic,7d22e0f273074073,3e74c2f721e7c7ca,original,1,1,5,0,0,3,4,,{},{}
+diagnostic,7d22e0f273074073,3e74c2f721e7c7ca,11B,1,1,5,0,0,3,4,,,
+diagnostic,7d22e0f273074073,3e74c2f721e7c7ca,12D,1,1,5,0,0,3,4,,{},{}
+diagnostic,7d22e0f273074073,3e74c2f721e7c7ca,dino,1,1,5,0,0,1,4,,{},{}
+diagnostic,7d22e0f273074073,3e74c2f721e7c7ca,reference,1,1,3,0,0,0,2,,{},{}
+diagnostic,2fa05fb087c0ac9a,fc1f13bbfbd255c1,original,2,1,10,0,0,4,8,,{},{}
+diagnostic,2fa05fb087c0ac9a,fc1f13bbfbd255c1,11B,2,1,12,0,0,5,10,,,
+diagnostic,2fa05fb087c0ac9a,fc1f13bbfbd255c1,12D,2,1,12,0,0,5,10,,{},{}
+diagnostic,2fa05fb087c0ac9a,fc1f13bbfbd255c1,dino,3,1,12,0,0,3,9,,"{""chair"": 1}",{}
+diagnostic,2fa05fb087c0ac9a,fc1f13bbfbd255c1,reference,3,1,4,0,0,1,1,,"{""chair"": 1}",{}
+diagnostic,2001cfe87c5b169f,bb3192fb2df45acf,original,2,2,9,0,0,3,7,,{},"{""chair"": 2}"
+diagnostic,2001cfe87c5b169f,bb3192fb2df45acf,11B,4,4,11,0,0,3,7,,,
+diagnostic,2001cfe87c5b169f,bb3192fb2df45acf,12D,4,4,11,0,0,3,7,,{},{}
+diagnostic,2001cfe87c5b169f,bb3192fb2df45acf,dino,4,4,21,0,0,1,17,,{},{}
+diagnostic,2001cfe87c5b169f,bb3192fb2df45acf,reference,4,4,10,0,0,0,6,,{},{}
+diagnostic,e9973a7de97130c6,b4e034cc975e5093,original,4,4,12,0,0,0,8,,{},{}
+diagnostic,e9973a7de97130c6,b4e034cc975e5093,11B,4,4,13,0,0,0,9,,,
+diagnostic,e9973a7de97130c6,b4e034cc975e5093,12D,4,4,13,0,0,0,9,,{},{}
+diagnostic,e9973a7de97130c6,b4e034cc975e5093,dino,3,3,20,0,0,1,17,,{},"{""table"": 1}"
+diagnostic,e9973a7de97130c6,b4e034cc975e5093,reference,1,1,9,0,0,0,8,,{},"{""sofa"": 1, ""table"": 2}"
+diagnostic,3ddf4ed4e626ecb3,c4edcc790ec8d01c,original,2,1,13,0,0,3,11,,{},{}
+diagnostic,3ddf4ed4e626ecb3,c4edcc790ec8d01c,11B,2,1,15,0,0,5,13,,,
+diagnostic,3ddf4ed4e626ecb3,c4edcc790ec8d01c,12D,2,1,15,0,0,5,13,,{},{}
+diagnostic,3ddf4ed4e626ecb3,c4edcc790ec8d01c,dino,3,3,35,0,0,9,32,,"{""bed"": 1}",{}
+diagnostic,3ddf4ed4e626ecb3,c4edcc790ec8d01c,reference,3,3,17,0,0,4,14,,"{""bed"": 1}",{}
+diagnostic,789103d135cf9af4,e50cfb7ddf3161cd,original,1,1,3,0,0,0,2,,{},{}
+diagnostic,789103d135cf9af4,e50cfb7ddf3161cd,11B,1,1,3,0,0,0,2,,,
+diagnostic,789103d135cf9af4,e50cfb7ddf3161cd,12D,1,1,3,0,0,0,2,,{},{}
+diagnostic,789103d135cf9af4,e50cfb7ddf3161cd,dino,1,1,6,0,0,1,5,,{},{}
+diagnostic,789103d135cf9af4,e50cfb7ddf3161cd,reference,1,1,2,0,0,0,1,,{},{}
+diagnostic,06124e79da1a5334,994621be99b2df38,original,1,1,9,0,0,0,8,,{},{}
+diagnostic,06124e79da1a5334,994621be99b2df38,11B,1,1,10,0,0,1,9,,,
+diagnostic,06124e79da1a5334,994621be99b2df38,12D,1,1,10,0,0,1,9,,{},{}
+diagnostic,06124e79da1a5334,994621be99b2df38,dino,2,1,26,0,0,2,24,,"{""chair"": 1}",{}
+diagnostic,06124e79da1a5334,994621be99b2df38,reference,1,1,12,0,0,1,11,,{},{}
+diagnostic,88cc2d6e95997d5c,ad0878ba10f7bd08,original,2,2,27,0,0,0,25,,{},{}
+diagnostic,88cc2d6e95997d5c,ad0878ba10f7bd08,11B,2,2,28,0,0,0,26,,,
+diagnostic,88cc2d6e95997d5c,ad0878ba10f7bd08,12D,2,2,28,0,0,0,26,,{},{}
+diagnostic,88cc2d6e95997d5c,ad0878ba10f7bd08,dino,2,2,40,0,0,1,38,,{},{}
+diagnostic,88cc2d6e95997d5c,ad0878ba10f7bd08,reference,1,1,11,0,0,0,10,,{},"{""chair"": 1}"
+exposed,3bbe66ac1c67d151,2f4596b27f92c557,original,2,1,11,1,0,4,5,4,{},{}
+exposed,3bbe66ac1c67d151,2f4596b27f92c557,11B,2,1,11,1,0,4,5,4,,
+exposed,3bbe66ac1c67d151,2f4596b27f92c557,12D,2,1,11,1,0,4,5,4,{},{}
+exposed,3bbe66ac1c67d151,2f4596b27f92c557,dino,2,2,12,1,0,3,7,3,{},{}
+exposed,3bbe66ac1c67d151,2f4596b27f92c557,reference,2,2,3,1,0,0,1,0,{},{}
+exposed,10684f436e1b45a3,07663cf3179f7d5a,original,2,1,7,1,0,0,4,1,{},{}
+exposed,10684f436e1b45a3,07663cf3179f7d5a,11B,2,1,7,1,0,0,4,1,,
+exposed,10684f436e1b45a3,07663cf3179f7d5a,12D,2,1,7,1,0,0,4,1,{},{}
+exposed,10684f436e1b45a3,07663cf3179f7d5a,dino,2,1,20,1,0,0,12,6,{},{}
+exposed,10684f436e1b45a3,07663cf3179f7d5a,reference,2,1,9,1,0,0,5,2,{},{}
+exposed,4453f90a93ea65a6,097c9ddd8f716d7a,original,2,2,6,2,0,0,4,0,{},{}
+exposed,4453f90a93ea65a6,097c9ddd8f716d7a,11B,2,2,6,2,0,0,4,0,,
+exposed,4453f90a93ea65a6,097c9ddd8f716d7a,12D,2,2,6,2,0,0,4,0,{},{}
+exposed,4453f90a93ea65a6,097c9ddd8f716d7a,dino,2,2,7,2,0,0,5,0,{},{}
+exposed,4453f90a93ea65a6,097c9ddd8f716d7a,reference,2,2,4,2,0,0,2,0,{},{}
+exposed,6b8ea9e11a8e775c,9ae71f6054bef1bb,original,4,2,47,3,1,3,31,12,{},{}
+exposed,6b8ea9e11a8e775c,9ae71f6054bef1bb,11B,4,2,45,3,1,4,31,10,,
+exposed,6b8ea9e11a8e775c,9ae71f6054bef1bb,12D,4,2,45,3,1,4,31,10,{},{}
+exposed,6b8ea9e11a8e775c,9ae71f6054bef1bb,dino,4,4,37,3,0,5,21,12,{},{}
+exposed,6b8ea9e11a8e775c,9ae71f6054bef1bb,reference,4,4,13,3,0,0,9,0,{},{}
+exposed,211a1d25f8d18c81,4cb9e1c7e5fbffc7,original,1,1,9,1,0,1,7,1,{},{}
+exposed,211a1d25f8d18c81,4cb9e1c7e5fbffc7,11B,1,1,10,1,0,1,8,1,,
+exposed,211a1d25f8d18c81,4cb9e1c7e5fbffc7,12D,1,1,11,1,0,1,9,1,{},{}
+exposed,211a1d25f8d18c81,4cb9e1c7e5fbffc7,dino,1,1,9,1,0,0,7,1,{},{}
+exposed,211a1d25f8d18c81,4cb9e1c7e5fbffc7,reference,1,1,5,1,0,0,4,0,{},{}
+exposed,9f140b6c6ef8e309,42ebd53ef04f93c8,original,6,4,28,0,0,0,22,0,{},{}
+exposed,9f140b6c6ef8e309,42ebd53ef04f93c8,11B,6,5,29,0,0,0,23,0,,
+exposed,9f140b6c6ef8e309,42ebd53ef04f93c8,12D,6,5,29,0,0,0,23,0,{},{}
+exposed,9f140b6c6ef8e309,42ebd53ef04f93c8,dino,7,6,42,0,0,4,35,0,"{""chair"": 1}",{}
+exposed,9f140b6c6ef8e309,42ebd53ef04f93c8,reference,6,6,22,0,0,0,16,0,{},{}
+exposed,2d758532e23535b6,901072ac2bdc5e23,original,0,0,6,0,0,0,6,0,{},{}
+exposed,2d758532e23535b6,901072ac2bdc5e23,11B,0,0,7,0,0,0,7,0,,
+exposed,2d758532e23535b6,901072ac2bdc5e23,12D,0,0,7,0,0,0,7,0,{},{}
+exposed,2d758532e23535b6,901072ac2bdc5e23,dino,0,0,7,0,0,0,7,0,{},{}
+exposed,2d758532e23535b6,901072ac2bdc5e23,reference,0,0,2,0,0,0,2,0,{},{}
+exposed,028ed019c4628aab,0dc376ea8fd5513b,original,3,3,33,0,0,0,30,0,{},{}
+exposed,028ed019c4628aab,0dc376ea8fd5513b,11B,3,3,34,0,0,0,31,0,,
+exposed,028ed019c4628aab,0dc376ea8fd5513b,12D,3,3,34,0,0,0,31,0,{},{}
+exposed,028ed019c4628aab,0dc376ea8fd5513b,dino,3,3,35,0,0,2,32,0,{},{}
+exposed,028ed019c4628aab,0dc376ea8fd5513b,reference,3,3,13,0,0,0,10,0,{},{}
+exposed,34ad02aac676ca5c,8b5de79cf115a47f,original,2,1,6,0,0,1,4,0,{},{}
+exposed,34ad02aac676ca5c,8b5de79cf115a47f,11B,2,2,7,0,0,1,5,0,,
+exposed,34ad02aac676ca5c,8b5de79cf115a47f,12D,2,2,7,0,0,1,5,0,{},{}
+exposed,34ad02aac676ca5c,8b5de79cf115a47f,dino,1,1,9,0,1,1,8,0,{},"{""sofa"": 1}"
+exposed,34ad02aac676ca5c,8b5de79cf115a47f,reference,1,1,4,0,0,1,3,0,{},"{""sofa"": 1}"
+exposed,a33e98d426a09045,499fa7bc18624b50,original,3,3,8,0,0,0,5,0,{},{}
+exposed,a33e98d426a09045,499fa7bc18624b50,11B,3,3,8,0,0,0,5,0,,
+exposed,a33e98d426a09045,499fa7bc18624b50,12D,3,3,8,0,0,0,5,0,{},{}
+exposed,a33e98d426a09045,499fa7bc18624b50,dino,2,2,13,0,0,0,11,0,{},"{""chair"": 1}"
+exposed,a33e98d426a09045,499fa7bc18624b50,reference,2,2,7,0,0,0,5,0,{},"{""chair"": 1}"
+exposed,835e6d9ad9640ddf,a357aa55410ccb0c,original,3,2,12,0,0,0,9,0,{},{}
+exposed,835e6d9ad9640ddf,a357aa55410ccb0c,11B,3,2,12,0,0,0,9,0,,
+exposed,835e6d9ad9640ddf,a357aa55410ccb0c,12D,3,2,13,0,0,0,10,0,{},{}
+exposed,835e6d9ad9640ddf,a357aa55410ccb0c,dino,3,3,19,0,0,2,16,0,{},{}
+exposed,835e6d9ad9640ddf,a357aa55410ccb0c,reference,3,3,8,0,0,0,5,0,{},{}
+exposed,99b32b847cabaf16,bfbd6a8975ee4926,original,1,1,16,0,0,1,14,1,{},{}
+exposed,99b32b847cabaf16,bfbd6a8975ee4926,11B,1,1,18,0,0,1,16,1,,
+exposed,99b32b847cabaf16,bfbd6a8975ee4926,12D,1,1,18,0,0,1,16,1,{},{}
+exposed,99b32b847cabaf16,bfbd6a8975ee4926,dino,1,1,13,0,0,0,12,0,{},{}
+exposed,99b32b847cabaf16,bfbd6a8975ee4926,reference,1,1,9,0,0,0,8,0,{},{}
+exposed,a96f962c147d1e5f,d766292f9555d035,original,0,0,15,0,0,9,15,0,{},"{""chair"": 3}"
+exposed,a96f962c147d1e5f,d766292f9555d035,11B,3,3,16,0,0,9,13,0,,
+exposed,a96f962c147d1e5f,d766292f9555d035,12D,3,3,16,0,0,9,13,0,{},{}
+exposed,a96f962c147d1e5f,d766292f9555d035,dino,3,3,17,0,0,5,14,0,"{""chair"": 2}","{""chair"": 2}"
+exposed,a96f962c147d1e5f,d766292f9555d035,reference,1,1,6,0,0,2,5,0,{},"{""chair"": 2}"
+exposed,39765d302281a4b5,70884e4203204b7f,original,2,2,10,0,0,0,8,0,{},{}
+exposed,39765d302281a4b5,70884e4203204b7f,11B,2,2,12,0,0,0,10,0,,
+exposed,39765d302281a4b5,70884e4203204b7f,12D,2,2,12,0,0,0,10,0,{},{}
+exposed,39765d302281a4b5,70884e4203204b7f,dino,2,2,21,0,0,0,19,0,{},{}
+exposed,39765d302281a4b5,70884e4203204b7f,reference,2,2,8,0,0,0,6,0,{},{}
+exposed,08ed526045badd53,dfeb0b13d31cd90f,original,4,2,32,0,0,0,28,0,{},{}
+exposed,08ed526045badd53,dfeb0b13d31cd90f,11B,4,2,32,0,0,0,28,0,,
+exposed,08ed526045badd53,dfeb0b13d31cd90f,12D,4,2,32,0,0,0,28,0,{},{}
+exposed,08ed526045badd53,dfeb0b13d31cd90f,dino,2,1,24,0,0,0,22,0,{},"{""chair"": 2}"
+exposed,08ed526045badd53,dfeb0b13d31cd90f,reference,1,0,12,0,0,0,11,0,{},"{""chair"": 3}"
+exposed,19d1729908d577f6,67eb3bb1d92306a7,original,1,0,11,0,0,0,10,0,{},{}
+exposed,19d1729908d577f6,67eb3bb1d92306a7,11B,1,0,13,0,0,1,10,2,,
+exposed,19d1729908d577f6,67eb3bb1d92306a7,12D,1,0,13,0,0,1,10,2,{},{}
+exposed,19d1729908d577f6,67eb3bb1d92306a7,dino,1,1,12,0,0,2,9,2,{},{}
+exposed,19d1729908d577f6,67eb3bb1d92306a7,reference,1,1,9,0,0,1,7,1,{},{}
+exposed,138b1d5b0705fc19,eed6f21757fa9711,original,1,1,7,0,0,0,6,0,{},{}
+exposed,138b1d5b0705fc19,eed6f21757fa9711,11B,1,1,7,0,0,0,6,0,,
+exposed,138b1d5b0705fc19,eed6f21757fa9711,12D,1,1,7,0,0,0,6,0,{},{}
+exposed,138b1d5b0705fc19,eed6f21757fa9711,dino,1,1,14,0,0,0,13,0,{},{}
+exposed,138b1d5b0705fc19,eed6f21757fa9711,reference,1,1,5,0,0,0,4,0,{},{}
+exposed,8539efff7560109b,2e1e310860a6ca47,original,1,1,5,0,0,0,4,0,{},{}
+exposed,8539efff7560109b,2e1e310860a6ca47,11B,1,1,5,0,0,0,4,0,,
+exposed,8539efff7560109b,2e1e310860a6ca47,12D,1,1,5,0,0,0,4,0,{},{}
+exposed,8539efff7560109b,2e1e310860a6ca47,dino,1,1,8,0,0,0,7,0,{},{}
+exposed,8539efff7560109b,2e1e310860a6ca47,reference,1,1,4,0,0,0,3,0,{},{}
+exposed,0d4668a71b41c8f1,9665892a4ac77e97,original,4,4,15,3,0,3,5,6,{},{}
+exposed,0d4668a71b41c8f1,9665892a4ac77e97,11B,4,4,15,3,0,4,5,6,,
+exposed,0d4668a71b41c8f1,9665892a4ac77e97,12D,4,4,15,3,0,4,5,6,{},{}
+exposed,0d4668a71b41c8f1,9665892a4ac77e97,dino,4,4,19,3,0,5,9,6,{},{}
+exposed,0d4668a71b41c8f1,9665892a4ac77e97,reference,4,4,6,3,0,1,1,1,{},{}
